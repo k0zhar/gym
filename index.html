@@ -526,7 +526,7 @@ const QUICKP=[
 /* ================= state ================= */
 const LS='gymapp.v1';
 const DEF={profile:{sex:'m',age:25,height:178,weight:75,goal:'recomp',activity:1.45,notes:''},
- settings:{apiKey:'',model:'gemini-2.5-flash',rest:120,models:[]},
+ settings:{apiKey:'',model:'gemini-3.5-flash-lite',rest:120,models:[]},
  activeProgram:'pro5',cycleStart:{pro5:'2026-12-15'},habits:{},customPrograms:[],customEx:[],workouts:[],active:null,bodyweight:[],food:{},chat:[]};
 let S=load();S.cycleStart??={};S.habits??={};
 /* личная ссылка: #setup=<base64 JSON профиля> — данные остаются только на телефоне, на сервер не уходят */
@@ -1032,7 +1032,7 @@ function dealPage(el){
 
 /* ================= settings ================= */
 function openSettings(){
- const p=S.profile,s=S.settings;const models=[...new Set([s.model,'gemini-2.5-flash','gemini-2.5-pro',...(s.models||[])])];
+ const p=S.profile,s=S.settings;const models=[...new Set([s.model,'gemini-3.5-flash-lite',...(s.models||[])])];
  openSheet(`<h3>Профиль</h3><div class="grid2">
  <label>Возраст<input data-bind="profile.age" type="number" inputmode="numeric" value="${p.age}"></label>
  <label>Рост, см<input data-bind="profile.height" type="number" inputmode="numeric" value="${p.height}"></label>

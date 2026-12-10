@@ -14,7 +14,7 @@ import base64, datetime as dt, html, json, os, re, sys, time, urllib.parse, urll
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
 KEY = os.environ.get('GEMINI_API_KEY', '')
-MODEL = os.environ.get('GEMINI_MODEL', 'gemini-2.5-flash')
+MODEL = os.environ.get('GEMINI_MODEL') or 'gemini-3.5-flash-lite'
 TODAY = dt.date.today()
 
 # What we buy (Polish words as printed in flyers) -> Russian label in the app.
@@ -185,7 +185,10 @@ def gemini(images):
             txt = ''.join(p.get('text', '') for p in j['candidates'][0]['content']['parts'])
             return json.loads(txt).get('deals', [])
         except urllib.error.HTTPError as e:
-            print('  gemini HTTP', e.code, e.read()[:300], file=sys.stderr)
+            msg = e.read()[:400]
+            print('  gemini HTTP', e.code, msg, file=sys.stderr)
+            if e.code in (400, 401, 403, 404):  # key/model/billing problem: retrying won't help
+                raise SystemExit(f'Gemini API error {e.code}: {msg!r}')
             if e.code in (429, 500, 503):
                 time.sleep(30 * (i + 1))
                 continue
