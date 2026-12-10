@@ -437,7 +437,31 @@ const ING={
  N2:{i:[['Скир натуральный','200 г'],['Ягоды мороженые','100 г']]},
  N3:{i:[['Serek wiejski','200 г'],['Огурец или помидор','150 г']]},
 };
-const ingHtml=id=>{const g=ING[id];if(!g)return'';return`<details class="gr" style="margin-top:4px"><summary class="small" style="color:var(--acc)">⚖️ Граммовка</summary>${g.i.map(([n,q])=>`<div class="exline small"><span style="text-align:left">${esc(n)}</span><b style="text-align:right">${esc(q)}</b></div>`).join('')}${g.pl?`<div class="small" style="margin-top:4px">🍽 <b>На тарелку:</b> ${esc(g.pl)}</div>`:''}</details>`};
+const STEPS={
+ B1:['Сковороду на средний огонь, масло 3 г.','Яйца взбей вилкой с солью, вылей, помешивай лопаткой 2–3 мин до мягких хлопьев.','За 30 сек до готовности — сыр сверху, сними с огня.','Хлеб в тостер или на сухую сковороду 2 мин, помидор — дольками.'],
+ B2:['4 сырника из морозилки/холодильника — в микроволновку 1 мин (из морозилки 2 мин).','Скир в миску, сверху ягоды (мороженые разморозь 30 сек в микроволновке).'],
+ B3:['Взбей 2 яйца с солью.','Сковорода на средний огонь, вылей яйца, сразу положи сверху тортилью и прижми — 1 мин.','Переверни, на половину — ветчина и сыр, сложи пополам, ещё 1 мин с каждой стороны.'],
+ B4:['Скир в миску.','Сверху мюсли, банан кружочками, арахисовая паста.','Готово за 2 минуты — можно взять с собой в контейнере.'],
+ B5:['Помидор и перец нарежь кубиком, обжарь на масле 2 мин.','Взбей 4 яйца с солью и перцем, залей овощи.','Крышка, слабый огонь 5–6 мин; сыр сверху за минуту до конца. Подавай с тостом.'],
+ L1:['Контейнер приготовлен в воскресенье — открой крышку на щель.','Микроволновка 2,5–3 мин на полной мощности, на середине перемешай.','По желанию: соевый соус 5 мл или кетчуп 15 г (+15 ккал).'],
+ L2:['Контейнер из заготовки в среду.','Микроволновка 2,5–3 мин, перемешай на середине.'],
+ L4:['Свежая порция прямо из воскресной заготовки — ешь горячей.'],
+ R1:['Готовое блюдо из Żabka разогрей по инструкции на упаковке (обычно 3–4 мин в микроволновке, плёнку проколоть).','Внеси калории и белок с этикетки через «+ Добавить еду».'],
+ R2:['Второе блюдо + ½ пакетика крупы с пятницы — в одну тарелку.','Микроволновка 3 мин под крышкой.'],
+ S1:['Serek wiejski съешь из стаканчика, банан и рисовые вафли — рядом. Без готовки.'],
+ S2:['Скир в контейнер; хлеб + ветчина — бутерброд. Утром положи всё в сумку.'],
+ S3:['Скир в контейнер, сверху орехи. Яблоко целиком в сумку.'],
+ SH:['В шейкер сначала 300 мл холодной воды, потом 30 г протеина.','Закрой, тряси 15 сек. Пей в течение 30 мин после зала.'],
+ D1:['Поставь кипятить 1,5 л воды, соль 5 г. Паста 80 г — 10 мин (или по упаковке).','Соус из контейнера — в микроволновку 2 мин.','Слей пасту, смешай с соусом, сверху сыр 10 г.'],
+ D2:['Поставь вариться 1 пакетик риса (15–20 мин).','Лосось посоли, поперчи, сбрызни лимоном. Кожей вниз в аэрогриль 200°C, 9 мин — не переворачивай.','Пока готовится — салат: огурец + помидор кубиками, масло 5 г, соль.'],
+ D4:['Утром переложи курицу 220 г из морозилки в холодильник.','Вечером: пакетик крупы в кипящую воду (15–20 мин).','Курицу полосками → во взбитое яйцо → в измельчённые хлопья (25 г, раздави в пакете кулаком).','Аэрогриль 200°C, 12 мин, переверни на 6-й мин. Половину крупы съешь, половину — в контейнер на субботу.'],
+ D5:['Картофель дольками, 10 мин в холодной воде, обсушить, масло 3 г, соль → аэрогриль 200°C 18 мин.','Фарш 200 г посоли, поперчи, сформируй 2 котлеты толщиной 2 см с ямкой в центре.','Котлеты в аэрогриль к картофелю на последние 10 мин (200°C), переверни через 5 мин.'],
+ D6:['Тунец слей, смешай с кукурузой 50 г.','Соус: йогурт 40 г + чеснок 5 г (раздавить) + щепотка соли.','Тортильи на сухую сковороду по 20 сек с каждой стороны, выложи салат, тунец, соус, сверни.'],
+ N1:['Творог в миску, сверху мёд 7 г. Можно корицу.'],
+ N2:['Ягоды разморозь 40 сек в микроволновке, смешай со скиром.'],
+ N3:['Serek wiejski в миску, огурец или помидор кубиками, щепотка соли и перца.'],
+};
+const ingHtml=id=>{const g=ING[id];if(!g)return'';const st=STEPS[id]||[];return`<details class="gr" style="margin-top:4px"><summary class="small" style="color:var(--acc)">⚖️ Граммовка и рецепт</summary>${g.i.map(([n,q])=>`<div class="exline small"><span style="text-align:left">${esc(n)}</span><b style="text-align:right">${esc(q)}</b></div>`).join('')}${st.length?`<div class="small" style="margin-top:8px"><b>👨‍🍳 Как готовить</b></div><ol class="steps small" style="margin:4px 0">${st.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}${g.pl?`<div class="small" style="margin-top:4px">🍽 <b>На тарелку:</b> ${esc(g.pl)}</div>`:''}</details>`};
 const MENU=[
  {b:'B1',l:'L1',s:'S1',p:'SH',d:'D1',n:'N2'},{b:'B2',l:'L1',s:'S3',p:'SH',d:'D1',n:'N3'},{b:'B3',l:'L1',s:'S2',d:'D2',n:'N1'},
  {b:'B4',l:'L2',s:'S1',p:'SH',d:'R1',n:'N2'},{b:'B1',l:'L2',s:'S2',p:'SH',d:'D4',n:'N1'},{b:'B2',s:'S3',l:'R2',p:'SH',d:'D5',n:'N3'},
@@ -455,17 +479,17 @@ const SHOP={
   ['Passata pomidorowa','Томатная пассата','500 g',4],['Ziemniaki','Картофель','2 kg',6],['Chleb pełnoziarnisty','Хлеб цельнозерновой','1 шт',5],
   ['Tortille pełnoziarniste','Тортильи','6 шт на 2 нед.',3],['Wafle ryżowe','Рисовые вафли','1 уп.',3],['Kukurydza konserwowa','Кукуруза','1 банка на 2 нед.',2],
   ['Banany','Бананы','3–4 шт',4],['Jabłka','Яблоки','3–4 шт',3],['Ogórki, pomidory, sałata','Огурцы, помидоры, салат','—',10],['Cebula, czosnek, cytryny','Лук, чеснок, лимоны (для воды)','—',5],
-  ['Warzywa mrożone (brokuły / mieszanka)','Мороженые овощи','3 × 450 g',15],['Owoce leśne mrożone','Мороженые ягоды','450 g',9],
+  ['Warzywa mrożone (brokuły / mieszanka)','Мороженые овощи','3 × 450 g',15],['Owoce leśne mrożone','Мороженые ягоды','450 g',9],['Papryka czerwona','Сладкий перец (омлет)','1 шт',2],['Ogórki konserwowe','Огурцы маринованные (бургер-боул)','1 słoik на 2 нед.',3],
   ['Woda gazowana 6 × 1,5 l','Газированная вода (с лимоном вместо колы)','1 уп.',8]]},
  wed:{t:'Среда · докупка',when:'Ср ~18:10, по пути с работы, 15 минут.',items:[
   ['Łosoś filet ze skórą','Лосось (2 × 125 г: один заморозить на след. среду)','½ уп.',8.5],['Filet z udka kurczaka','Бёдра без кости','350 g',9],
-  ['Skyr naturalny','Скир','450 g',5],['Serek wiejski','Зернёный творог','200 g',3],['Chleb','Хлеб','1 шт',5],['Banany','Бананы','2 шт',2],['Musli','Мюсли (1 уп. на 2 недели)','½ уп.',4]]},
+  ['Skyr naturalny','Скир','450 g',5],['Serek wiejski','Зернёный творог','200 g',3],['Mleko 2%','Молоко 2% (только в фазы массы — протеин на молоке)','1 l',3.5],['Chleb','Хлеб','1 шт',5],['Banany','Бананы','2 шт',2],['Musli','Мюсли (1 уп. на 2 недели)','½ уп.',4]]},
  thu:{t:'Четверг · готовые блюда',when:'Акция только по четвергам — по пути домой после зала (магазины до ~22:00).',items:[
   ['Gotowe danie (wysokobiałkowe)','Готовое блюдо: ужин в Чт + обед в Сб','2 × ~9,49',19]]},
  month:{t:'Раз в месяц',when:'В первую субботу месяца, вместе с большой закупкой.',items:[
   ['Olej rzepakowy','Рапсовое масло','1 l',9],['Przyprawy: papryka wędzona, czosnek granulowany, zioła, pieprz','Специи','4 шт',16],['Miód','Мёд','400 g',15],
   ['Masło orzechowe','Арахисовая паста','350 g',10],['Orzechy włoskie','Грецкие орехи','200 g',10],['Sos sojowy, ketchup','Соевый соус, кетчуп','—',11],
-  ['Płatki kukurydziane','Кукурузные хлопья','250 g',5],['Mąka ryżowa','Рисовая мука (сырники)','500 g',5]]},
+  ['Płatki kukurydziane','Кукурузные хлопья','250 g',5],['Mąka pszenna typ 450','Пшеничная мука (сырники)','1 kg',3]]},
  supp:{t:'Добавки (онлайн)',when:'Польские бренды KFD, OstroVit, Olimp — сайт производителя или Allegro.',items:[
   ['Białko WPC 1 kg','Протеин (≈0,7 кг в месяц)','1 kg',70],['Kreatyna monohydrat 500 g','Креатин (банки хватает на 3 мес.)','⅓ банки',20]]}};
 const shopSum=k=>SHOP[k].items.reduce((a,i)=>a+i[3],0);
@@ -475,7 +499,7 @@ const PREP={
   ['0:00','Рис или гречка — 4 пакетика по 100 г: в кастрюлю ≈2,5 л кипящей воды, соль 5 г. Рис 15–20 мин, гречка 12–15 мин (смотри упаковку). Достать вилкой за петлю, дать стечь, разрезать. Можно 2 риса + 2 гречки для разнообразия.'],
   ['0:05','Курица 900 г: 220 г сразу в морозилку (пятничные наггетсы), остальные 680 г нарезать на 4 части, масло 10 г + соль 4 г + паприка 3 г + чеснок 3 г → аэрогриль 180°C 16–18 мин, перевернуть на 8-й мин.'],
   ['0:10','Болоньезе: лук мелко → кастрюля с ложкой масла 3 мин → фарш индейки 300 г, 7 мин → пассата 500 г, соль 3 г, перец 1 г, сушёный базилик 2 г → 15 мин на слабом огне. Взвесь кастрюлю пустой заранее — готовый соус дели по весу пополам в 2 контейнера (ужины Пн и Вт, ≈320 г каждый).'],
-  ['0:30','Сырники в освободившийся аэрогриль: творог 400 г + яйцо (55 г) + 40 г рисовой муки + мёд 15 г → 8 шт по ≈60 г (взвешивай шарики), 180°C 12 мин. 4 — в холодильник (Вт), 4 — в морозилку (Сб).'],
+  ['0:30','Сырники в освободившийся аэрогриль: творог 400 г + яйцо (55 г) + 40 г пшеничной муки + мёд 15 г → 8 шт по ≈60 г (взвешивай шарики), 180°C 12 мин. 4 — в холодильник (Вт), 4 — в морозилку (Сб).'],
   ['0:45','Раскладка на весах: курицу (≈500 г готовой) дели на 4 части по ≈125 г, крупа — ровно по 1 пакетику в контейнер (взвешивать не надо: пакетик ≈300 г варёного риса или ≈270 г гречки), мороженые овощи — по 200 г. 3 контейнера (овощи кладём прямо замороженными — разморозятся при разогреве). Четвёртая порция — твой обед прямо сейчас.']]},
  wed:{t:'Среда · заготовка на Чт–Пт',time:'≈ 35 мин, 20:30',steps:[
   ['0:00','Картофель 600 г: дольками, 10 мин в холодной воде, обсушить, масло 6 г, соль 3 г, розмарин 1 г → аэрогриль 200°C 18–20 мин, встряхивать.'],
@@ -741,6 +765,18 @@ function renderHome(){
  ${recentHtml(3)}
  <div class="card"><div class="muted small">💡 Совет дня</div><div style="margin-top:4px">${esc(tips[doy%tips.length])}</div></div>`;
 }
+const EXIMG=new Set(['squat','legpress','lunge','legext','rdl','legcurl','hipthrust','calf','bench','dbbench','incdb','dips','fly','ohp','dbpress','latraise','facepull','reardelt','deadlift','pullup','latpull','row','dbrow','cablerow','curl','dbcurl','hammer','skull','pushdown','crunch','legraise','plank','incbench','pecdeck','cablelat','csrow','bulgarian','hack','inclcurl','preacher','ohext','cablecrunch']);
+function cueFor(id){for(const p of programs())for(const d of p.days||[])for(const r of d.ex||[])if(r[0]===id&&r[5])return r[5];return''}
+let techT=null;
+function exTech(el){const id=el.dataset.id,e=exById(id),cue=cueFor(id);clearInterval(techT);
+ const yt='https://www.youtube.com/results?search_query='+encodeURIComponent(e.name+' техника выполнения');
+ openSheet(`<h2>${esc(e.name)}</h2><div class="muted small">${esc(e.muscle||'')}</div>
+ ${EXIMG.has(id)?`<div style="position:relative;margin:10px 0"><img id="techImg" src="img/ex/${id}_0.jpg" alt="" style="width:100%;border-radius:12px;background:#fff;display:block"><span id="techLbl" class="badge" style="position:absolute;left:8px;top:8px">Старт</span></div><div class="muted small">Фото сменяются: старт ↔ конечная точка движения.</div>`:''}
+ ${cue?`<div class="card" style="background:var(--card2);margin-top:10px"><b>📌 Главное в технике</b><div class="small" style="margin-top:4px">${esc(cue)}</div></div>`:''}
+ <a class="btn primary wide" href="${yt}" target="_blank" rel="noopener" style="margin-top:10px">▶ Видео техники на YouTube</a>
+ <button class="btn wide" data-a="askEx" data-id="${id}">✨ Спросить ИИ-тренера о технике</button>`);
+ if(EXIMG.has(id)){let f=0;techT=setInterval(()=>{const im=document.getElementById('techImg');if(!im){clearInterval(techT);return}f^=1;im.src=`img/ex/${id}_${f}.jpg`;document.getElementById('techLbl').textContent=f?'Конец движения':'Старт'},1100)}
+}
 function renderActive(){
  const w=S.active;
  return`<div class="card hero"><div class="row between"><div><div class="muted small">Идёт тренировка</div><h2 style="margin-bottom:0">${esc(w.name)}</h2></div><div class="timer" id="elapsed">${elapsed()}</div></div></div>
@@ -752,7 +788,7 @@ function renderActive(){
 function exCard(x,i){
  const e=exById(x.exId);const last=lastPerf(x.exId);
  const lastTxt=last?`Прошлый раз (${fmtDate(last.date)}): ${last.sets.map(s=>`${s.w}×${s.r}`).join(', ')}`:'Первый раз — начни с комфортного веса и запиши его';
- return`<div class="card"><div class="row between gap"><div><div class="exname">${esc(e.name)}</div><div class="muted small">${x.lo?`Цель: ${x.sets.length}×${x.lo}–${x.hi}`:esc(e.muscle)}${x.rest?` · отдых ${fmtRest(x.rest)}`:''}${x.rir?` · RIR ${x.rir}`:''}</div></div><button class="icon" data-a="exMenu" data-i="${i}">⋯</button></div>
+ return`<div class="card"><div class="row between gap"><div><div class="exname">${esc(e.name)} <button class="btn tiny" data-a="exTech" data-id="${x.exId}" style="vertical-align:middle">📷 Техника</button></div><div class="muted small">${x.lo?`Цель: ${x.sets.length}×${x.lo}–${x.hi}`:esc(e.muscle)}${x.rest?` · отдых ${fmtRest(x.rest)}`:''}${x.rir?` · RIR ${x.rir}`:''}</div></div><button class="icon" data-a="exMenu" data-i="${i}">⋯</button></div>
  <div class="muted small last">${esc(lastTxt)}</div>${x.note?`<div class="hint">↗ ${esc(x.note)}</div>`:''}${x.cue?`<details class="cue"><summary>📌 Техника</summary><div class="small">${esc(x.cue)}</div></details>`:''}
  <div class="sets"><div class="sethead"><span>#</span><span>кг</span><span>повторы</span><span></span></div>
  ${x.sets.map((s,j)=>{const ps=last?(last.sets[j]||last.sets.at(-1)):null;const phW=ps?ps.w:'';const phR=ps?ps.r:(x.lo||'');
@@ -916,7 +952,7 @@ function renderDay(){
  <div class="card"><div class="row between gap"><div><div class="title">${DN_FULL[dow]}${dow===tdow?' · сегодня':''}</div><div class="muted small">${di!=null?'🏋️ '+esc(wname):DAYTYPE[dow]==='sun'?'Выходной: заготовка и активность':'Восстановление и прогулка'}</div></div><span class="badge">≈ ${tot.kcal} ккал</span></div><div class="muted small" style="margin-top:6px">По меню: белок ~${tot.p} г (минимум ${t.prot} г) · цель ${t.kcal} ккал</div>
  <div class="tl">${items.map((it,i)=>{const ml=it.m&&MENU[dow][it.m]?MEALS[MENU[dow][it.m]]:null;return`<div class="tli ${it.ty||''} ${i===cur?'now':''} ${cur>=0&&i<cur?'past':''}"><div class="tm">${it.t}</div><div class="ic">${it.ic}</div><div><div class="nm">${esc(it.n.replace('{W}',wname))}${i===cur?' <span class="badge" style="font-size:10px;padding:2px 7px">сейчас</span>':''}</div>
  ${ml?`<div class="dish">${ml.e} ${esc(ml.n)}</div><div class="ds">${esc(ml.how)}${it.d?' '+esc(it.d):''}</div>${ingHtml(MENU[dow][it.m])}<div class="row between"><div class="kc">${ml.kcal} ккал · белок ${ml.p} г</div>${dow===tdow?`<button class="btn tiny ghostbtn" data-a="ateMeal" data-k="${MENU[dow][it.m]}">Съел ✓</button>`:''}</div>`:`<div class="ds">${esc(it.d||'')}</div>`}</div></div>`}).join('')}</div>
- ${di!=null&&dow===tdow?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
+ ${items.some(x=>x.ty==='shop'&&/Lidl|Żabka/.test(x.n))?`<button class="btn small wide" style="margin-bottom:8px" data-a="shopList">🛒 Открыть список покупок</button>`:''}${di!=null&&dow===tdow?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
  ${dow===tdow?`<div class="card"><div class="row between"><div class="title">Чек-лист дня</div><span class="muted small">${hcount}/${habDefs().length}${st?` · 🔥 серия ${st} дн.`:''}</span></div>
  ${habDefs().map(d=>`<button class="hab ${hb[d.id]?'on':''}" data-a="habit" data-id="${d.id}"><span class="hbox">${hb[d.id]?'✓':''}</span>${esc(habText(d.t))}</button>`).join('')}
  <div class="row between" style="margin-top:6px"><span class="muted small">${habNeed()} из ${habDefs().length} — день в серию 🔥</span><button class="btn tiny" data-a="habEdit">✏️ Изменить</button></div></div>${renderTodo()}${renderWeek()}`:''}
@@ -942,7 +978,7 @@ function renderPro(p){
  <div class="phases">${p.weeks.map((w,i)=>`<button class="ph ${ci&&ci.i===i?'cur':''} ${w.deload?'dl':''}" data-a="setWeek" data-p="${p.id}" data-k="${i}"><i style="height:${w.int}%"></i><span>${i+1}</span></button>`).join('')}</div>
  ${ci?`<div class="weekpill ${ci.w.deload?'dl':''}" style="margin-top:12px">Сейчас: ${esc(wkLabel(ci))}${ci.w.add?` · +${ci.w.add} подход в изоляции`:''}${ci.w.deload?' · ½ подходов, −15% веса':''}</div><p class="small" style="margin:8px 0 0">${esc(ci.w.desc)}</p><p class="muted small" style="margin:6px 0 0">Сделано на этой неделе: ${ci.done} из ${ci.len}. Неделя меняется сама каждый понедельник; нажми на столбик, чтобы выбрать вручную.</p>`:''}</div>
  ${p.days.map((d,di)=>`<div class="card"><div class="row between gap"><div><div class="muted small">День ${di+1} · ${DN[p.schedule.indexOf(di)]||''}</div><div class="title">${esc(d.name)}</div><div class="muted small">${esc(d.focus||'')}</div></div><button class="btn tiny" data-a="startDay" data-p="${p.id}" data-d="${di}">${di===nd&&act?'Следующая ▶':'Начать'}</button></div>
-  <div class="ptable">${d.ex.map((r,k)=>{const[id,,lo,hi,rest,cue]=r;const sets=planSets(r,k,ci);return`<details class="prow"><summary><span class="pn">${k+1}</span><span class="pname">${esc(exById(id).name)}</span><span class="psr"><b>${sets}×${lo}–${hi}</b><small>⏱ ${fmtRest(rest)}</small></span></summary><div class="small muted pcue">📌 ${esc(cue)}</div></details>`}).join('')}</div>
+  <div class="ptable">${d.ex.map((r,k)=>{const[id,,lo,hi,rest,cue]=r;const sets=planSets(r,k,ci);return`<details class="prow"><summary><span class="pn">${k+1}</span><span class="pname">${esc(exById(id).name)}</span><span class="psr"><b>${sets}×${lo}–${hi}</b><small>⏱ ${fmtRest(rest)}</small></span></summary><div class="small muted pcue">📌 ${esc(cue)} <button class="btn tiny" data-a="exTech" data-id="${id}">📷 Фото и видео</button></div></details>`}).join('')}</div>
   <div class="muted small" style="margin-top:8px">≈ ${Math.round((d.ex.reduce((a,r,k)=>a+planSets(r,k,ci)*(45+r[4]),0)/60+10)/5)*5} мин с разминкой · нажми на упражнение — техника</div></div>`).join('')}
  <div class="card"><div class="title">🔥 Разминка перед каждой тренировкой</div><ol class="steps small" style="margin-bottom:0">${p.warmup.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>
  <div class="card"><div class="title">📐 Правила программы</div><ul class="steps small" style="margin-bottom:0">${p.rules.map(x=>`<li>${mdText(x).replace(/<\/?p>/g,'')}</li>`).join('')}</ul></div>`;
@@ -1000,6 +1036,7 @@ function renderFood(){
  <div><span class="small muted">Жиры</span><div><b>${e.f}</b><span class="muted small"> / ${t.fat} г</span></div>${bar(e.f,t.fat)}</div>
  <div><span class="small muted">Углеводы</span><div><b>${e.c}</b><span class="muted small"> / ${t.carb} г</span></div>${bar(e.c,t.carb)}</div></div>
  <div class="row gap mt"><button class="btn primary" style="flex:1" data-a="addFoodSheet">+ Добавить еду</button><button class="btn" data-a="ask" data-q="2">✨ Что съесть?</button></div></div>
+ <button class="card" data-a="shopList" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;cursor:pointer"><span style="font-size:30px">🛒</span><span style="flex:1"><b>Список покупок</b><span class="muted small" style="display:block">Сб — большая закупка · Ср — докупка · Чт — Żabka. Польские названия, как на ценниках.</span></span><span class="badge">${Math.round(shopSum('sat')+shopSum('wed')+shopSum('thu'))} zł/нед</span></button>
  ${list.length?`<div class="card"><div class="title">Съедено сегодня</div>${list.map((x,i)=>`<div class="li"><div><b>${esc(x.name)}</b><div class="muted small">${x.kcal} ккал · Б${x.p} Ж${x.f} У${x.c}</div></div><button class="icon" data-a="delFood" data-i="${i}">✕</button></div>`).join('')}</div>`:''}
  ${dealsCard()}
  ${(()=>{const dw=(pday().getDay()+6)%7;const tt=dayTotal(dw);const eaten=new Set((S.food[todayKey()]||[]).map(x=>x.mk).filter(Boolean));
@@ -1038,7 +1075,7 @@ function shopSheet(){
  const m=shopMonth();const ck=S.shop||{};
  const block=k=>{const b=SHOP[k];return`<div class="card" style="background:var(--card2)"><div class="row between"><div class="title" style="font-size:16px">${esc(b.t)}</div><span class="badge">${Math.round(shopSum(k))} zł</span></div><div class="muted small" style="margin:4px 0 6px">${esc(b.when)}</div>
   ${b.items.map((it,i)=>{const id=k+i;return`<button class="hab shopi ${ck[id]?'on':''}" data-a="shopCheck" data-id="${id}"><span class="hbox">${ck[id]?'✓':''}</span><span style="flex:1"><b>${esc(it[0])}</b><span class="muted small" style="display:block">${esc(it[1])} · ${esc(it[2])}</span></span><span class="small">${it[3]} zł</span></button>`}).join('')}</div>`};
- openSheet(`<h2>🛒 Покупки · Lidl</h2>
+ openSheet(`<h2>🛒 Покупки · Lidl / Biedronka</h2>
  <div class="stats"><div class="stat"><span class="muted small">В неделю (еда)</span><b>${Math.round(m.week)} zł</b></div><div class="stat"><span class="muted small">В месяц всего</span><b>~${m.food+m.supp} zł</b><span class="muted small">еда ${m.food} + добавки ${m.supp}</span></div></div>
  <p class="muted small">Цены — ориентир по Lidl без акций. Списком можно пользоваться в любой сети — в Biedronce названия почти те же. Скидки дня — в карточке «🔥 Акции». В магазине показывай польские названия. С приложением <b>Lidl Plus</b> и акциями выйдет на 10–20% дешевле: курицу по 13–15 zł/kg бери сразу 2–3 кг и замораживай порциями.</p>
  ${block('sat')}${block('wed')}${block('thu')}${block('month')}${block('supp')}
@@ -1277,6 +1314,7 @@ const A={
   <button class="btn wide" data-a="replaceEx" data-i="${i}">Заменить упражнение</button>
   ${i>0?`<button class="btn wide" data-a="moveEx" data-i="${i}" data-d="-1">↑ Поднять выше</button>`:''}${i<n-1?`<button class="btn wide" data-a="moveEx" data-i="${i}" data-d="1">↓ Опустить ниже</button>`:''}
   <button class="btn wide" data-a="exHist" data-id="${x.exId}">📈 График прогресса</button>
+  <button class="btn wide" data-a="exTech" data-id="${x.exId}">📷 Фото и видео техники</button>
   <button class="btn wide" data-a="askEx" data-id="${x.exId}">✨ Техника от ИИ</button>
   <button class="btn wide danger-text" data-a="delEx" data-i="${i}">Удалить упражнение</button>`)},
  rmSet:el=>{S.active.exercises[+el.dataset.i].sets.pop();save();closeSheet();render()},
@@ -1319,7 +1357,7 @@ const A={
  addFoodSheet,
  weekMenu:weekMenuSheet,gemOpen:()=>{const q=$('#gemQ')?.value.trim()||'';draft=q;gemCopy(q)},gemQuick:el=>{const q=QUICKP[+el.dataset.i][1];draft=q;gemCopy(q)},
  pasteProg:()=>{const t=prompt('Вставь ответ Gemini с программой (блок JSON):');if(!t)return;progCand=[];const m=t.match(/\{[\s\S]*\}/);let o=null;try{o=JSON.parse(m?m[0]:t)}catch(e){}if(!o||!Array.isArray(o.days)){toast('Не нашёл программу в тексте');return}progCand.push(o);A.saveProg({dataset:{k:0}})},
- yearSheet,dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:shopSheet,prepSheet,
+ yearSheet,exTech,dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:shopSheet,prepSheet,
  shopCheck:el=>{S.shop??={};S.shop[el.dataset.id]=!S.shop[el.dataset.id];save();const y=$('#sw .sh').scrollTop;shopSheet();$('#sw .sh').scrollTop=y},
  shopReset:()=>{S.shop={};save();shopSheet()},
  ateMeal:el=>{const id=el.dataset.k;const m=MEALS[id];const mk=el.dataset.m||Object.entries(MENU[(pday().getDay()+6)%7]).find(([k,v])=>v===id)?.[0]||'';pushFood({name:m.n,kcal:m.kcal,p:m.p,f:m.f,c:m.c,mk:id+mk});render();toast('Записано в дневник: '+m.n)},
