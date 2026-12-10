@@ -36,6 +36,18 @@ KW_RU = {'kurczak': 'курица', 'filet': 'филе', 'udk': 'бёдра', 'i
 KW = ['kurczak', 'filet', 'udk', 'indyk', 'mielon', 'wołow', 'łoso', 'tuńczyk', 'jaj', 'twaróg', 'twarog',
       'skyr', 'wiejski', 'grecki', 'gouda', 'banan', 'jabłk', 'ziemniak', 'ryż', 'makaron', 'tortill',
       'passat', 'mrożon', 'białk', 'kreatyn']
+# Целые слова (с начала слова), чтобы «łoso» не ловилось в «włosom», а «jaj» — в «zajazd»
+KW_RE = {k: re.compile(r'(?<![a-ząćęłńóśźż])' + re.escape(k), re.I) for k in KW}
+KW_RE['jaj'] = re.compile(r'(?<![a-ząćęłńóśźż])jaj(a|ka|ko|ek|kami)?\b(?! ?\w*\s?(gotowan))', re.I)
+NONFOOD = re.compile(r'(obr\./min|akumulator|ładowark|przewod|wyświetlacz|zasilacz|prostownica|suszark|odkurzacz|termorobot|frytkownic|blender|ekspres|czajnik|toster|patelni|garnk|naczyni|garnek)', re.I)
+WATT = re.compile(r'\b\d+\s?W\b')
+
+
+def food_hits(text):
+    low = text.lower()
+    if NONFOOD.search(low) or WATT.search(text):
+        return []
+    return sorted({KW_RU[k] for k in KW if KW_RE[k].search(low)})
 
 
 def get(url, binary=False, tries=3):
@@ -58,7 +70,7 @@ def lidl_pages():
     print('Lidl flyers:', ids)
     out = []
     for fid in ids:
-        if any(x in fid for x in ('zabawek', 'alkohol', 'wina', 'moda', 'parkside')):
+        if any(x in fid for x in ('zabawek', 'alkohol', 'wina', 'moda', 'parkside', 'katalog')):
             continue
         j = get(f'https://endpoints.leaflets.schwarz/v4/flyer?flyer_identifier={fid}&region_id=0&region_code=0')
         if not j:
@@ -79,10 +91,9 @@ def lidl_pages():
         base = f.get('flyerUrlAbsolute') or f'https://www.lidl.pl/l/pl/gazetki/{fid}/ar/0'
         for p in f.get('pages', []):
             text = (p.get('keyWords') or '') + ' ' + (p.get('altText') or '')
-            low = text.lower()
-            if not any(k in low for k in KW):
+            hits = food_hits(text)
+            if not hits:
                 continue
-            hits = sorted({KW_RU[k] for k in KW if k in low})
             out.append({'store': 'Lidl', 'flyer': f"Lidl {f.get('title', '')}".strip(), 'page': p['number'], 'hits': hits,
                         'img': p.get('image'), 'zoom': p.get('zoom') or p.get('image'),
                         'link': base.split('?')[0].replace('/ar/0', f"/ar/{p['number']}"),
