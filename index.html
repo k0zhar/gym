@@ -927,7 +927,7 @@ const habText=t=>t.replace('{P}',targets().prot).replace('{STEPS}',stepGoal().to
 function habDay(k){let h=S.habits[k];if(Array.isArray(h)){const o={};h.forEach((v,i)=>{if(v)o['h'+i]=true});h=S.habits[k]=o}return h||{}}
 const habNeed=()=>Math.max(1,Math.ceil(habDefs().length*0.8));
 const habCount=k=>{const h=habDay(k);return habDefs().filter(d=>h[d.id]).length};
-function habStreak(){const ok=k=>habCount(k)>=habNeed();const d=pday();if(!ok(todayKey(d)))d.setDate(d.getDate()-1);let n=0;while(ok(todayKey(d))){n++;d.setDate(d.getDate()-1)}return n}
+function habStreak(){const ok=k=>habCount(k)>=habNeed(),fr=k=>{const e=evFor(k);return e&&e.tr===null};const d=pday();if(!ok(todayKey(d)))d.setDate(d.getDate()-1);let n=0,g=0;while(g++<800){const k=todayKey(d);if(ok(k))n++;else if(!fr(k))break;d.setDate(d.getDate()-1)}return n}
 const LVT=['Новичок','Ученик','Боец','Атлет','Зверь','Машина','Легенда'];
 function xpInfo(){let xp=0;
  for(const k in S.habits){const n=Object.keys(habDay(k)).length;xp+=n*5;if(n>=habNeed())xp+=20}
@@ -962,6 +962,19 @@ function habEdit(){openSheet(`<h2>✏️ Мои привычки</h2><p class="m
  <div class="row gap mt"><input id="habNew" placeholder="Например: 📖 Чтение 10 страниц" style="flex:1"><button class="btn primary" data-a="habAdd">+</button></div>
  <div class="muted small mt">Идеи — нажми, чтобы добавить:</div><div class="row gap" style="flex-wrap:wrap;margin-top:6px">${HABIDEAS.filter(x=>!habDefs().some(d=>d.t===x)).map(x=>`<button class="chip" data-a="habIdea" data-t="${esc(x)}">${esc(x)}</button>`).join('')}</div>
  <button class="btn small wide mt" data-a="habReset">Вернуть стандартные</button>`)}
+/* Особые дни: зал переносится, серия привычек не сгорает */
+const EVENTS={
+ '2026-12-15':{ic:'🎉',t:'Корпоратив',tr:null,tip:['Зала нет — «Низ А» переехал на четверг, неделя: Пн, Чт, Пт, Сб.','Днём ешь как обычно и добери белок до вечера — не голодай перед вечеринкой.','Перед выходом — протеин или творог: меньше опьянеешь и меньше съешь лишнего.','Пить: водка/виски/джин с колой zero или содовой — намного меньше калорий, чем пиво и коктейли.','Каждый бокал → стакан воды или колы zero. Закусывай мясом, рыбой, овощами.']},
+ '2026-12-16':{ic:'🛌',t:'Восстановление после корпоратива',tr:null,tip:['Зала нет (среда и так отдых).','Вода с щепоткой соли или электролиты, кола zero без кофеина.','Лёгкая еда с белком: яйца, бульон, рис, курица.','Прогулка 30 мин на воздухе — лучше любого лекарства.','Взвешивание сегодня не считается — вода искажает вес. Заготовку на Чт–Пт можно сделать на час позже.']},
+ '2026-12-17':{ic:'🔁',t:'Перенос: сегодня «Низ А»',tr:1,tip:['Тренировка со вторника. Если ещё есть слабость — веса −10%.']},
+ '2026-12-18':{ic:'🔁',t:'Перенос: сегодня «Верх Б»',tr:2,tip:[]},
+ '2026-12-19':{ic:'🔁',t:'Перенос: сегодня «Низ Б + плечи»',tr:3,tip:['Суббота с залом только на этой неделе: после работы обед → зал в 17:00 → закупка.']},
+ '2026-12-30':{ic:'🔁',t:'Перенос: сегодня «Верх Б»',tr:2,tip:['Тренировка с четверга — завтра праздник.']},
+ '2026-12-31':{ic:'🎆',t:'Новый год',tr:null,tip:['Зала нет. Днём — белок в каждом приёме, перед праздником протеин или творог.','На столе: мясо, рыба, салаты — сначала их, потом остальное.','Алкоголь — как решишь, но между бокалами вода или кола zero.','Без чувства вины: один вечер не ломает год. Главное — 1 января не продолжать.']},
+ '2027-01-01':{ic:'😴',t:'1 января — отдых',tr:null,tip:['Вода, прогулка, нормальная еда с белком (остатки мяса со стола — отлично).','Взвешивания 1–4 января не считай — уйдёт вода и соль.','Завтра «Низ Б» — и снова по плану 💪']},
+ '2027-01-02':{ic:'🔁',t:'Перенос: сегодня «Низ Б + плечи»',tr:3,tip:['Тренировка с пятницы. Первая в году — отличный старт.']},
+};
+const evFor=k=>EVENTS[k]||(S.events||{})[k];
 const START=[
  ['inst','📲','Поставь приложение на экран «Домой»','Safari → кнопка «Поделиться» → «На экран „Домой“». Дальше открывай только с иконки.',()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone],
  ['bw','⚖️','Взвесься утром натощак и внеси вес','После туалета, до еды и воды, на весах S400. Вкладка «Прогресс» → вес.',()=>S.bodyweight.length>1||!!S.bodyweight.find(b=>b.date>=todayKey(new Date(Date.now()-864e5*2)))],
@@ -1028,14 +1041,15 @@ function renderJourney(){
 }
 function renderDay(){
  const now=new Date();const tdow=(pday().getDay()+6)%7;const dow=planDow??tdow;const t=targets();
- const ap=progById(S.activeProgram);const sp=ap&&ap.schedule?ap:PRO;const di=sp.schedule[dow];const wname=di!=null?sp.days[di].name:'';
- const items=PLAN[DAYTYPE[dow]].slice();if(dow===3)items.splice(items.findIndex(x=>x.m==='p')+1,0,{t:'20:50',ic:'🛒',n:'Żabka: готовые блюда (акция Чт)',d:'2 штуки: ужин сейчас + обед в субботу. Смотри на белок ≥ 25 г.',ty:'shop'});const tot=dayTotal(dow);const mins=x=>{const[h,m]=x.split(':').map(Number);return(h<5?h+24:h)*60+m};
+ const ap=progById(S.activeProgram);const sp=ap&&ap.schedule?ap:PRO;const dKey=addD(wkStart(),dow);const ev=evFor(dKey);const di=ev&&'tr' in ev?ev.tr:sp.schedule[dow];const wname=di!=null?sp.days[di].name:'';
+ let items=PLAN[DAYTYPE[dow]].slice();if(ev&&ev.tr==null)items=items.filter(x=>!(x.ty==='gym'&&/Тренировка/.test(x.n))&&x.m!=='p');if(ev&&ev.tr!=null&&!items.some(x=>/Тренировка/.test(x.n))){items.push({t:dow===5?'17:00':'19:00',ic:'🏋️',n:'Тренировка: {W}',d:'Перенесённая тренировка. Разминка 10 мин → программа.',ty:'gym'});items.sort((a,b)=>{const m=x=>{const[h,mm]=x.t.split(':').map(Number);return(h<5?h+24:h)*60+mm};return m(a)-m(b)})}if(dow===3)items.splice(items.findIndex(x=>x.m==='p')+1,0,{t:'20:50',ic:'🛒',n:'Żabka: готовые блюда (акция Чт)',d:'2 штуки: ужин сейчас + обед в субботу. Смотри на белок ≥ 25 г.',ty:'shop'});const tot=dayTotal(dow);const mins=x=>{const[h,m]=x.split(':').map(Number);return(h<5?h+24:h)*60+m};
  const nm=(now.getHours()<5?now.getHours()+24:now.getHours())*60+now.getMinutes();let cur=-1;if(dow===tdow)items.forEach((it,i)=>{if(mins(it.t)<=nm)cur=i});
  const hb=habDay(todayKey(pday()));const st=habStreak();const hcount=habCount(todayKey(pday()));
  return`${renderStart()}${S.profile.goal==='plan'?renderYear():renderJourney()}${renderLevel()}
+ ${(()=>{const up=Object.keys(EVENTS).filter(k=>k>=todayKey(pday())&&EVENTS[k].tr===null).sort()[0];return up&&up!==dKey&&up<=addD(todayKey(pday()),7)?`<div class="card"><div class="small">📅 Скоро: <b>${EVENTS[up].ic} ${esc(EVENTS[up].t)}</b> · ${fmtDate(up)} — план уже подстроен</div></div>`:''})()}
  <div class="chips">${['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map((n,i)=>`<button class="chip ${i===dow?'on':''}" data-a="planDow" data-d="${i}">${n}${i===tdow?' •':''}</button>`).join('')}</div>
  <div class="card"><div class="row between gap"><div><div class="title">${DN_FULL[dow]}${dow===tdow?' · сегодня':''}</div><div class="muted small">${di!=null?'🏋️ '+esc(wname):DAYTYPE[dow]==='sun'?'Выходной: заготовка и активность':'Восстановление и прогулка'}</div></div><span class="badge">≈ ${tot.kcal} ккал</span></div><div class="muted small" style="margin-top:6px">По меню: белок ~${tot.p} г (минимум ${t.prot} г) · цель ${t.kcal} ккал</div>
- <div class="tl">${items.map((it,i)=>{const ml=it.m&&MENU[dow][it.m]?MEALS[MENU[dow][it.m]]:null;return`<div class="tli ${it.ty||''} ${i===cur?'now':''} ${cur>=0&&i<cur?'past':''}"><div class="tm">${it.t}</div><div class="ic">${it.ic}</div><div><div class="nm">${esc(it.n.replace('{W}',wname))}${i===cur?' <span class="badge" style="font-size:10px;padding:2px 7px">сейчас</span>':''}</div>
+ ${ev?`<div class="card" style="background:var(--card2);margin:10px 0"><b>${ev.ic} ${esc(ev.t)}</b>${ev.tip.length?`<ul class="steps small" style="margin:6px 0 0">${ev.tip.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${ev.tr===null?'<div class="muted small" style="margin-top:6px">❄️ Серия привычек сегодня не сгорит.</div>':''}</div>`:''}<div class="tl">${items.map((it,i)=>{const ml=it.m&&MENU[dow][it.m]?MEALS[MENU[dow][it.m]]:null;return`<div class="tli ${it.ty||''} ${i===cur?'now':''} ${cur>=0&&i<cur?'past':''}"><div class="tm">${it.t}</div><div class="ic">${it.ic}</div><div><div class="nm">${esc(it.n.replace('{W}',wname))}${i===cur?' <span class="badge" style="font-size:10px;padding:2px 7px">сейчас</span>':''}</div>
  ${ml?`<div class="dish">${ml.e} ${esc(ml.n)}</div><div class="ds">${esc(ml.how)}${it.d?' '+esc(it.d):''}</div>${ingHtml(MENU[dow][it.m])}<div class="row between"><div class="kc">${ml.kcal} ккал · белок ${ml.p} г</div>${dow===tdow?`<button class="btn tiny ghostbtn" data-a="ateMeal" data-k="${MENU[dow][it.m]}">Съел ✓</button>`:''}</div>`:`<div class="ds">${esc(it.d||'')}</div>`}</div></div>`}).join('')}</div>
  ${items.some(x=>x.ty==='shop'&&/Lidl|Żabka/.test(x.n))?`<button class="btn small wide" style="margin-bottom:8px" data-a="shopList">🛒 Открыть список покупок</button>`:''}${di!=null&&dow===tdow?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
  ${dow===tdow?`<div class="card"><div class="row between"><div class="title">Чек-лист дня</div><span class="muted small">${hcount}/${habDefs().length}${st?` · 🔥 серия ${st} дн.`:''}</span></div>
