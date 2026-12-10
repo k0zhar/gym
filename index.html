@@ -515,6 +515,7 @@ const PLAN={
 const GOALS={mass:'Набор мышечной массы',recomp:'Рекомпозиция (мышцы + минус жир)',keep:'Поддержание формы',cut:'Сушка / похудение'};
 const ACT={'1.375':'1–3 тренировки в неделю, сидячая работа','1.45':'4–5 тренировок, работа на ногах, шагов мало','1.55':'3–5 тренировок + 8–10 тыс. шагов','1.725':'6–7 тренировок / тяжёлая физ. работа'};
 const QUICKP=[
+ ['📅 Отчёт за неделю','Сделай мой отчёт за неделю: тренировки (объём, рост весов, пропуски), вес тела, питание и привычки. Оцени по 10-балльной шкале и дай 3 конкретные задачи на следующую неделю.'],
  ['📊 Разбор прогресса','Проанализируй мой прогресс по тренировкам и весу тела. Что идёт хорошо, где застой и что конкретно изменить на следующей неделе?'],
  ['🗓 Программа под меня','Составь мне оптимальную программу тренировок под мою цель и профиль (учти заметки). Коротко объясни логику, затем дай программу в JSON-блоке в нужном формате.'],
  ['🍗 Что приготовить?','Предложи 3 быстрых блюда в аэрогриле, чтобы добрать мою норму КБЖУ на сегодня. С граммовками, температурой и временем.'],
@@ -942,7 +943,13 @@ async function send(text){
  }catch(e){S.chat.push({role:'model',err:true,text:'⚠️ Ошибка: '+e.message+'\n\nПроверь API-ключ и модель в настройках (⚙︎ вверху справа).'})}
  busy=false;if(S.chat.length>80)S.chat=S.chat.slice(-80);save();if(tab==='ai'){render();scrollBottom()}
 }
-function ask(text){tab='ai';if(!S.settings.apiKey){draft=text;closeSheet();render();toast('Сначала добавь API-ключ Gemini');return}send(text)}
+function ask(text){tab='ai';if(!S.settings.apiKey){draft=text;closeSheet();render();return}send(text)}
+function gemCopy(q){
+ const text=sysPrompt().replace(/Приложение само сохранит программу\.$/,'Пользователь вставит его в приложение.')+'\n\n— — —\nМОЙ ВОПРОС: '+(q||'Посмотри на мои данные и скажи, как я иду к цели и что улучшить на этой неделе.');
+ const done=()=>{toast('Скопировано — в Gemini нажми «Вставить»');window.open('https://gemini.google.com/app','_blank')};
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(done,()=>{fallbackCopy(text);done()});else{fallbackCopy(text);done()}
+}
+function fallbackCopy(t){const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove()}
 function scrollBottom(){requestAnimationFrame(()=>scrollTo(0,document.body.scrollHeight))}
 function md(src){
  let out='';const parts=src.split(/```([a-zA-Z]*)\n?([\s\S]*?)```/g);
@@ -973,11 +980,19 @@ function resolveEx(ref){
  const id='c_'+uid();S.customEx.push({id,name:ref||'Упражнение',muscle:'Другое',inc:2.5});return id;
 }
 function renderAI(){
- if(!S.settings.apiKey)return`<div class="card hero"><div style="font-size:40px">✨</div><h2>Подключи Gemini</h2>
- <p class="muted small">ИИ-тренер работает на твоём аккаунте Google. Нужен бесплатный API-ключ (это не то же самое, что подписка, но получить его — 1 минута):</p>
- <ol class="steps small"><li>Открой <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> и войди в свой Google-аккаунт.</li><li>Нажми <b>Create API key</b> и скопируй ключ (начинается с AIza…).</li><li>Вставь его сюда.</li></ol>
- <input id="keyIn" placeholder="AIza…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn primary wide" data-a="saveKey">Сохранить и подключить</button>
- <p class="muted small" style="margin-bottom:0">Ключ хранится только на этом телефоне и отправляется напрямую в Google.</p></div>`;
+ if(!S.settings.apiKey)return`<div class="card hero"><div style="font-size:40px">✨</div><h2>ИИ-тренер через твой Gemini Pro</h2>
+ <p class="muted small">Пиши вопрос — я соберу всё о тебе (профиль, норму КБЖУ, неделю цикла, последние тренировки, вес, еду за сегодня), скопирую и открою Gemini. Там просто нажми «Вставить» и отправь. Работает по твоей подписке, бесплатно.</p>
+ <textarea id="gemQ" rows="3" placeholder="Например: как прошла неделя? Что поменять, чтобы быстрее ушёл живот?">${esc(draft)}</textarea>
+ <button class="btn primary wide" data-a="gemOpen">📋 Скопировать и открыть Gemini</button></div>
+ <div class="chips">${QUICKP.map((q,i)=>`<button class="chip" data-a="gemQuick" data-i="${i}">${q[0]}</button>`).join('')}</div>
+ <div class="card"><div class="title" style="font-size:15px">Советы</div><ul class="steps small">
+ <li>Создай в Gemini отдельный чат «Тренер» и продолжай в нём — он будет помнить разговор.</li>
+ <li>Раз в неделю (в воскресенье) спрашивай «Отчёт за неделю» — данные в нём всегда свежие.</li>
+ <li>Фото формы или еды прикрепляй прямо в Gemini.</li>
+ <li>Если Gemini предложит программу в формате JSON — скопируй ответ и нажми «Вставить программу» ниже.</li></ul>
+ <button class="btn small wide" data-a="pasteProg">📥 Вставить программу из Gemini</button>
+ <details style="margin-top:10px"><summary class="muted small">У меня есть платный API-ключ Gemini</summary>
+ <input id="keyIn" placeholder="AIza…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn wide" data-a="saveKey">Подключить чат прямо в приложении</button></details></div>`;
  progCand=[];
  const welcome=`<div class="welcome"><div class="big">🏋️</div><h2>Привет! Я твой ИИ-тренер</h2><p class="muted small">Я вижу твой профиль, тренировки, вес и питание. Спроси что угодно или выбери быструю команду ниже. Можно прислать фото — оценю форму, технику или посчитаю КБЖУ блюда.</p></div>`;
  return`<div class="chat">${S.chat.length?S.chat.map(m=>`<div class="msg ${m.role==='model'?'model':'user'} ${m.err?'err':''}">${m.role==='model'?md(m.text):(m.img?'📷 ':'')+esc(m.text).replace(/\n/g,'<br>')}</div>`).join(''):welcome}
@@ -997,8 +1012,8 @@ async function fetchDeals(silent){
   if(!res.ok)throw new Error(res.status===404?'сборщик ещё ни разу не запускался':'HTTP '+res.status);
   const D=await res.json();
   (D.deals||[]).forEach(d=>{d.off=d.off||(d.regular&&d.regular>d.price?Math.round((1-d.price/d.regular)*100):0)});
-  S.deals={date:D.date,at:Date.now(),generated:D.generated,pages:D.pages_checked,deals:D.deals||[]};S.dealsErr=null;save();
-  if(!silent)toast(`Акций: ${S.deals.deals.length}`);
+  S.deals={date:D.date,at:Date.now(),generated:D.generated,mode:D.mode,pages:D.pages_checked,list:D.pages||[],deals:D.deals||[]};S.dealsErr=null;save();
+  if(!silent)toast(S.deals.deals.length?`Акций: ${S.deals.deals.length}`:`Страниц газеток: ${S.deals.list.length}`);
  }catch(e){S.dealsErr=e.message;if(!silent)toast('Не удалось: '+e.message)}
  dealsBusy=false;if(tab==='food'||$('#sw').classList.contains('on'))render();
 }
@@ -1007,14 +1022,32 @@ const storeBadge=n=>{const c=STORE_COLORS[n.toLowerCase().split(' ')[0]]||'#444'
 const zl=v=>v.toFixed(2).replace('.',',');
 const dealRow=(d,i)=>`<div class="li"><img src="${esc(d.img)}" loading="lazy" alt="" data-a="dealPage" data-i="${i}" style="width:46px;height:64px;object-fit:cover;border-radius:6px;flex:none;margin-right:10px;background:#222"><div style="min-width:0;flex:1"><div>${storeBadge(d.store)} <span class="muted small">${esc(d.valid)}</span></div><b>${esc(d.product)}</b>${d.item?` <span class="muted small">· ${esc(d.item)}</span>`:''}${d.condition?`<div class="muted small">⚠️ ${esc(d.condition)}</div>`:''}<a class="small" data-a="dealPage" data-i="${i}">стр. ${d.page} газетки ${d.verified?'✓':''}</a></div><div style="text-align:right;white-space:nowrap"><b style="color:var(--acc);font-size:17px">${zl(d.price)} zł</b><div class="muted small">${esc(d.unit)}${d.regular?` · <s>${zl(d.regular)}</s>`:''}${d.off?` · −${d.off}%`:''}</div></div></div>`;
 const dealsTop=D=>D.deals.map((d,i)=>[d,i]).filter(([d])=>d.off>=15||/курица|бёдра|индейка|фарш|лосось|яйца|творог|скир/.test(d.item||'')).slice(0,6);
+let pgStore='Lidl';
+const pgThumb=(p,i)=>`<div data-a="flyerPage" data-i="${i}" style="flex:none;width:96px;cursor:pointer"><img src="${esc(p.img)}" loading="lazy" alt="" style="width:96px;height:136px;object-fit:cover;border-radius:8px;background:#222;display:block"><div class="muted small" style="line-height:1.2;margin-top:3px">${p.hits?.length?esc(p.hits.slice(0,2).join(', ')):'стр. '+p.page}</div></div>`;
 function dealsCard(){
  const D=S.deals;const fresh=D&&D.date===todayKey();
- return`<div class="card"><div class="row between"><div class="title">🔥 Акции в газетках</div><button class="btn tiny" data-a="dealsRefresh" ${dealsBusy?'disabled':''}>${dealsBusy?'…':'Обновить'}</button></div>
- ${D?`<div class="muted small" style="margin:2px 0 6px">${fresh?'Сегодня':'От '+fmtDate(D.date)} · Lidl + Biedronka · прочитано ${D.pages||'?'} стр. · ${D.deals.length} акций</div>
+ if(D&&D.deals?.length)return`<div class="card"><div class="row between"><div class="title">🔥 Акции в газетках</div><button class="btn tiny" data-a="dealsRefresh" ${dealsBusy?'disabled':''}>${dealsBusy?'…':'Обновить'}</button></div>
+ <div class="muted small" style="margin:2px 0 6px">${fresh?'Сегодня':'От '+fmtDate(D.date)} · Lidl + Biedronka · ${D.deals.length} акций</div>
  ${dealsTop(D).map(([d,i])=>dealRow(d,i)).join('')||'<div class="muted small empty">На твои продукты акций нет</div>'}
- <div class="muted small" style="margin:6px 0">Нажми на фото — откроется страница газетки, с которой взята цена. ✓ — цена найдена ещё и в тексте газетки Lidl.</div>
- ${D.deals.length?`<button class="btn small wide" data-a="dealsAll">Все акции (${D.deals.length})</button>`:''}`
- :`<p class="muted small">${S.dealsErr?'Пока нет данных: '+esc(S.dealsErr)+'.':'Загружаю…'} Каждое утро сборщик на GitHub читает газетки Lidl и Biedronka и кладёт сюда цены.</p>`}</div>`;
+ <div class="muted small" style="margin:6px 0">Нажми на фото — откроется страница газетки, с которой взята цена.</div>
+ <button class="btn small wide" data-a="dealsAll">Все акции (${D.deals.length})</button></div>`;
+ const L=(D?.list||[]).map((p,i)=>[p,i]);const stores=[...new Set(L.map(([p])=>p.store))];if(!stores.includes(pgStore))pgStore=stores[0]||'Lidl';
+ const cur=L.filter(([p])=>p.store===pgStore);
+ return`<div class="card"><div class="row between"><div class="title">🗞 Газетки: страницы с твоими продуктами</div><button class="btn tiny" data-a="dealsRefresh" ${dealsBusy?'disabled':''}>${dealsBusy?'…':'⟳'}</button></div>
+ ${D?`<div class="muted small" style="margin:2px 0 8px">${fresh?'Обновлено сегодня утром':'От '+fmtDate(D.date)} · пролистай и найди цены на курицу, творог, скир, яйца, лосось</div>
+ <div class="row gap" style="margin-bottom:8px">${stores.map(st=>`<button class="chip ${st===pgStore?'on':''}" data-a="pgStore" data-s="${esc(st)}">${storeBadge(st)} ${L.filter(([p])=>p.store===st).length}</button>`).join('')}</div>
+ <div style="display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch">${cur.map(([p,i])=>pgThumb(p,i)).join('')||'<div class="muted small">Пусто</div>'}</div>
+ <div class="muted small" style="margin-top:6px">Lidl — отобраны по тексту газетки. Biedronka — разделы «мясо», «молочка», «овощи» и первые страницы основной газетки.</div>`
+ :`<p class="muted small">${S.dealsErr?'Пока нет данных: '+esc(S.dealsErr)+'.':'Загружаю…'} Каждое утро сборщик на GitHub берёт свежие газетки Lidl и Biedronka.</p>`}</div>`;
+}
+function flyerPage(el){
+ const D=S.deals,i=+el.dataset.i,p=D?.list?.[i];if(!p)return;
+ const same=D.list.map((x,k)=>[x,k]).filter(([x])=>x.store===p.store),pos=same.findIndex(([,k])=>k===i);
+ const prev=same[pos-1]?.[1],next=same[pos+1]?.[1];
+ openSheet(`<h2>${storeBadge(p.store)} ${esc(p.flyer)} · стр. ${p.page}</h2>${p.hits?.length?`<p class="muted small">На странице: ${esc(p.hits.join(', '))}</p>`:''}
+ <img src="${esc(p.zoom||p.img)}" alt="" style="width:100%;border-radius:10px;background:#222">
+ <div class="row gap" style="margin-top:8px"><button class="btn small" style="flex:1" data-a="flyerPage" data-i="${prev??i}" ${prev==null?'disabled':''}>← Назад</button><button class="btn small" style="flex:1" data-a="flyerPage" data-i="${next??i}" ${next==null?'disabled':''}>Дальше →</button></div>
+ <p><a class="btn small wide" href="${esc(p.link)}" target="_blank" rel="noopener">Открыть газетку на сайте ↗</a></p>`);
 }
 function dealsSheet(){
  const D=S.deals;if(!D)return;
@@ -1119,7 +1152,9 @@ const A={
  eatRecipe:el=>{const r=RECIPES.find(x=>x.id===el.dataset.id);pushFood({name:r.name,kcal:r.kcal,p:r.p,f:r.f,c:r.c});closeSheet();tab='food';render();toast('Добавлено в дневник')},
  askRecipe:el=>{const r=RECIPES.find(x=>x.id===el.dataset.id);ask(`Дай 3 вариации рецепта «${r.name}» для аэрогриля Xiaomi: другие маринады/специи и с чем подать, чтобы вписаться в мою норму КБЖУ.`)},
  addFoodSheet,
- weekMenu:weekMenuSheet,dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,shopList:shopSheet,prepSheet,
+ weekMenu:weekMenuSheet,gemOpen:()=>{const q=$('#gemQ')?.value.trim()||'';draft=q;gemCopy(q)},gemQuick:el=>{const q=QUICKP[+el.dataset.i][1];draft=q;gemCopy(q)},
+ pasteProg:()=>{const t=prompt('Вставь ответ Gemini с программой (блок JSON):');if(!t)return;progCand=[];const m=t.match(/\{[\s\S]*\}/);let o=null;try{o=JSON.parse(m?m[0]:t)}catch(e){}if(!o||!Array.isArray(o.days)){toast('Не нашёл программу в тексте');return}progCand.push(o);A.saveProg({dataset:{k:0}})},
+ dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:shopSheet,prepSheet,
  shopCheck:el=>{S.shop??={};S.shop[el.dataset.id]=!S.shop[el.dataset.id];save();const y=$('#sw .sh').scrollTop;shopSheet();$('#sw .sh').scrollTop=y},
  shopReset:()=>{S.shop={};save();shopSheet()},
  ateMeal:el=>{const id=el.dataset.k;const m=MEALS[id];const mk=el.dataset.m||Object.entries(MENU[(pday().getDay()+6)%7]).find(([k,v])=>v===id)?.[0]||'';pushFood({name:m.n,kcal:m.kcal,p:m.p,f:m.f,c:m.c,mk:id+mk});render();toast('Записано в дневник: '+m.n)},

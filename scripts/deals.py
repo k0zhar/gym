@@ -8,7 +8,8 @@ read from, so the app can show that page as proof.
 Lidl pages also come with the flyer's own text layer; a Lidl price that
 does not appear in that text is dropped.
 
-Needs env GEMINI_API_KEY. Standard library only.
+Without GEMINI_API_KEY (or if Gemini refuses) it runs in free mode: deals.json
+lists only the flyer pages that show products from our list. Standard library only.
 """
 import base64, datetime as dt, html, json, os, re, sys, time, urllib.parse, urllib.request
 
@@ -27,6 +28,11 @@ ITEMS = {
     'makaron': 'паста', 'tortill': 'тортильи', 'passata': 'пассата', 'warzywa mrożone': 'мороженые овощи',
     'owoce mrożone': 'мороженые ягоды', 'białko': 'протеин', 'kreatyn': 'креатин',
 }
+KW_RU = {'kurczak': 'курица', 'filet': 'филе', 'udk': 'бёдра', 'indyk': 'индейка', 'mielon': 'фарш', 'wołow': 'говядина',
+         'łoso': 'лосось', 'tuńczyk': 'тунец', 'jaj': 'яйца', 'twaróg': 'творог', 'twarog': 'творог', 'skyr': 'скир',
+         'wiejski': 'serek wiejski', 'grecki': 'греч. йогурт', 'gouda': 'сыр', 'banan': 'бананы', 'jabłk': 'яблоки',
+         'ziemniak': 'картофель', 'ryż': 'рис', 'makaron': 'паста', 'tortill': 'тортильи', 'passat': 'пассата',
+         'mrożon': 'заморозка', 'białk': 'белок', 'kreatyn': 'креатин'}
 KW = ['kurczak', 'filet', 'udk', 'indyk', 'mielon', 'wołow', 'łoso', 'tuńczyk', 'jaj', 'twaróg', 'twarog',
       'skyr', 'wiejski', 'grecki', 'gouda', 'banan', 'jabłk', 'ziemniak', 'ryż', 'makaron', 'tortill',
       'passat', 'mrożon', 'białk', 'kreatyn']
@@ -76,7 +82,8 @@ def lidl_pages():
             low = text.lower()
             if not any(k in low for k in KW):
                 continue
-            out.append({'store': 'Lidl', 'flyer': f"Lidl {f.get('title', '')}".strip(), 'page': p['number'],
+            hits = sorted({KW_RU[k] for k in KW if k in low})
+            out.append({'store': 'Lidl', 'flyer': f"Lidl {f.get('title', '')}".strip(), 'page': p['number'], 'hits': hits,
                         'img': p.get('image'), 'zoom': p.get('zoom') or p.get('image'),
                         'link': base.split('?')[0].replace('/ar/0', f"/ar/{p['number']}"),
                         'text': text, 'valid': f'{fmt(start)}–{fmt(end)}'})
@@ -124,8 +131,12 @@ def biedronka_pages():
             except Exception:  # noqa: BLE001
                 imgs = []
             print('Biedronka flyer:', slug, len(imgs), 'pages')
-            for n, img in imgs[:70]:
-                out.append({'store': 'Biedronka', 'flyer': title, 'page': n, 'img': img, 'zoom': img,
+            big = 'codziennie' in slug
+            if big and '-l-' in slug:
+                continue  # regional twin of the "-p-" flyer
+            hits = ['мясо'] if 'mieso' in slug else ['молочка'] if 'nabia' in slug else ['овощи/фрукты'] if 'owoce' in slug else []
+            for n, img in imgs[:14 if big else 70]:
+                out.append({'store': 'Biedronka', 'flyer': title, 'page': n, 'img': img, 'zoom': img, 'hits': hits,
                             'link': f'{url}#page={n}', 'text': None, 'valid': ''})
             continue
         doc = re.search(r'startDocument\s*=\s*"([^"]+)"', s)
@@ -141,7 +152,7 @@ def biedronka_pages():
         print('Biedronka flyer:', slug, n, 'pages')
         for i in range(1, min(n, 40) + 1):
             img = f'https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder={sub}&doc={doc}&page={i}'
-            out.append({'store': 'Biedronka', 'flyer': title, 'page': i, 'img': img, 'zoom': img,
+            out.append({'store': 'Biedronka', 'flyer': title, 'page': i, 'img': img, 'zoom': img, 'hits': [],
                         'link': f'{url}#page={i}', 'text': None, 'valid': ''})
     return out
 
@@ -169,6 +180,10 @@ PROMPT = f"""Ты читаешь страницы польской газетк�
 Ответ: JSON {{"deals":[...]}}."""
 
 
+class GeminiUnavailable(Exception):
+    pass
+
+
 def gemini(images):
     parts = [{'text': PROMPT}]
     for b in images:
@@ -188,7 +203,7 @@ def gemini(images):
             msg = e.read()[:400]
             print('  gemini HTTP', e.code, msg, file=sys.stderr)
             if e.code in (400, 401, 403, 404):  # key/model/billing problem: retrying won't help
-                raise SystemExit(f'Gemini API error {e.code}: {msg!r}')
+                raise GeminiUnavailable(f'{e.code}: {msg!r}')
             if e.code in (429, 500, 503):
                 time.sleep(30 * (i + 1))
                 continue
@@ -206,11 +221,7 @@ def price_in_text(price, text):
     return cents in t or f'{price:.2f}'.replace('.', ',') in t
 
 
-def main():
-    if not KEY:
-        sys.exit('GEMINI_API_KEY is not set')
-    pages = lidl_pages() + biedronka_pages()
-    print('Pages to read:', len(pages))
+def read_with_ai(pages):
     deals, checked = [], 0
     for i in range(0, len(pages), 8):
         batch = pages[i:i + 8]
@@ -248,18 +259,33 @@ def main():
                           'condition': str(d.get('condition', ''))[:120], 'valid': str(d.get('valid') or pg['valid'])[:40],
                           'flyer': pg['flyer'], 'page': pg['page'], 'img': pg['img'], 'zoom': pg['zoom'], 'url': pg['link'],
                           'verified': verified})
-        time.sleep(7)  # stay under the free-tier rate limit
+        time.sleep(7)  # stay under the rate limit
     seen, uniq = set(), []
     for d in sorted(deals, key=lambda d: (-d['off'], d['price'])):
         k = (d['store'], d['product'].lower(), d['price'])
         if k not in seen:
             seen.add(k)
             uniq.append(d)
+    return uniq, checked
+
+
+def main():
+    pages = lidl_pages() + biedronka_pages()
+    print('Flyer pages with our products:', len(pages))
+    deals, checked, mode = [], 0, 'pages'
+    if KEY:
+        try:
+            deals, checked = read_with_ai(pages)
+            mode = 'ai'
+        except GeminiUnavailable as e:
+            print('Gemini unavailable, free mode only:', e)
     out = {'date': TODAY.isoformat(), 'generated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes'),
-           'pages_checked': checked, 'deals': uniq}
+           'mode': mode, 'pages_checked': checked or len(pages),
+           'pages': [{k: p[k] for k in ('store', 'flyer', 'page', 'img', 'zoom', 'link', 'valid', 'hits')} for p in pages],
+           'deals': deals}
     with open('deals.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print('Deals:', len(uniq))
+    print('Mode:', mode, '| pages:', len(pages), '| deals:', len(deals))
 
 
 if __name__ == '__main__':
