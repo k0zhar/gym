@@ -683,8 +683,8 @@ const QUICKP=[
 const LS='gymapp.v1';
 const DEF={profile:{sex:'m',age:25,height:178,weight:75,goal:'plan',activity:1.45,notes:''},
  settings:{apiKey:'',model:'gemini-3.5-flash-lite',rest:120,models:[]},
- activeProgram:'pro5',cycleStart:{pro5:'2026-12-07'},habits:{},customPrograms:[],customEx:[],workouts:[],active:null,bodyweight:[],food:{},chat:[]};
-let S=load();S.activeProgram='pro5';if(S.proDays?.length===4)PRO.days=S.proDays;S.cycleStart??={};if(!S.cycleStart.pro5||S.cycleStart.pro5>'2026-12-07')S.cycleStart.pro5='2026-12-07';S.habits??={};S.trip??={s:'2027-06-12',e:'2027-06-21'};S.todo??=[];S.goals??={};S.wgoals??={};
+ activeProgram:'pro5',cycleStart:{pro5:'2026-12-14'},habits:{},customPrograms:[],customEx:[],workouts:[],active:null,bodyweight:[],food:{},chat:[]};
+let S=load();S.activeProgram='pro5';if(S.proDays?.length===4)PRO.days=S.proDays;S.cycleStart??={};if(!S.cycleStart.pro5||S.cycleStart.pro5!=='2026-12-14')S.cycleStart.pro5='2026-12-14';S.habits??={};S.trip??={s:'2027-06-12',e:'2027-06-21'};S.todo??=[];S.goals??={};S.wgoals??={};
 /* личная ссылка: #setup=<base64 JSON профиля> — данные остаются только на телефоне, на сервер не уходят */
 try{const m=location.hash.match(/setup=([^&]+)/);if(m){history.replaceState(null,'',location.pathname);const o=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));
  if(o.profile&&!S.setupAt){S.setupAt=Date.now();Object.assign(S.profile,o.profile);if(o.weight&&!S.bodyweight.length)S.bodyweight=[{date:todayKey(),w:o.weight}];save();setTimeout(()=>toast('Профиль загружен ✓'),500)}}}catch(e){}
@@ -747,7 +747,7 @@ function elapsed(){const s=Math.floor((Date.now()-S.active.startedAt)/1000);cons
 /* ================= nutrition ================= */
 /* ================= YEAR PLAN ================= */
 const YEAR=[
- {id:1,e:'🔄',n:'Возвращение и сила',s:'2026-12-11',f:'2027-02-07',adj:-100,pk:2.0,steps:8000,
+ {id:1,e:'🔄',n:'Возвращение и сила',s:'2026-12-14',f:'2027-02-07',adj:-100,pk:2.0,steps:8000,
   goal:'Вернуть форму после перерыва, поставить технику и рабочие веса, чуть подсушить талию перед набором.',
   expect:'≈ 73 кг · талия −1…2 см · веса как в сентябре и выше',
   train:['Программа «Про-4»: 4 тренировки в неделю (Пн, Вт, Чт, Пт), цикл 6 недель (6-я — разгрузка).','Первые 2 недели — RIR 3–4 (оставляй 3–4 повтора в запасе), техника важнее веса.','Праздники 24.12–1.01: минимум 3 тренировки в неделю — это нормально.'],
@@ -788,7 +788,7 @@ const YEAR=[
   train:['«Про-4», веса держим, в последние 2 недели объём −20%.','Последняя неделя — проверка максимумов и большое фото.'],
   food:['Как в фазе «Форма к Грузии»: −350 ккал (без перекуса перед сном и −60 г варёной крупы в обед и ужин).','Новогодние праздники — уже после финиша.'],
   rules:['−0,4…−0,6 кг в неделю.','26.12.2027 — фото, замеры, разбор года и план на 2028.'],
-  goals:['Талия −3 см от пика набора','Фото «до / после» года','Все силовые выше, чем 11.12.2026','Серия привычек 30 дней','План на 2028 с ИИ-тренером']},
+  goals:['Талия −3 см от пика набора','Фото «до / после» года','Все силовые выше, чем 14.12.2026','Серия привычек 30 дней','План на 2028 с ИИ-тренером']},
 ];
 const addD=(k,n)=>{const d=parseD(k);d.setDate(d.getDate()+n);return todayKey(d)};
 function applyTrip(){const t=S.trip||{s:'2027-06-12',e:'2027-06-21'};YEAR[3].s=addD(t.s,-6);YEAR[3].f=addD(t.e,7);YEAR[2].f=addD(YEAR[3].s,-1);YEAR[4].s=addD(YEAR[3].f,1)}
@@ -1125,7 +1125,7 @@ function renderYear(){
 }
 function yearSheet(){
  const cur=yPhase(),cps=yCheckpoints();
- openSheet(`<h2>🗺 План на год</h2><p class="muted small">11.12.2026 – 26.12.2027 · 54 недели · ${YEAR.length} фаз. Калории и белок в приложении меняются сами при смене фазы (считаются от твоего текущего веса). Цифры «ожидаем» — ориентир, не обещание: точнее покажут замеры.</p>
+ openSheet(`<h2>🗺 План на год</h2><p class="muted small">14.12.2026 – 26.12.2027 · 54 недели · ${YEAR.length} фаз. Калории и белок в приложении меняются сами при смене фазы (считаются от твоего текущего веса). Цифры «ожидаем» — ориентир, не обещание: точнее покажут замеры.</p>
  <div class="card" style="background:var(--card2)"><div class="title" style="font-size:15px">🇬🇪 Даты поездки</div><p class="muted small">Фазы вокруг поездки подстроятся сами: неделя до — пик формы, неделя после — мягкое возвращение.</p>
  <div class="row gap"><input type="date" id="tripS" value="${S.trip.s}" style="flex:1"><input type="date" id="tripE" value="${S.trip.e}" style="flex:1"></div><button class="btn small wide mt" data-a="tripSave">Сохранить даты</button></div>
  ${YEAR.map(p=>`<details class="card" ${p===cur?'open':''} style="background:var(--card2)"><summary><b>${p.e} ${p.id}. ${esc(p.n)}</b> ${p===cur?'<span class="badge">сейчас</span>':''}<div class="muted small">${fmtDate(p.s)} – ${fmtDate(p.f)} · ${yWeeks(p)} нед. · ${p.adj>0?'+':''}${p.adj} ккал к поддержанию · белок ${p.pk} г/кг · ${p.steps.toLocaleString('ru')} шагов</div></summary>
@@ -1319,7 +1319,7 @@ function sysPrompt(){
 
 ПРОФИЛЬ: ${p.sex==='m'?'мужчина':'женщина'}, ${p.age} лет, рост ${p.height} см, вес ${p.weight} кг. Цель: ${GOALS[p.goal]}. Активность: ${ACT[String(p.activity)]||p.activity}.
 НОРМА: ${t.kcal} ккал, белок ${t.prot} г, жиры ${t.fat} г, углеводы ${t.carb} г (BMR ${t.bmr}, расход ${t.tdee}).
-${p.notes?'ЗАМЕТКИ: '+p.notes+'\n':''}${p.goal==='plan'?(()=>{const f=yPhase();return`ГОДОВОЙ ПЛАН (11.12.2026–26.12.2027, ${YEAR.length} фаз, поездка в Грузию ${S.trip.s}…${S.trip.e}: ${YEAR.map(x=>x.id+'. '+x.n+' '+x.s+'…'+x.f+' ('+(x.adj>0?'+':'')+x.adj+' ккал)').join('; ')}). СЕЙЧАС фаза ${f.id} «${f.n}»: ${f.goal} Мини-цели фазы: ${f.goals.map((g,i)=>g+(S.goals['p'+f.id+'_'+i]?' ✓':'')).join('; ')}. Тренировки: ${f.train.join(' ')} Еда: ${f.food.join(' ')} Правила: ${f.rules.join(' ')}
+${p.notes?'ЗАМЕТКИ: '+p.notes+'\n':''}${p.goal==='plan'?(()=>{const f=yPhase();return`ГОДОВОЙ ПЛАН (14.12.2026–26.12.2027, ${YEAR.length} фаз, поездка в Грузию ${S.trip.s}…${S.trip.e}: ${YEAR.map(x=>x.id+'. '+x.n+' '+x.s+'…'+x.f+' ('+(x.adj>0?'+':'')+x.adj+' ккал)').join('; ')}). СЕЙЧАС фаза ${f.id} «${f.n}»: ${f.goal} Мини-цели фазы: ${f.goals.map((g,i)=>g+(S.goals['p'+f.id+'_'+i]?' ✓':'')).join('; ')}. Тренировки: ${f.train.join(' ')} Еда: ${f.food.join(' ')} Правила: ${f.rules.join(' ')}
 `})():''}Кухня: есть аэрогриль Xiaomi — в рецептах предпочитай быстрые блюда в аэрогриле, указывай температуру и время.
 ${(()=>{const c=cycleInfo(pr);return c?`ТЕКУЩАЯ НЕДЕЛЯ ЦИКЛА: ${wkLabel(c)}. ${c.w.desc}
 `:''})()}ТЕКУЩАЯ ПРОГРАММА: ${pr?pr.name+' — '+pr.days.map(d=>d.name+' ['+d.ex.map(x=>exById(x[0]).name+' '+x[1]+'×'+x[2]+'-'+x[3]).join(', ')+']').join(' | '):'нет'}
