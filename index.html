@@ -196,6 +196,14 @@ a{color:var(--acc)}
 .ghostbtn{background:var(--card2)!important;color:var(--txt)!important;border:1px solid var(--line)}
 .tli.shop .ic{background:#2a2110}
 .jr{display:flex;gap:10px;padding:7px 0}.jr>span{width:24px;text-align:center;flex-shrink:0}.jr.fut{opacity:.75}
+.achpop{position:fixed;left:50%;bottom:90px;transform:translate(-50%,40px);opacity:0;z-index:999;display:flex;gap:12px;align-items:center;min-width:280px;max-width:92vw;padding:12px 16px;border-radius:14px;background:linear-gradient(135deg,#14161b,#1d2028);border:1px solid var(--rc);box-shadow:0 0 24px var(--rc),0 10px 30px #000a;transition:.35s cubic-bezier(.2,1.4,.4,1)}
+.achpop.on{opacity:1;transform:translate(-50%,0);animation:shk .35s .35s}
+.achpop .ai{font-size:34px;width:52px;height:52px;display:grid;place-items:center;border-radius:12px;background:#0007;box-shadow:inset 0 0 12px var(--rc)}
+.achpop .at{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--rc)}.achpop .ad{font-size:12px;color:var(--mut)}.achpop .ar{font-size:11px;color:var(--rc);margin-top:2px}
+@keyframes shk{20%{transform:translate(calc(-50% - 4px),0)}40%{transform:translate(calc(-50% + 4px),0)}60%{transform:translate(calc(-50% - 2px),0)}80%{transform:translate(calc(-50% + 2px),0)}}
+.beast{text-align:center;padding:10px 0}.beast .bt{font-size:34px;font-weight:900;letter-spacing:.06em;color:#fff;text-shadow:2px 0 #ff2d55,-2px 0 #7c4dff,0 0 18px #ff2d5588;animation:gl 1.2s infinite steps(2)}
+.beast .bq{font-size:19px;font-weight:700;margin:6px 0 12px;line-height:1.3}.beast .btn{margin-top:8px}
+@keyframes gl{0%{transform:translate(0)}50%{transform:translate(1px,-1px);text-shadow:-2px 0 #ff2d55,2px 0 #7c4dff,0 0 22px #7c4dff88}}
 </style>
 </head>
 <body>
@@ -974,7 +982,7 @@ function xpInfo(){let xp=0;
  xp+=S.workouts.length*50+S.bodyweight.length*5+S.todo.filter(t=>t.done).length*10+Object.values(S.goals).filter(Boolean).length*100;
  xp+=Object.values(S.start||{}).filter(Boolean).length*20;
  for(const k in S.wgoals)xp+=S.wgoals[k].filter(g=>g.done).length*30;
- xp+=qDone()*25+cookedN()*15+Object.keys(S.ach||{}).length*50;
+ xp+=qDone()*25+cookedN()*15+ACH.reduce((a,x)=>a+(S.ach?.[x.id]?RAR[x.r].xp:0),0);
  let lv=1,need=200,base=0;while(xp>=base+need){base+=need;lv++;need=200+lv*100}
  return{xp,lv,into:xp-base,need,title:LVT[Math.min(LVT.length-1,Math.floor((lv-1)/3))]}}
 
@@ -986,49 +994,80 @@ function maxWeekW(){const c={};S.workouts.forEach(w=>{const d=new Date(w.date);d
 const protDays=()=>Object.keys(S.food).filter(k=>sumFood(S.food[k]).p>=targets().prot*0.9).length;
 const qDone=()=>Object.values(S.quests||{}).reduce((a,o)=>a+Object.values(o).filter(Boolean).length,0);
 const cookedN=()=>Object.keys(S.cooked||{}).length;
+const RAR={c:{n:'Обычное',col:'#9aa3ae',xp:25},r:{n:'Редкое',col:'#4da3ff',xp:50},e:{n:'Эпическое',col:'#b26bff',xp:100},l:{n:'Легендарное',col:'#ffb52e',xp:250}};
+const wDate=w=>new Date(w.date),wTon=w=>w.exercises.reduce((a,x)=>a+x.sets.reduce((b,s)=>b+(+s.w||0)*(+s.r||0),0),0),wSets=w=>w.exercises.reduce((a,x)=>a+x.sets.length,0);
+const totTon=()=>S.workouts.reduce((a,w)=>a+wTon(w),0);
+const doneT=()=>S.todo.filter(t=>t.done).length,doneWG=()=>Object.values(S.wgoals).flat().filter(g=>g.done).length;
+const cookedTag=f=>Object.keys(S.cooked||{}).filter(id=>{const r=RECIPES.find(x=>x.id===id);return r&&f(r)}).length;
+function bestStreakEver(){const ks=Object.keys(S.habits).sort();let best=0,cur=0,prev=null;for(const k of ks){if(habCount(k)>=habNeed()){cur=prev&&addD(prev,1)===k?cur+1:1;prev=k;best=Math.max(best,cur)}}return Math.max(best,habStreak())}
+function weekRun(){const c={};S.workouts.forEach(w=>{const d=wDate(w);d.setDate(d.getDate()-(d.getDay()+6)%7);const k=todayKey(d);c[k]=(c[k]||0)+1});const ks=Object.keys(c).filter(k=>c[k]>=4).sort();let b=0,cur=0,pr=null;for(const k of ks){cur=pr&&addD(pr,7)===k?cur+1:1;pr=k;b=Math.max(b,cur)}return b}
+function gapComeback(){const ds=S.workouts.map(w=>todayKey(wDate(w))).sort();for(let i=1;i<ds.length;i++)if((parseD(ds[i])-parseD(ds[i-1]))/DAY>=10)return true;return false}
+const N=(f,m)=>()=>[Math.min(f(),m),m];
+const AC=(id,ic,n,d,r,f,pr,h)=>({id,ic,n,d,r,f:pr?()=>{const[a,b]=pr();return a>=b}:f,pr,h});
 const ACH=[
- ['w1','🏋️','Первая кровь','Первая тренировка',()=>S.workouts.length>=1],
- ['w10','🔟','Десятка','10 тренировок',()=>S.workouts.length>=10],
- ['w50','🦾','Полтинник','50 тренировок',()=>S.workouts.length>=50],
- ['w100','💯','Сотня','100 тренировок',()=>S.workouts.length>=100],
- ['w180','🏛','Год в железе','180 тренировок',()=>S.workouts.length>=180],
- ['wk4','🌟','Идеальная неделя','4 тренировки за одну неделю',()=>maxWeekW()>=4],
- ['s3','🔥','Разогрев','Серия привычек 3 дня',()=>habStreak()>=3],
- ['s7','🔥','Неделя огня','Серия привычек 7 дней',()=>habStreak()>=7],
- ['s30','☄️','Месяц дисциплины','Серия привычек 30 дней',()=>habStreak()>=30],
- ['s100','🌋','Несгибаемый','Серия привычек 100 дней',()=>habStreak()>=100],
- ['pr1','📈','Первый рекорд','Побил свой рекорд в упражнении',()=>prCount()>=1],
- ['pr25','🏆','Коллекционер рекордов','25 личных рекордов',()=>prCount()>=25],
- ['pr100','💎','Машина рекордов','100 личных рекордов',()=>prCount()>=100],
- ['b60','🥉','Жим 60','Жим штанги лёжа 60 кг',()=>maxW('bench')>=60],
- ['b80','🥈','Жим 80','Жим штанги лёжа 80 кг',()=>maxW('bench')>=80],
- ['b100','🥇','Сотка','Жим штанги лёжа 100 кг',()=>maxW('bench')>=100],
- ['sq80','🦵','Присед 80','Присед со штангой 80 кг',()=>maxW('squat')>=80],
- ['sq100','🦵','Присед 100','Присед со штангой 100 кг',()=>maxW('squat')>=100],
- ['sq120','🦿','Присед 120','Присед со штангой 120 кг',()=>maxW('squat')>=120],
- ['pu10','🧗','Повелитель турника','10 подтягиваний в подходе',()=>maxR('pullup')>=10],
- ['bw7','⚖️','Весовщик','7 взвешиваний',()=>S.bodyweight.length>=7],
- ['bw60','📊','Аналитик','60 взвешиваний',()=>S.bodyweight.length>=60],
- ['prot7','🥩','Белковая неделя','7 дней с нормой белка',()=>protDays()>=7],
- ['prot60','🍗','Белковый маньяк','60 дней с нормой белка',()=>protDays()>=60],
- ['c1','👨‍🍳','Первое блюдо','Приготовил рецепт из приложения',()=>cookedN()>=1],
- ['c10','🍳','Шеф','10 разных рецептов',()=>cookedN()>=10],
- ['c25','⭐','Мастер-шеф','25 разных рецептов',()=>cookedN()>=25],
- ['t10','✅','Человек дела','10 выполненных задач',()=>S.todo.filter(t=>t.done).length>=10],
- ['t100','🗂','Продуктивный','100 выполненных задач',()=>S.todo.filter(t=>t.done).length>=100],
- ['wg5','🎯','Целеустремлённый','5 целей недели',()=>Object.values(S.wgoals).flat().filter(g=>g.done).length>=5],
- ['q10','🗡','Искатель приключений','10 квестов дня',()=>qDone()>=10],
- ['q100','⚔️','Герой квестов','100 квестов дня',()=>qDone()>=100],
- ['start','🧭','Старт пройден','Все шаги «С чего начать»',()=>START.every(startDone)],
- ['myhab','✏️','Свой путь','Добавил свои привычки',()=>!!S.habitDefs?.some(d=>d.id[0]==='c')],
- ['ny','🎆','Новый год — новый я','Тренировка в первые 4 дня 2027',()=>S.workouts.some(w=>w.date.slice(0,10)>='2027-01-01'&&w.date.slice(0,10)<='2027-01-04')],
- ...YEAR.map(p=>['ph'+p.id,p.e,'Фаза '+p.id+' закрыта','Все мини-цели фазы «'+p.n+'»',()=>p.goals.every((g,i)=>S.goals['p'+p.id+'_'+i])]),
- ['lv5','⭐','Уровень 5','Дорасти до 5 уровня',()=>xpInfo().lv>=5],
- ['lv10','🌠','Уровень 10','Дорасти до 10 уровня',()=>xpInfo().lv>=10],
- ['lv20','👑','Легенда','Дорасти до 20 уровня',()=>xpInfo().lv>=20],
+ AC('w1','🏋️','Первая кровь','Первая записанная тренировка','c',null,N(()=>S.workouts.length,1)),
+ AC('start','🎮','Туториал пройден','Все шаги «С чего начать»','c',()=>START.every(startDone)),
+ AC('bw7','⚖️','Весовщик','7 взвешиваний','c',null,N(()=>S.bodyweight.length,7)),
+ AC('c1','👨‍🍳','Первое блюдо','Приготовил рецепт из приложения','c',null,N(cookedN,1)),
+ AC('s3','🔥','Разогрев','Серия привычек 3 дня','c',null,N(bestStreakEver,3)),
+ AC('myhab','✏️','Свой путь','Добавил свою привычку','c',()=>!!S.habitDefs?.some(d=>d.id[0]==='c')),
+ AC('t10','✅','Человек дела','10 выполненных задач','c',null,N(doneT,10)),
+ AC('q10','🗡','Искатель приключений','10 квестов дня','c',null,N(qDone,10)),
+ AC('pr1','📈','Первый рекорд','Побил свой рекорд в упражнении','c',null,N(prCount,1)),
+ AC('w10','🔟','Десятка','10 тренировок','r',null,N(()=>S.workouts.length,10)),
+ AC('wk4','🌟','Идеальная неделя','4 тренировки за одну неделю','r',null,N(maxWeekW,4)),
+ AC('s7','🔥','Неделя огня','Серия привычек 7 дней','r',null,N(bestStreakEver,7)),
+ AC('prot7','🥩','Белковая неделя','7 дней с нормой белка','r',null,N(protDays,7)),
+ AC('c10','🍳','Шеф','10 разных рецептов','r',null,N(cookedN,10)),
+ AC('wg5','🎯','Целеустремлённый','5 целей недели','r',null,N(doneWG,5)),
+ AC('b60','🥉','Жим 60','Жим штанги лёжа 60 кг','r',null,N(()=>maxW('bench'),60)),
+ AC('sq80','🦵','Присед 80','Присед со штангой 80 кг','r',null,N(()=>maxW('squat'),80)),
+ AC('lv5','⭐','Уровень 5','Дорасти до 5 уровня','r',null,N(()=>xpInfo().lv,5)),
+ AC('ton1','🚛','Грузовик','10 тонн за всё время','r',null,N(()=>Math.round(totTon()/1000),10)),
+ AC('w50','🦾','Полтинник','50 тренировок','e',null,N(()=>S.workouts.length,50)),
+ AC('s30','☄️','Месяц дисциплины','Серия привычек 30 дней','e',null,N(bestStreakEver,30)),
+ AC('pr25','🏆','Коллекционер рекордов','25 личных рекордов','e',null,N(prCount,25)),
+ AC('b80','🥈','Жим 80','Жим штанги лёжа 80 кг','e',null,N(()=>maxW('bench'),80)),
+ AC('sq100','🦵','Присед 100','Присед со штангой 100 кг','e',null,N(()=>maxW('squat'),100)),
+ AC('pu10','🧗','Повелитель турника','10 подтягиваний в подходе','e',null,N(()=>maxR('pullup'),10)),
+ AC('iron','⛓','Железный месяц','4 недели подряд по 4 тренировки','e',null,N(weekRun,4)),
+ AC('c25','⭐','Мастер-шеф','25 разных рецептов','e',null,N(cookedN,25)),
+ AC('t100','🗂','Продуктивный','100 выполненных задач','e',null,N(doneT,100)),
+ AC('q100','⚔️','Герой квестов','100 квестов дня','e',null,N(qDone,100)),
+ AC('bw60','📊','Аналитик','60 взвешиваний','e',null,N(()=>S.bodyweight.length,60)),
+ AC('prot60','🍗','Белковый маньяк','60 дней с нормой белка','e',null,N(protDays,60)),
+ AC('lv10','🌠','Уровень 10','Дорасти до 10 уровня','e',null,N(()=>xpInfo().lv,10)),
+ AC('ton100','🏗','Подъёмный кран','100 тонн за всё время','e',null,N(()=>Math.round(totTon()/1000),100)),
+ ...YEAR.slice(0,5).map(p=>AC('ph'+p.id,p.e,'Босс фазы '+p.id,'Все мини-цели фазы «'+p.n+'»','e',null,()=>[p.goals.filter((g,i)=>S.goals['p'+p.id+'_'+i]).length,p.goals.length])),
+ AC('w100','💯','Сотня','100 тренировок','l',null,N(()=>S.workouts.length,100)),
+ AC('w180','🏛','Год в железе','180 тренировок','l',null,N(()=>S.workouts.length,180)),
+ AC('s100','🌋','Несгибаемый','Серия привычек 100 дней','l',null,N(bestStreakEver,100)),
+ AC('pr100','💎','Машина рекордов','100 личных рекордов','l',null,N(prCount,100)),
+ AC('b100','🥇','Сотка','Жим штанги лёжа 100 кг','l',null,N(()=>maxW('bench'),100)),
+ AC('sq120','🦿','Присед 120','Присед со штангой 120 кг','l',null,N(()=>maxW('squat'),120)),
+ AC('lv20','👑','Легенда','Дорасти до 20 уровня','l',null,N(()=>xpInfo().lv,20)),
+ AC('ph6','🐉','Финальный босс','Все мини-цели последней фазы года','l',null,()=>{const p=YEAR[5];return[p.goals.filter((g,i)=>S.goals['p6_'+i]).length,p.goals.length]}),
+ AC('game','🏁','Игра пройдена','Дожил до 26.12.2027 и сделал 150+ тренировок','l',()=>todayKey()>='2027-12-26'&&S.workouts.length>=150),
+ /* секретные */
+ AC('owl','🦉','Ночная смена','Закончил тренировку после 22:30','r',()=>S.workouts.some(w=>{const d=wDate(w);return d.getHours()*60+d.getMinutes()>=1350||d.getHours()<4}),null,1),
+ AC('bird','🌅','Ранняя пташка','Закончил тренировку до 9:00','r',()=>S.workouts.some(w=>{const h=wDate(w).getHours();return h>=4&&h<9}),null,1),
+ AC('marathon','⏳','Марафонец','Тренировка дольше 2 часов','r',()=>S.workouts.some(w=>w.dur>=120),null,1),
+ AC('speed','⚡','Спидран','15+ подходов меньше чем за 45 минут','e',()=>S.workouts.some(w=>w.dur<45&&wSets(w)>=15),null,1),
+ AC('truck','🚚','Фура','10 000 кг за одну тренировку','e',()=>S.workouts.some(w=>wTon(w)>=10000),null,1),
+ AC('party','🍾','Выжил после корпоратива','Тренировка 17.12.2026','r',()=>S.workouts.some(w=>todayKey(wDate(w))==='2026-12-17'),null,1),
+ AC('xmas','🎄','Рождественское чудо','Тренировка 24–26 декабря','e',()=>S.workouts.some(w=>{const k=todayKey(wDate(w)).slice(5);return k>='12-24'&&k<='12-26'}),null,1),
+ AC('ny','🎆','Новый год — новый я','Тренировка в первые 4 дня 2027','r',()=>S.workouts.some(w=>{const k=todayKey(wDate(w));return k>='2027-01-01'&&k<='2027-01-04'}),null,1),
+ AC('f13','🐈‍⬛','Пятница, 13-е','Тренировка в пятницу 13-го','r',()=>S.workouts.some(w=>{const d=wDate(w);return d.getDate()===13&&d.getDay()===5}),null,1),
+ AC('back','🔄','Камбэк','Вернулся в зал после 10+ дней перерыва','r',gapComeback,null,1),
+ AC('trip','🇬🇪','Турист-атлет','Тренировка во время поездки в Грузию','e',()=>S.workouts.some(w=>{const k=todayKey(wDate(w));return k>=S.trip.s&&k<=S.trip.e}),null,1),
+ AC('allq','🧩','Комплетист','Все 3 квеста за один день','r',()=>Object.values(S.quests||{}).some(o=>Object.values(o).filter(Boolean).length>=3),null,1),
+ AC('perfect','✨','Идеальный день','Все привычки, все квесты и все задачи дня','e',()=>Object.keys(S.quests||{}).some(k=>Object.values(S.quests[k]).filter(Boolean).length>=3&&habDefs().every(d=>habDay(k)[d.id])&&S.todo.some(t=>t.doneDate===k)&&!S.todo.some(t=>t.date<=k&&!t.done)),null,1),
+ AC('sweet','🍰','Сладкоежка-атлет','Приготовил 5 протеиновых десертов','r',()=>cookedTag(r=>r.tag==='Десерт')>=5,null,1),
+ AC('reels','📱','Блогер','Приготовил 5 рецептов из рилсов','r',()=>cookedTag(r=>r.viral)>=5,null,1),
+ AC('beast','😈','Зверь проснулся','10 раз включил «Режим зверя»','r',()=>(S.beast||0)>=10,null,1),
 ];
-function checkAch(){S.ach??={};const nw=[];for(const[id,ic,n,,f]of ACH){if(S.ach[id])continue;let ok=false;try{ok=f()}catch(e){}if(ok){S.ach[id]=todayKey();nw.push(ic+' '+n)}}
- if(nw.length){save();setTimeout(()=>toast('🏅 Ачивка: '+nw.join(', ')+' · +50 XP'),500)}}
+function checkAch(){S.ach??={};const nw=[];for(const a of ACH){if(S.ach[a.id])continue;let ok=false;try{ok=a.f()}catch(e){}if(ok){S.ach[a.id]=todayKey();nw.push(a)}}
+ if(nw.length){save();nw.forEach((a,i)=>setTimeout(()=>achPop(a),600+i*3200))}}
 const QUESTS=['🚶 Пройди на 2 000 шагов больше нормы','🧘 10 минут растяжки','📵 Час без соцсетей','🥗 Съешь 400 г овощей и фруктов','💧 Стакан воды сразу после подъёма','🛏 Ляг спать до 01:00','📖 Прочитай 15 страниц','🧹 15 минут уборки','🍫 Ни одной сладости вне меню','📞 Позвони родным или другу','🥩 В каждом приёме пищи 30+ г белка','🪜 Лестница вместо лифта весь день','📝 Запиши 3 вещи, за которые благодарен','🧊 Холодный душ 30 секунд','💰 Ни одной спонтанной покупки','🎧 20 минут подкаста или английского','🤝 Помоги кому-то или сделай комплимент','🦷 Вечерний уход: душ, зубы, нить','🔧 Сделай одно дело, которое откладывал','🌳 15 минут на улице без телефона'];
 function qToday(){const k=todayKey(pday());let x=0;for(const c of k)x=(x*31+c.charCodeAt(0))>>>0;const out=[];let g=0;while(out.length<3&&g++<99){x=(Math.imul(x,1103515245)+12345)>>>0;const i=(x>>>8)%QUESTS.length;if(!out.includes(i))out.push(i)}return out}
 function stats(){let hab=0,life=0,full=0;const lifeIds=new Set(habDefs().filter(d=>d.id[0]==='c').map(d=>d.id));
@@ -1036,20 +1075,46 @@ function stats(){let hab=0,life=0,full=0;const lifeIds=new Set(habDefs().filter(
  const T=S.todo.filter(t=>t.done).length,WG=Object.values(S.wgoals).flat().filter(g=>g.done).length,G=Object.values(S.goals).filter(Boolean).length;
  return[['💪','Сила','тренировки и рекорды',S.workouts.length*30+prCount()*40],['🔥','Дисциплина','привычки и серии',hab*5+full*20],['🥩','Питание','белок и готовка',protDays()*25+cookedN()*20],['🧠','Жизнь','задачи, цели, квесты',T*10+WG*30+life*5+qDone()*10],['🧬','Тело','взвешивания и цели фаз',S.bodyweight.length*10+G*60]]
   .map(([ic,n,d,xp])=>{const lv=Math.floor(Math.sqrt(xp/40))+1,a=40*(lv-1)**2,b=40*lv**2;return{ic,n,d,xp,lv,pct:Math.round((xp-a)/(b-a)*100)}})}
-function renderChar(){checkAch();const x=xpInfo();if(x.lv>(S.lastLv||1)){S.lastLv=x.lv;save();setTimeout(()=>toast(`🎉 LEVEL UP! Уровень ${x.lv}: ${x.title}`),300)}
- const st=stats(),ach=Object.keys(S.ach||{}).length,last=ACH.filter(a=>S.ach?.[a[0]]).sort((a,b)=>S.ach[b[0]].localeCompare(S.ach[a[0]])).slice(0,4);
+function renderChar(){checkAch();const x=xpInfo();if(x.lv>(S.lastLv||1)){S.lastLv=x.lv;save();setTimeout(()=>lvPop(x),300)}
+ const st=stats(),ach=ACH.filter(a=>S.ach?.[a.id]).length,last=ACH.filter(a=>S.ach?.[a.id]).sort((a,b)=>S.ach[b.id].localeCompare(S.ach[a.id])).slice(0,4);
  const q=qToday(),qd=(S.quests||{})[todayKey(pday())]||{};
  return`<div class="card hero"><div class="row gap" style="align-items:center"><div style="font-size:46px;line-height:1;background:var(--card2);border-radius:16px;padding:8px">${AVA[Math.min(AVA.length-1,Math.floor((x.lv-1)/3))]}</div>
  <div style="flex:1"><div class="muted small">Персонаж · ${esc(x.title)}</div><div class="title">Уровень ${x.lv}</div><div class="bar" style="margin-top:4px"><i style="width:${Math.round(x.into/x.need*100)}%"></i></div><div class="muted small">${x.into}/${x.need} XP до уровня ${x.lv+1} · всего ${x.xp} XP</div></div></div>
  <div style="margin-top:10px">${st.map(a=>`<div style="margin:5px 0"><div class="row between small"><span>${a.ic} <b>${a.n}</b> <span class="muted">· ${a.d}</span></span><b>ур. ${a.lv}</b></div><div class="bar"><i style="width:${a.pct}%"></i></div></div>`).join('')}</div>
- <button class="btn small wide" style="margin-top:8px" data-a="achSheet">🏅 Ачивки ${ach}/${ACH.length}${last.length?' · '+last.map(a=>a[1]).join(' '):''}</button></div>
+ <button class="btn small wide" style="margin-top:8px" data-a="achSheet">🏅 Ачивки ${ach}/${ACH.length}${last.length?' · '+last.map(a=>a.ic).join(' '):''}</button></div>
  <div class="card"><div class="row between"><div class="title">⚔️ Квесты дня</div><span class="muted small">+25 XP каждый</span></div>
  ${q.map(i=>`<button class="hab ${qd[i]?'on':''}" data-a="quest" data-i="${i}"><span class="hbox">${qd[i]?'✓':''}</span>${esc(QUESTS[i])}</button>`).join('')}
  <div class="muted small">Новые квесты каждый день. Необязательные — бонус к опыту.</div></div>`}
-function achSheet(){const n=Object.keys(S.ach||{}).length;
- openSheet(`<h2>🏅 Ачивки ${n}/${ACH.length}</h2><p class="muted small">Каждая ачивка — +50 XP. Получаются сами, когда условие выполнено.</p>
- <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">${ACH.map(([id,ic,t,d])=>{const on=S.ach?.[id];return`<div class="card" style="margin:0;padding:10px;text-align:center;background:var(--card2);${on?'border-color:var(--acc)':'opacity:.45;filter:grayscale(1)'}"><div style="font-size:30px">${on?ic:'🔒'}</div><div class="small"><b>${esc(t)}</b></div><div class="muted" style="font-size:11px">${esc(d)}${on?'<br>'+fmtDate(on):''}</div></div>`}).join('')}</div>
- <div class="card" style="background:var(--card2);margin-top:10px"><b>Как качать персонажа</b><ul class="steps small"><li>💪 Сила — тренировки (+30) и рекорды (+40)</li><li>🔥 Дисциплина — галочки привычек и полные дни</li><li>🥩 Питание — дни с нормой белка и приготовленные рецепты</li><li>🧠 Жизнь — задачи, цели недели, квесты, свои привычки</li><li>🧬 Тело — взвешивания и мини-цели фаз</li></ul></div>`)}
+function achSheet(){const got=ACH.filter(a=>S.ach?.[a.id]);const pct=Math.round(got.length/ACH.length*100);
+ const card=a=>{const on=S.ach?.[a.id],R=RAR[a.r],sec=a.h&&!on;let pr='';if(!on&&a.pr&&!sec){try{const[c,m]=a.pr();pr=`<div class="bar" style="height:4px;margin-top:4px"><i style="width:${Math.min(100,c/m*100)}%;background:${R.col}"></i></div><div class="muted" style="font-size:10px">${c}/${m}</div>`}catch(e){}}
+  return`<div style="display:flex;gap:10px;align-items:center;padding:10px;border-radius:12px;background:var(--card2);margin-bottom:6px;border:1px solid ${on?R.col:'transparent'};${on?`box-shadow:0 0 14px ${R.col}55`:''}">
+  <div style="font-size:30px;width:46px;height:46px;display:grid;place-items:center;border-radius:10px;background:#0006;${on?'':'filter:grayscale(1);opacity:.4'}">${sec?'❓':on?a.ic:a.ic}</div>
+  <div style="flex:1;min-width:0"><div class="small"><b>${sec?'Секретное достижение':esc(a.n)}</b></div><div class="muted" style="font-size:12px">${sec?'Продолжай играть, чтобы открыть':esc(a.d)}</div>${pr}</div>
+  <div style="text-align:right;font-size:10px;color:${R.col}"><b>${sec?'Секрет':R.n}</b><br>+${R.xp} XP${on?'<br><span class="muted">'+fmtDate(on)+'</span>':''}</div></div>`};
+ const grp=(t,list)=>list.length?`<div class="small" style="margin:12px 0 6px"><b>${t}</b></div>${list.map(card).join('')}`:'';
+ openSheet(`<h2>🏆 Достижения</h2><div class="row between small"><span>${got.length} из ${ACH.length}</span><b>${pct}%</b></div><div class="bar"><i style="width:${pct}%"></i></div>
+ <div class="row gap" style="margin:8px 0;flex-wrap:wrap">${Object.entries(RAR).map(([k,R])=>`<span class="badge" style="background:none;border:1px solid ${R.col};color:${R.col}">${R.n} ${ACH.filter(a=>a.r===k&&S.ach?.[a.id]).length}/${ACH.filter(a=>a.r===k).length}</span>`).join('')}</div>
+ ${grp('✅ Получено',got.sort((a,b)=>S.ach[b.id].localeCompare(S.ach[a.id])))}
+ ${grp('🔓 В процессе',ACH.filter(a=>!S.ach?.[a.id]&&!a.h).sort((a,b)=>'crel'.indexOf(a.r)-'crel'.indexOf(b.r)))}
+ ${grp('❓ Секретные',ACH.filter(a=>!S.ach?.[a.id]&&a.h))}`)}
+/* Звук «фонк-ковбелл» и всплывашки в стиле Steam */
+let AC_=null;function cowbell(t0=0,vol=.25){try{AC_??=new (window.AudioContext||window.webkitAudioContext)();const c=AC_,t=c.currentTime+t0,g=c.createGain(),bp=c.createBiquadFilter();bp.type='bandpass';bp.frequency.value=2640;bp.Q.value=1.2;
+ [587,845].forEach(f=>{const o=c.createOscillator();o.type='square';o.frequency.value=f;o.connect(bp);o.start(t);o.stop(t+.5)});bp.connect(g);g.connect(c.destination);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+.45)}catch(e){}}
+function phonkHit(){if(S.mute)return;[0,.18,.36,.5].forEach((t,i)=>cowbell(t,i===3?.3:.18));if(navigator.vibrate)navigator.vibrate([40,60,40])}
+function pop(html,col){const d=document.createElement('div');d.className='achpop';d.style.setProperty('--rc',col);d.innerHTML=html;document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'));setTimeout(()=>{d.classList.remove('on');setTimeout(()=>d.remove(),400)},3000)}
+function achPop(a){const R=RAR[a.r];phonkHit();pop(`<div class="ai">${a.ic}</div><div><div class="at">${a.h?'Секретное достижение!':'Достижение разблокировано'}</div><b>${esc(a.n)}</b><div class="ad">${esc(a.d)}</div><div class="ar">${R.n} · +${R.xp} XP</div></div>`,R.col)}
+function lvPop(x){phonkHit();pop(`<div class="ai">${AVA[Math.min(AVA.length-1,Math.floor((x.lv-1)/3))]}</div><div><div class="at">LEVEL UP</div><b>Уровень ${x.lv}</b><div class="ad">${esc(x.title)}</div></div>`,'#c4f042')}
+/* Режим зверя */
+const BEAST=['Пока они спят — ты растёшь.','Боль временна. Фото «после» — навсегда.','Никто не придёт тебя спасать. Встань и сделай.','Дисциплина бьёт мотивацию.','Ты не устал. Ты ещё не разогрелся.','Каждый подход — плюс один к тебе завтрашнему.','Грузия ждёт. Пресс сам себя не нарисует.','Тихо работай. Пусть шумит результат.','Сегодня тяжело — завтра легко.','Зеркало не врёт. Работай.','Ты против себя вчерашнего. Побей его.','Ещё один повтор. Всегда ещё один.','Они смотрят эдиты. Ты в них станешь героем.','Слабость уходит с потом.','Не жди понедельника. Начни этот сет.'];
+function beastMode(){S.beast=(S.beast||0)+1;save();phonkHit();const x=xpInfo(),ap=PRO,di=ap.schedule[(pday().getDay()+6)%7];const q=BEAST[Math.floor(Math.random()*BEAST.length)];
+ openSheet(`<div class="beast"><div class="bq">${esc(q)}</div><div class="bt">РЕЖИМ ЗВЕРЯ</div>
+ <div class="muted small" style="margin:6px 0 14px">Ур. ${x.lv} · ${esc(x.title)} · серия 🔥 ${habStreak()} · тренировок ${S.workouts.length}</div>
+ <a class="btn wide" href="https://open.spotify.com/search/gym%20phonk" target="_blank" rel="noopener">🎧 Фонк в Spotify</a>
+ <a class="btn wide" href="https://www.youtube.com/results?search_query=gym+phonk+mix+2026" target="_blank" rel="noopener">▶ Фонк-микс на YouTube</a>
+ <a class="btn wide" href="https://www.tiktok.com/search?q=gym%20edit%20phonk" target="_blank" rel="noopener">📱 Эдиты под фонк (TikTok)</a>
+ <a class="btn wide" href="https://www.instagram.com/explore/search/keyword/?q=gym%20edit" target="_blank" rel="noopener">📸 Эдиты в Instagram</a>
+ ${di!=null?`<button class="btn primary wide big" data-a="startDay" data-p="${ap.id}" data-d="${di}">ПОГНАЛИ: ${esc(ap.days[di].name)} →</button>`:'<div class="muted small" style="margin-top:8px">Сегодня день отдыха — заряжайся на завтра 😈</div>'}</div>`)}
+
 function renderLevel(){const x=xpInfo();if(x.lv>(S.lastLv||1)){S.lastLv=x.lv;save();setTimeout(()=>toast(`🎉 Уровень ${x.lv}: ${x.title}!`),300)}
  return`<div class="card"><div class="row between"><div class="title">⭐ Уровень ${x.lv} · ${x.title}</div><span class="muted small">${x.xp} XP</span></div><div class="bar"><i style="width:${Math.round(x.into/x.need*100)}%"></i></div>
  <details><summary class="muted small">До уровня ${x.lv+1}: ${x.need-x.into} XP · за что дают очки</summary><div class="muted small">Привычка +5 · весь день в серию +20 · задача +10 · взвешивание +5 · тренировка +50 · цель недели +30 · мини-цель фазы +100. Каждые 3 уровня — новое звание: ${LVT.join(' → ')}.</div></details></div>`}
@@ -1165,7 +1230,7 @@ function renderDay(){
  <div class="card"><div class="row between gap"><div><div class="title">${DN_FULL[dow]}${dow===tdow?' · сегодня':''}</div><div class="muted small">${di!=null?'🏋️ '+esc(wname):DAYTYPE[dow]==='sun'?'Выходной: заготовка и активность':'Восстановление и прогулка'}</div></div><span class="badge">≈ ${tot.kcal} ккал</span></div><div class="muted small" style="margin-top:6px">По меню: белок ~${tot.p} г (минимум ${t.prot} г) · цель ${t.kcal} ккал</div>
  ${ev?`<div class="card" style="background:var(--card2);margin:10px 0"><b>${ev.ic} ${esc(ev.t)}</b>${ev.tip.length?`<ul class="steps small" style="margin:6px 0 0">${ev.tip.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${ev.tr===null?'<div class="muted small" style="margin-top:6px">❄️ Серия привычек сегодня не сгорит.</div>':''}</div>`:''}<div class="tl">${items.map((it,i)=>{const ml=it.m&&MENU[dow][it.m]?MEALS[MENU[dow][it.m]]:null;return`<div class="tli ${it.ty||''} ${i===cur?'now':''} ${cur>=0&&i<cur?'past':''}"><div class="tm">${it.t}</div><div class="ic">${it.ic}</div><div><div class="nm">${esc(it.n.replace('{W}',wname))}${i===cur?' <span class="badge" style="font-size:10px;padding:2px 7px">сейчас</span>':''}</div>
  ${ml?`<div class="dish">${ml.e} ${esc(ml.n)}</div><div class="ds">${esc(ml.how)}${it.d?' '+esc(it.d):''}</div>${ingHtml(MENU[dow][it.m])}<div class="row between"><div class="kc">${ml.kcal} ккал · белок ${ml.p} г</div>${dow===tdow?`<button class="btn tiny ghostbtn" data-a="ateMeal" data-k="${MENU[dow][it.m]}">Съел ✓</button>`:''}</div>`:`<div class="ds">${esc(it.d||'')}</div>`}</div></div>`}).join('')}</div>
- ${items.some(x=>x.ty==='shop'&&/Lidl|Żabka/.test(x.n))?`<button class="btn small wide" style="margin-bottom:8px" data-a="shopList">🛒 Открыть список покупок</button>`:''}${di!=null&&dow===tdow?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
+ ${items.some(x=>x.ty==='shop'&&/Lidl|Żabka/.test(x.n))?`<button class="btn small wide" style="margin-bottom:8px" data-a="shopList">🛒 Открыть список покупок</button>`:''}${dow===tdow?`<button class="btn wide" style="margin-bottom:8px;background:linear-gradient(90deg,#2a0f1a,#1a1030);border-color:#ff2d5566" data-a="beastMode">😈 Режим зверя — фонк и мотивация</button>`:''}${di!=null&&dow===tdow?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
  ${dow===tdow?`<div class="card"><div class="row between"><div class="title">Чек-лист дня</div><span class="muted small">${hcount}/${habDefs().length}${st?` · 🔥 серия ${st} дн.`:''}</span></div>
  ${habDefs().map(d=>`<button class="hab ${hb[d.id]?'on':''}" data-a="habit" data-id="${d.id}"><span class="hbox">${hb[d.id]?'✓':''}</span>${esc(habText(d.t))}</button>`).join('')}
  <div class="row between" style="margin-top:6px"><span class="muted small">${habNeed()} из ${habDefs().length} — день в серию 🔥</span><button class="btn tiny" data-a="habEdit">✏️ Изменить</button></div></div>${renderTodo()}${renderWeek()}`:''}
@@ -1492,7 +1557,7 @@ function openSettings(){
  <div class="row gap"><button class="btn small" data-a="loadModels">Загрузить список моделей</button><button class="btn small" data-a="testKey">Проверить</button></div>
  <p class="muted small">Flash — быстрая, Pro — умнее, но медленнее. После «Загрузить список» появятся все модели, доступные твоему ключу.</p>
  <h3>Данные</h3><p class="muted small">Всё хранится только на этом телефоне. Делай резервную копию раз в пару недель.</p>
- <button class="btn small wide" style="margin-bottom:8px" data-a="startShow">🧭 Показать гайд «С чего начать»</button><div class="row gap wrap"><button class="btn small" data-a="export">Экспорт копии</button><button class="btn small" data-a="import">Импорт</button><button class="btn small danger-text" data-a="reset">Сбросить всё</button></div>
+ <button class="btn small wide" style="margin-bottom:8px" data-a="muteToggle">${S.mute?'🔇 Звук ачивок: выкл':'🔔 Звук ачивок: вкл'}</button><button class="btn small wide" style="margin-bottom:8px" data-a="startShow">🧭 Показать гайд «С чего начать»</button><div class="row gap wrap"><button class="btn small" data-a="export">Экспорт копии</button><button class="btn small" data-a="import">Импорт</button><button class="btn small danger-text" data-a="reset">Сбросить всё</button></div>
  <button class="btn primary wide big" data-a="closeSheet">Готово</button>`);
  showTargets();
 }
@@ -1589,7 +1654,7 @@ const A={
  progReset:()=>{if(!confirm('Вернуть исходную программу «Про-4»?'))return;delete S.proDays;save();location.reload()},
  achSheet,quest:el=>{const k=todayKey(pday());S.quests??={};const o=S.quests[k]??={};const i=el.dataset.i;o[i]=!o[i];if(o[i])toast('⚔️ Квест выполнен · +25 XP');save();render()},
  cooked:el=>{const id=el.dataset.id;S.cooked??={};const nw=!S.cooked[id];S.cooked[id]=(S.cooked[id]||0)+1;save();toast(nw?'👨‍🍳 Новый рецепт освоен · +15 XP':'👨‍🍳 Записал');closeSheet();render()},
- dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:shopSheet,prepSheet,
+ beastMode,muteToggle:()=>{S.mute=!S.mute;save();render();toast(S.mute?'Звук ачивок выключен':'Звук ачивок включён')},dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:shopSheet,prepSheet,
  shopCheck:el=>{S.shop??={};S.shop[el.dataset.id]=!S.shop[el.dataset.id];save();const y=$('#sw .sh').scrollTop;shopSheet();$('#sw .sh').scrollTop=y},
  shopReset:()=>{S.shop={};save();shopSheet()},
  ateMeal:el=>{const id=el.dataset.k;const m=MEALS[id];const mk=el.dataset.m||Object.entries(MENU[(pday().getDay()+6)%7]).find(([k,v])=>v===id)?.[0]||'';pushFood({name:m.n,kcal:m.kcal,p:m.p,f:m.f,c:m.c,mk:id+mk});render();toast('Записано в дневник: '+m.n)},
