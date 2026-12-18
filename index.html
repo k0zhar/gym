@@ -965,7 +965,7 @@ function render(){
  v.innerHTML=tab==='day'?renderDay():tab==='workout'?(S.active?renderActive():renderHome()):tab==='programs'?renderPrograms():tab==='progress'?renderProgress():tab==='food'?renderFood():renderAI();
  if(tab==='ai'){const m=$('#msgIn');if(m){m.value=draft;autosize(m)}}
 }
-function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2600)}
+function toast(t,ms=2600){const el=$("#toast");el.textContent=t;el.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("on"),ms)}
 function openSheet(html){$('#sheet').innerHTML=html;$('#sw').classList.add('on');$('#sw .sh').scrollTop=0}
 function closeSheet(){$('#sw').classList.remove('on')}
 function autosize(t){t.style.height='auto';t.style.height=Math.min(t.scrollHeight,140)+'px'}
@@ -1590,7 +1590,7 @@ async function send(text){
 function ask(text){tab='ai';if(!S.settings.apiKey){draft=text;closeSheet();render();return}send(text)}
 function gemCopy(q){
  const text=sysPrompt().replace(/Приложение само сохранит программу\.$/,'Пользователь вставит его в приложение.')+'\n\n— — —\nМОЙ ВОПРОС: '+(q||'Посмотри на мои данные и скажи, как я иду к цели и что улучшить на этой неделе.');
- const done=()=>{toast('Скопировано — в Gemini нажми «Вставить»');window.open('https://gemini.google.com/app','_blank')};
+ const done=()=>toast('📋 Скопировано — открой свой чат «Зал» в Gemini и вставь',3500);
  if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(done,()=>{fallbackCopy(text);done()});else{fallbackCopy(text);done()}
 }
 function fallbackCopy(t){const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove()}
@@ -1625,12 +1625,12 @@ function resolveEx(ref){
 }
 function renderAI(){
  if(!S.settings.apiKey)return`<div class="card hero"><div style="font-size:40px">✨</div><h2>ИИ-тренер через твой Gemini Pro</h2>
- <p class="muted small">Пиши вопрос — я соберу всё о тебе (профиль, норму КБЖУ, неделю цикла, последние тренировки, вес, еду за сегодня), скопирую и открою Gemini. Там просто нажми «Вставить» и отправь. Работает по твоей подписке, бесплатно.</p>
+ <p class="muted small">Пиши вопрос — я соберу всё о тебе (профиль, норму КБЖУ, неделю цикла, последние тренировки, вес, еду за сегодня), скопирую в буфер. Открой свой чат «Зал» в Gemini, вставь и отправь. Работает по твоей подписке, бесплатно.</p>
  <textarea id="gemQ" rows="3" placeholder="Например: как прошла неделя? Что поменять, чтобы быстрее ушёл живот?">${esc(draft)}</textarea>
- <button class="btn primary wide" data-a="gemOpen">📋 Скопировать и открыть Gemini</button></div>
+ <button class="btn primary wide" data-a="gemOpen">📋 Скопировать для Gemini</button></div>
  <div class="chips">${QUICKP.map((q,i)=>`<button class="chip" data-a="gemQuick" data-i="${i}">${q[0]}</button>`).join('')}</div>
  <div class="card"><div class="title" style="font-size:15px">Советы</div><ul class="steps small">
- <li>Создай в Gemini отдельный чат «Тренер» и продолжай в нём — он будет помнить разговор.</li>
+ <li>Держи в Gemini один чат «Зал» и всегда вставляй туда — он будет помнить весь разговор и твой прогресс.</li>
  <li>Раз в неделю (в воскресенье) спрашивай «Отчёт за неделю» — данные в нём всегда свежие.</li>
  <li>Фото формы или еды прикрепляй прямо в Gemini.</li>
  <li>Программу не меняй — спрашивай Gemini, как прогрессировать в «Про-4» и чем заменить упражнение.</li></ul>
@@ -1818,7 +1818,7 @@ const A={
  weekMenu:weekMenuSheet,gemOpen:()=>{const q=$('#gemQ')?.value.trim()||'';draft=q;gemCopy(q)},gemQuick:el=>{const q=QUICKP[+el.dataset.i][1];draft=q;gemCopy(q)},
  pasteProg:()=>{const t=prompt('Вставь ответ Gemini с программой (блок JSON):');if(!t)return;progCand=[];const m=t.match(/\{[\s\S]*\}/);let o=null;try{o=JSON.parse(m?m[0]:t)}catch(e){}if(!o||!Array.isArray(o.days)){toast('Не нашёл программу в тексте');return}progCand.push(o);A.saveProg({dataset:{k:0}})},
  yearSheet,exTech,startShow:()=>{S.startHidden=false;save();closeSheet?.();tab='day';render();scrollTo(0,0)},startStep:el=>{const x=START.find(y=>y[0]===el.dataset.id);if(!x||(x[4]&&x[4]()))return;S.start??={};S.start[x[0]]=!S.start[x[0]];if(S.start[x[0]])toast('+20 XP');save();render()},startHide:()=>{S.startHidden=true;save();render();toast('Гайд можно вернуть в ⚙︎ настройках')},
- progGem:()=>{const t=progPrompt();const done=()=>{toast('Скопировано — в Gemini вставь и впиши причину');window.open('https://gemini.google.com/app','_blank')};if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(done,()=>{fallbackCopy(t);done()});else{fallbackCopy(t);done()}},
+ progGem:()=>{const t=progPrompt();const done=()=>toast('📋 Скопировано — вставь в свой чат «Зал» в Gemini и впиши причину',3500);if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(done,()=>{fallbackCopy(t);done()});else{fallbackCopy(t);done()}},
  progPaste:()=>{const t=prompt('Вставь сюда весь ответ Gemini (с JSON-блоком в конце):');if(!t)return;const m=t.match(/\{[\s\S]*"days"[\s\S]*\}/);let o=null;try{o=JSON.parse(m?m[0]:t)}catch(e){}
   if(!o||!Array.isArray(o.days)||o.days.length!==4){toast('Не нашёл программу из 4 дней — попроси Gemini дать JSON-блок');return}
   const days=o.days.map((d,i)=>({name:String(d.name||PRO.days[i].name),focus:String(d.focus||''),ex:(d.ex||[]).map(r=>{const[ref,sets,lo,hi,rest,cue]=Array.isArray(r)?r:[r.id||r.name,r.sets,r.lo,r.hi,r.rest,r.cue];return[resolveEx(String(ref)),+sets||3,+lo||8,+hi||+lo||12,+rest||90,String(cue||'')]}).filter(r=>r[0])}));
