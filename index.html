@@ -305,26 +305,24 @@ const PRO={id:'pro5',name:'Атлет 5×: Верх·Низ·Толкай·Тя�
  weeks:[
   {n:'Втягивание',rir:'3',int:55,add:0,desc:'Входим в ритм: техника, рабочие веса, оставляй 3 повтора в запасе. Не геройствуй — это фундамент цикла.'},
   {n:'Накопление',rir:'2',int:68,add:0,desc:'Полная работа без отказа: 2 повтора в запасе. Цель — +1 повтор или +вес к прошлой неделе.'},
-  {n:'Объём',rir:'2',int:78,add:1,desc:'+1 подход во всех изолирующих упражнениях (с 3-го в списке). Больше объёма — больше стимула к росту.'},
+  {n:'Объём',rir:'2',int:78,add:1,desc:'+1 подход в упражнениях с 4-го по списку. Больше объёма — больше стимула к росту.'},
   {n:'Интенсив',rir:'1',int:88,add:1,desc:'1 повтор в запасе. На базовых — новые рабочие веса. Спи 8 часов и добирай белок.'},
   {n:'Пик',rir:'0–1',int:100,add:1,desc:'Самая тяжёлая неделя. Последний подход каждого изолирующего упражнения — до отказа.'},
   {n:'Разгрузка',rir:'4',int:35,deload:true,desc:'Половина подходов, вес −15%, никакого отказа. Тело восстанавливается и «дорастает». Не пропускай — после неё будут рекорды.'}],
  warmup:['5–7 мин лёгкого кардио (вело или дорожка)','Суставная разминка: плечи, таз, колени, голеностоп — 2–3 мин','Первое упражнение: 2–3 разминочных подхода — пустой гриф ×10, 50% ×6, 75% ×3','Следующие упражнения — 1 лёгкий подход, если мышца ещё не работала'],
  rules:['**RIR** — сколько повторов осталось «в запасе». RIR 2 = мог бы сделать ещё 2 чистых повтора.','**Двойная прогрессия:** сделал верх диапазона во всех подходах — прибавь вес, приложение подскажет сколько.','**Темп:** вниз 2–3 сек под контролем, вверх мощно. Никаких рывков и «читинга».','**Отдых:** в базовых 2–3 мин, в изоляции 45–90 сек — таймер ставится автоматически.','**Пропустил день** — сделай его в ближайший день отдыха (Ср или Вс). Неделя цикла меняется каждый понедельник.','**Кардио и шаги:** 8–10 тыс. шагов в день + 1–2 раза по 20–30 мин лёгкого кардио в выходные — рельеф без потери мышц.']
 };
-/* Про-4: одна программа на год. Подсказки по технике берём из исходных дней */
+/* Фулбади через день: одна программа на год. Подсказки по технике берём из исходных дней */
 (()=>{const cue={};PRO.days.forEach(d=>d.ex.forEach(r=>{if(!cue[r[0]])cue[r[0]]=r[5]}));
- const X=(id,s,lo,hi,rest,c)=>[id,s,lo,hi,rest,c||cue[id]||''];
- PRO.name='Атлет 4×: Верх · Низ';PRO.level='Одна программа на год · масса и эстетика';
- PRO.desc='4 тренировки в неделю, каждая мышца — 2 раза. Акцент на плечи, верх груди, ширину спины и руки — то, что делает фигуру «V». 6-недельный цикл с разгрузкой.';
- PRO.schedule=[0,1,null,2,3,null,null];
+ const X=(id,s,lo,hi,rest)=>[id,s,lo,hi,rest,cue[id]||''];
+ PRO.name='Фулбади через день';PRO.level='Одна программа на год · масса и эстетика';
+ PRO.desc='3 разные тренировки по очереди: А → Б → В. День зал, день отдых — без привязки к дням недели. Всё тело каждый раз, акцент на плечи, верх груди, спину и руки. 6-недельный цикл с разгрузкой.';
+ delete PRO.schedule;
  PRO.days=[
-  {name:'Верх А — сила',focus:'Тяжёлая база верха',ex:[X('bench',3,5,7,180),X('row',3,6,8,150),X('incdb',3,8,10,120),X('pullup',3,6,10,120),X('latraise',3,12,15,60),X('curl',2,8,12,75),X('skull',2,8,12,75)]},
-  {name:'Низ А — сила',focus:'Присед и задняя цепь',ex:[X('squat',3,5,7,180),X('rdl',3,6,8,150),X('legpress',3,10,12,120),X('legcurl',3,10,12,90),X('calf',4,8,12,60),X('cablecrunch',3,10,15,60)]},
-  {name:'Верх Б — объём',focus:'Плечи, верх груди, ширина спины, руки',ex:[X('dbpress',3,8,10,120),X('latpull',3,8,10,120),X('dips',3,8,12,120),X('csrow',3,8,12,90),X('cablelat',3,12,15,60),X('facepull',2,12,15,60),X('inclcurl',3,10,12,75),X('ohext',3,10,12,75)]},
-  {name:'Низ Б + плечи',focus:'Ноги, ягодицы, финиш на плечи',ex:[X('bulgarian',3,8,10,120),X('hack',3,8,12,120),X('hipthrust',3,8,12,90),X('legcurl',3,10,15,75),X('latraise',4,12,20,45,'Финишер: лёгкий вес, много повторов, плечи «горят».'),X('hammer',2,10,12,60),X('legraise',3,10,15,60)]}];
+  {name:'Фулбади А',focus:'Присед и жим лёжа, руки',ex:[X('squat',3,5,7,180),X('bench',4,5,7,180),X('row',3,6,8,150),X('latraise',3,12,15,60),X('curl',3,8,12,75),X('ohext',3,10,12,75)]},
+  {name:'Фулбади Б',focus:'Румынская тяга, подтягивания, плечи',ex:[X('rdl',3,6,8,150),X('pullup',3,6,10,120),X('dbpress',3,8,10,120),X('legpress',3,10,12,120),X('dips',3,8,12,120),X('cablecrunch',3,10,15,60)]},
+  {name:'Фулбади В',focus:'Ноги, верх груди, ширина спины',ex:[X('hack',3,8,12,120),X('incdb',4,8,10,120),X('latpull',3,8,10,120),X('legcurl',3,10,12,90),X('cablelat',3,12,15,60),X('hammer',3,10,12,60),X('calf',3,8,12,60)]}];
 })();
-
 
 const PROGRAMS=[PRO,
  {id:'fb3',name:'Фулбади 3×/нед',level:'Новичок',desc:'Пн/Ср/Пт, всё тело за тренировку',days:[
@@ -702,7 +700,22 @@ const fwIdx=k=>{const d=parseD(k);const sat=addD(k,-((d.getDay()+1)%7));const n=
 const nextDow=(dw)=>{let k=todayKey(pday());for(let i=0;i<7;i++){if(parseD(k).getDay()===dw)return k;k=addD(k,1)}return k};/* dw: 0=Вс…6=Сб */
 /* день недели i (Пн=0) = ближайший такой день начиная с сегодня: в Вс «Пн» — это завтра */
 const tdowNow=()=>(pday().getDay()+6)%7;const dkOf=i=>addD(todayKey(pday()),(i-tdowNow()+7)%7);
-const mDay=i=>WEEKS[fwIdx(dkOf(i))].menu[i];
+/* протеин — в дни зала; в день отдыха только если без него не хватает белка */
+const mDay=i=>{const k=dkOf(i),{b,l,s,d,n}=WEEKS[fwIdx(k)].menu[i];const m={b,l,s,d,n};
+ return isPlanned(k)||Object.entries(m).reduce((a,[mk,id])=>a+MX(id,mk).p,0)<targets().prot-5?{b,l,s,p:'SH',d,n}:m};
+/* распорядок дня: одинаковые дни недели, зал вставляется туда, куда он выпал */
+function dayItems(dow,pl,shake){const mins=x=>{const[h,m]=x.split(':').map(Number);return(h<5?h+24:h)*60+m};
+ const G=(t,d)=>({t,ic:'🏋️',n:'Тренировка: {W}',d:d||'Разминка 10 мин → программа. Вода 0,5–0,7 л.',ty:'gym'});
+ let it=PLAN[DAYTYPE[dow]].map(x=>({...x})).filter(x=>x.m!=='p'&&!/^Тренировка/.test(x.n));const at=(re,o)=>{const x=it.find(y=>re.test(y.n));if(x)Object.assign(x,o)};
+ const drop=re=>{it=it.filter(x=>!re.test(x.n))};let pt;
+ if(DAYTYPE[dow]==='train'){if(pl){it.push(G('19:00'));pt='20:40'}
+  else{at(/^Сборы/,{d:'Контейнеры с обедом и перекусом, вода 1 л.'});at(/^Перекус/,{n:'Перекус',d:'Энергетик — только до 17:00, позже кофеин мешает уснуть.'});at(/^Конец работы/,{n:'Конец работы',d:'Сегодня без зала — вечер твой.'});at(/^Ужин/,{t:'20:00'});it.push({t:'18:45',ic:'🚶',n:'Прогулка 30–45 мин',d:'Активный отдых: разгоняет крепатуру, +4–5 тыс. шагов.',ty:'gym'});pt='21:30'}}
+ else if(DAYTYPE[dow]==='rest'){pt='21:30';if(pl){drop(/^Прогулка/);at(/^Сборы/,{d:'Контейнеры, вода 1 л, форма для зала, шейкер с протеином.'});it.push(G('19:00','После докупки — в зал. Вечер плотный: если не тянешь, нажми «Не могу в этот день».'));pt='20:40';at(/^Ужин/,{t:'21:00'});at(/^Заготовка/,{t:'21:20'})}}
+ else if(dow===5){pt='17:40';at(/^Сборы/,{d:'Контейнер и перекус.'+(pl?' Форма для зала и шейкер.':'')});if(pl){drop(/^Прогулка/);it.push(G('17:00'));pt='18:40'}}
+ else{pt='17:10';if(pl){drop(/^Активность/);it.push(G('15:30'))}}
+ if(shake)it.push({t:pt,ic:'🥤',n:pl?'После зала':'Протеин',m:'p',d:pl?'':'Сегодня без зала — добирает белок дня.'});
+ if(dow===3)it.push({t:pl?'20:50':'19:40',ic:'🛒',n:'Żabka: готовые блюда (акция Чт)',d:'2 штуки: ужин сегодня + обед в субботу. Смотри на белок ≥ 25 г.',ty:'shop'});
+ return it.sort((a,b)=>mins(a.t)-mins(b.t))}
 /* строки недели с тем же продуктом, что в базовом списке, сливаются в одну: [pl,ru,qty,zł,итогоQty,ruOverride] */
 const shopMerge=(wk,base)=>{const b=base.map(x=>x.slice(0,4));const own=[];wk.forEach(x=>{const j=x[4]?b.findIndex(y=>y[0].startsWith(x[0])||x[0].startsWith(y[0])):-1;if(j<0){own.push(x.slice(0,4));return}const y=b[j];b[j]=[y[0],x[5]||y[1]+' · '+x[1].replace(/^Ещё [^:—]*[:—]\s*/,'').replace(/^Хлеба /,'хлеба '),x[4],y[3]+x[3]]});return[...own,...b]};
 const shopFor=k=>{const w=WEEKS[fwIdx(k==='sat'&&pday().getDay()===0?addD(todayKey(pday()),-1):nextDow(k==='sat'?6:3))];/* в Вс ещё показываем вчерашнюю закупку — под сегодняшнюю заготовку */return{t:(k==='sat'?'Суббота · большая закупка':'Среда · докупка')+` — неделя ${w.id} ${w.e} «${w.n}»`,when:k==='sat'?'Сб ~18:50, после прогулки. Lidl или Biedronka. Всё ниже — ровно на меню недели: ничего лишнего.':'Ср ~18:10, по пути с работы, 15 минут.',wid:w.id,items:shopMerge(w[k],SHOP_BASE[k])}};
@@ -816,7 +829,7 @@ const PLAN={
   {t:'11:00',ic:'💼',n:'Работа до 15:00',d:'Короткий день.',ty:'work'},
   {t:'13:00',ic:'🍎',n:'Перекус на работе',m:'s'},
   {t:'15:30',ic:'🍱',n:'Обед',m:'l',d:'Дома после работы.'},
-  {t:'16:30',ic:'🚶',n:'Прогулка 40–60 мин',d:'День без зала: активный отдых и +5–6 тыс. шагов. Пропустил тренировку на неделе — можно сделать её сегодня вместо прогулки.',ty:'gym'},
+  {t:'16:30',ic:'🚶',n:'Прогулка 40–60 мин',d:'Активный отдых и +5–6 тыс. шагов.',ty:'gym'},
   {t:'17:40',ic:'🥤',n:'Протеин',m:'p',d:'Даже без зала — добирает белок дня.'},
   {t:'18:50',ic:'🛒',n:'Lidl — большая закупка',d:'Список «Суббота». Утром проверь «🔥 Акции»: если мясо где-то сильно дешевле — едем туда. В воскресенье магазины в Польше обычно закрыты!',ty:'shop'},
   {t:'19:45',ic:'🍔',n:'Ужин',m:'d'},
@@ -831,16 +844,16 @@ const PLAN={
   {t:'15:30',ic:'⚽',n:'Активность 60+ мин',d:'Футбол с друзьями, площадка, велосипед, прогулка. Детский спорт в крови — используй это 🙂',ty:'gym'},
   {t:'17:30',ic:'🍎',n:'Перекус',m:'s'},
   {t:'20:00',ic:'🌯',n:'Ужин',m:'d'},
-  {t:'21:00',ic:'📋',n:'План на неделю',d:'«Программы»: какая неделя цикла и какие дни. Собери сумку на понедельник.'},
+  {t:'21:00',ic:'📋',n:'План на неделю',d:'«Программы»: какая неделя цикла. Если завтра зал — собери сумку.'},
   {t:'00:00',ic:'🥛',n:'Перед сном',m:'n'},
   {t:'01:00',ic:'😴',n:'Сон',d:'Режим держим и в выходные — так легче встать в понедельник.',ty:'sleep'}],
 };
 const GOALS={plan:'Годовой план (по фазам)',mass:'Набор мышечной массы',recomp:'Рекомпозиция (мышцы + минус жир)',keep:'Поддержание формы',cut:'Сушка / похудение'};
-const ACT={'1.375':'1–3 тренировки в неделю, сидячая работа','1.45':'4–5 тренировок, работа на ногах, шагов мало','1.55':'3–5 тренировок + 8–10 тыс. шагов','1.725':'6–7 тренировок / тяжёлая физ. работа'};
+const ACT={'1.375':'1–3 тренировки в неделю, сидячая работа','1.45':'3–4 тренировки, работа на ногах, шагов мало','1.55':'3–5 тренировок + 8–10 тыс. шагов','1.725':'6–7 тренировок / тяжёлая физ. работа'};
 const QUICKP=[
  ['📅 Отчёт за неделю','Сделай мой отчёт за неделю: тренировки (объём, рост весов, пропуски), вес тела, питание и привычки. Оцени по 10-балльной шкале и дай 3 конкретные задачи на следующую неделю.'],
  ['📊 Разбор прогресса','Проанализируй мой прогресс по тренировкам и весу тела. Что идёт хорошо, где застой и что конкретно изменить на следующей неделе?'],
- ['🔁 Замена упражнения','В моём зале нет нужного тренажёра или он занят. Предложи 2 замены для упражнений из моей программы «Про-4» с той же целью и тем же диапазоном повторов. Программу не меняй.'],
+ ['🔁 Замена упражнения','В моём зале нет нужного тренажёра или он занят. Предложи 2 замены для упражнений из моей программы «Фулбади» с той же целью и тем же диапазоном повторов. Программу не меняй.'],
  ['🍗 Что приготовить?','Предложи 3 быстрых блюда в аэрогриле, чтобы добрать мою норму КБЖУ на сегодня. С граммовками, температурой и временем.'],
  ['📸 Оценка по фото','Оцени мою физическую форму по фото: примерный % жира, сильные и отстающие группы мышц, и что из этого следует для тренировок и питания.',true],
  ['💡 Совет на тренировку','Дай короткий совет на мою следующую тренировку: разминка, на что обратить внимание, какие веса ставить.'],
@@ -852,7 +865,9 @@ const LS='gymapp.v1';
 const DEF={profile:{sex:'m',age:25,height:178,weight:75,goal:'plan',activity:1.45,notes:''},
  settings:{apiKey:'',model:'gemini-3.5-flash-lite',rest:120,models:[]},
  activeProgram:'pro5',cycleStart:{pro5:'2026-12-14'},habits:{},customPrograms:[],customEx:[],workouts:[],active:null,bodyweight:[],food:{},chat:[]};
-let S=load();S.activeProgram='pro5';if(S.proDays?.length===4)PRO.days=S.proDays;S.cycleStart??={};if(!S.cycleStart.pro5||S.cycleStart.pro5!=='2026-12-14')S.cycleStart.pro5='2026-12-14';S.habits??={};S.trip??={s:'2027-06-12',e:'2027-06-21'};S.todo??=[];S.goals??={};S.wgoals??={};
+let S=load();S.activeProgram='pro5';if(S.proDays?.length===3)PRO.days=S.proDays;S.cycleStart??={};if(!S.cycleStart.pro5||S.cycleStart.pro5!=='2026-12-14')S.cycleStart.pro5='2026-12-14';S.habits??={};S.trip??={s:'2027-06-12',e:'2027-06-21'};S.todo??=[];S.goals??={};S.wgoals??={};
+/* переход на фулбади: очередь А→Б→В считаем с этого момента, старые переносы из 4-дневки на будущие дни убираем */
+if(!S.fbAt){S.fbAt=new Date().toISOString();const k0=todayKey();for(const k in S.events||{})if(k>=k0&&S.events[k].mv)delete S.events[k];save()}
 /* личная ссылка: #setup=<base64 JSON профиля> — данные остаются только на телефоне, на сервер не уходят */
 try{const m=location.hash.match(/setup=([^&]+)/);if(m){history.replaceState(null,'',location.pathname);const o=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));
  if(o.profile&&!S.setupAt){S.setupAt=Date.now();Object.assign(S.profile,o.profile);if(o.weight&&!S.bodyweight.length)S.bodyweight=[{date:todayKey(),w:o.weight}];save();setTimeout(()=>toast('Профиль загружен ✓'),500)}}}catch(e){}
@@ -885,7 +900,7 @@ function suggest(id,lo,hi){
 }
 function mkEx(id,sets=3,lo=8,hi=12){const sg=suggest(id,lo,hi);return{exId:id,lo,hi,note:sg.note,sets:Array.from({length:sets},()=>({w:sg.w,r:'',done:false}))}}
 function nextDayIdx(p){
- const ws=S.workouts.filter(w=>w.programId===p.id&&w.dayIdx!=null);return ws.length?(ws[ws.length-1].dayIdx+1)%p.days.length:0}
+ const ws=S.workouts.filter(w=>w.programId===p.id&&w.dayIdx!=null&&(p.id!==PRO.id||w.date>=S.fbAt));return ws.length?(ws[ws.length-1].dayIdx+1)%p.days.length:0}
 const mondayOf=d=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
 const parseD=k=>{const[y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d)};
 const PREWEEK={n:'Вкатывание',rir:'3–4',int:30,pre:true,desc:'Возвращение после перерыва: на подход меньше, веса комфортные, 3–4 повтора в запасе. Задача — вспомнить технику и не убиться крепатурой.'};
@@ -899,7 +914,7 @@ function cycleInfo(p){
 }
 const wkLabel=ci=>ci.w.pre?`Вкатывание · старт цикла ${fmtDate(ci.start)} · RIR ${ci.w.rir}`:`Неделя ${ci.i+1}/${ci.n} · ${ci.w.n} · RIR ${ci.w.rir}`;
 function setWeek(p,k){const m=mondayOf(new Date());m.setDate(m.getDate()-7*k);S.cycleStart[p.id]=todayKey(m);save()}
-function planSets(r,k,ci){let s=r[1];if(ci){if(ci.w.deload)s=Math.max(1,Math.ceil(s/2));else if(ci.w.pre)s=Math.max(2,s-1);else if(ci.w.add&&k>=2)s+=ci.w.add}return s}
+function planSets(r,k,ci){let s=r[1];if(ci){if(ci.w.deload)s=Math.max(1,Math.ceil(s/2));else if(ci.w.pre)s=Math.max(2,s-1);else if(ci.w.add&&k>=3)s+=ci.w.add}return s}
 function mkPlanEx(r,k,ci){
  const[id,,lo,hi,rest,cue]=r;const x=mkEx(id,planSets(r,k,ci),lo,hi);x.rest=rest||null;x.cue=cue||'';
  if(ci){x.rir=ci.w.rir;if(ci.w.deload){const last=lastPerf(id);if(last){const mw=Math.max(...last.sets.map(s=>s.w));const dw=Math.round(mw*.85/2.5)*2.5;x.sets.forEach(s=>s.w=dw);x.note=`Разгрузка: ${dw} кг (−15%), легко, без отказа`}else x.note='Разгрузка: лёгкий вес, без отказа'}}
@@ -916,42 +931,42 @@ const YEAR=[
  {id:1,e:'🔄',n:'Возвращение и сила',s:'2026-12-14',f:'2027-02-07',adj:-100,pk:2.0,steps:8000,
   goal:'Вернуть форму после перерыва, поставить технику и рабочие веса, чуть подсушить талию перед набором.',
   expect:'≈ 73 кг · талия −1…2 см · веса как в сентябре и выше',
-  train:['Программа «Про-4»: 4 тренировки в неделю (Пн, Вт, Чт, Пт), цикл 6 недель (6-я — разгрузка).','Первые 2 недели — RIR 3–4 (оставляй 3–4 повтора в запасе), техника важнее веса.','Праздники 24.12–1.01: минимум 3 тренировки в неделю — это нормально.'],
+  train:['Фулбади через день: А → Б → В по очереди, цикл 6 недель (6-я — разгрузка).','Первые 2 недели — RIR 3–4 (оставляй 3–4 повтора в запасе), техника важнее веса.','Праздники 24.12–1.01: 2 тренировки в неделю — это нормально.'],
   food:['Меню как есть — оно и есть норма этой фазы: ничего не добавляй и не убирай.','Праздники: ешь нормально, белок держи 130+ г; взвешивания 27.12 и 2.01 не считаются.'],
   rules:['Вес в среднем −0,1…−0,3 кг в неделю. Стоит 3 недели и талия не уходит — убери 45 г варёной крупы в обеде (−50 ккал) — взвесь пакетик и отложи.','Шаги: 7 000 в декабре → 8 000 с января.'],
   goals:['24 тренировки за фазу (≈3 в неделю минимум)','Вернуть рабочие веса сентября во всех базовых','Талия −1 см (замер у пупка)','Серия привычек 14 дней подряд','Фото «старт» спереди, сбоку, сзади']},
  {id:2,e:'💪',n:'Масса I',s:'2027-02-08',f:'2027-04-25',adj:250,pk:1.8,steps:8000,
   goal:'Первый набор: растим силу и мышцы — плечи, грудь, спина, руки.',
   expect:'+2…2,5 кг · ≈ 75–75,5 кг · жим и тяга заметно выше',
-  train:['«Про-4» без изменений, 2 цикла.','Каждую неделю пробуй добавить 1 повтор или 2,5 кг — записывай всё.','Специализация: +1 подход в жиме гантелей на наклонной и махах в стороны.'],
+  train:['«Фулбади» без изменений, 2 цикла.','Каждую неделю пробуй добавить 1 повтор или 2,5 кг — записывай всё.','Специализация: +1 подход в жиме гантелей на наклонной и махах в стороны.'],
   food:['+300 ккал к меню: вечером протеин 30 г на 300 мл молока 2% вместо воды (+150 ккал) и +60 г варёного риса/гречки в обед и ужин (+140 ккал; пакетик ≈300 г, значит берёшь ⅕ ещё одного).','Если не лезет — вместо риса 15 г арахисовой пасты (+90 ккал) в завтрак.'],
   rules:['Набор +0,2…+0,3 кг в неделю (≈1 кг в месяц). Быстрее — убери 60 г варёной крупы в ужине.','Талия растёт больше чем на 1 см в месяц — тоже минус 60 г варёной крупы.'],
   goals:['+2 кг веса (среднее за неделю)','Жим лёжа: +10 кг к рабочему весу','Подтягивания: +3 повтора в первом подходе','Присед или жим ногами: +20 кг','Ни одной пропущенной недели']},
  {id:3,e:'✂️',n:'Форма к Грузии',s:'2027-04-26',f:'2027-06-05',adj:-400,pk:2.2,steps:10000,
   goal:'Подсушиться к поездке: рельеф, узкая талия, широкие плечи — на море ты в лучшей форме.',
   expect:'≈ 73 кг · талия −3 см · пресс начинает читаться · силовые не падают',
-  train:['«Про-4», веса стараемся держать — тяжёлые веса сохраняют мышцы на дефиците.','Объём не увеличивать. Сильная усталость — разгрузка раньше.','Кардио не нужно — 10 000 шагов в день.'],
+  train:['«Фулбади», веса стараемся держать — тяжёлые веса сохраняют мышцы на дефиците.','Объём не увеличивать. Сильная усталость — разгрузка раньше.','Кардио не нужно — 10 000 шагов в день.'],
   food:['−350 ккал от меню: убери перекус «перед сном» (−200) и по 60 г варёного риса/гречки (или 20 г сухой пасты) в обед и ужин (−140) — взвесь пакетик и отложи.','Белок не трогай — он защищает мышцы. Сладкое — только кофе с 2 ч.л. сахара.'],
   rules:['Цель −0,4…−0,6 кг в неделю.','Худеешь быстрее 0,8 кг в неделю — верни перекус перед сном.'],
   goals:['Талия −3 см','−2 кг веса','Силовые не упали больше чем на 5%','10 000 шагов в 5 днях из 7 каждую неделю','Фото «перед Грузией»']},
  {id:4,e:'🇬🇪',n:'Грузия: пик формы и отдых',s:'2027-06-06',f:'2027-06-28',adj:0,pk:1.8,steps:10000,
   goal:'Неделя до поездки — пик формы, в поездке — отдых без чувства вины, после — мягкое возвращение.',
   expect:'Форма держится, отдохнувший и заряженный на большой набор',
-  train:['Неделя до вылета: обычная программа, последняя тренировка за 1–2 дня до вылета.','В поездке: 3 мини-тренировки в номере по 15 мин — отжимания, приседания, выпады, планка (по 4 круга).','Неделя после: «Про-4» с весами −10%, RIR 3.'],
+  train:['Неделя до вылета: обычная программа, последняя тренировка за 1–2 дня до вылета.','В поездке: 3 мини-тренировки в номере по 15 мин — отжимания, приседания, выпады, планка (по 4 круга).','Неделя после: «Фулбади» с весами −10%, RIR 3.'],
   food:['До вылета: поддержание (меню + 1 фрукт 150 г в день).','В Грузии: хинкали, хачапури, шашлык — наслаждайся. Правило одно: белок в каждом приёме (мясо, сыр, яйца, мацони).','Алкоголь — по желанию, но с водой/колой zero между бокалами.'],
   rules:['После поездки вес +1…2 кг — это вода и соль, уйдёт за неделю. Не урезай еду.'],
   goals:['Фото «на пике» за день до вылета','3 мини-тренировки в поездке','Белок в каждом приёме пищи в 7 из 10 дней','Вернуться в зал в первые 3 дня после прилёта']},
  {id:5,e:'🚀',n:'Масса II — большой набор',s:'2027-06-29',f:'2027-10-31',adj:300,pk:1.8,steps:8000,
   goal:'Главная фаза года: становишься массивнее. Специализация — плечи, верх груди, ширина спины, руки.',
   expect:'+3…3,5 кг · ≈ 76–77 кг · самые сильные цифры в жизни',
-  train:['«Про-4», 3 цикла по 6 недель.','Специализация: +1 подход в жиме на наклонной, махах в стороны, тяге верхнего блока и сгибаниях на бицепс.','Неделя 6 каждого цикла — проверка силы (повторный максимум) вместо обычной разгрузки, раз в цикл.'],
+  train:['«Фулбади», 3 цикла по 6 недель.','Специализация: +1 подход в жиме на наклонной, махах в стороны, тяге верхнего блока и сгибаниях на бицепс.','Неделя 6 каждого цикла — проверка силы (повторный максимум) вместо обычной разгрузки, раз в цикл.'],
   food:['+350 ккал к меню: протеин на молоке 2% вечером (+150), +75 г варёного риса/гречки в обед и ужин (+175), +10 г арахисовой пасты в завтрак (+60).','Каждые 4 недели без прибавки — ещё +100 ккал (+90 г варёной крупы в обед).'],
   rules:['Набор +0,25…+0,35 кг в неделю. Быстрее — минус 75 г варёной крупы в ужине.','Талия не должна расти больше чем на 1 см за месяц.'],
   goals:['+3 кг веса','Жим лёжа: +15 кг к весу на старте фазы','Подтягивания с отягощением +10 кг на 6 повторов','Обхват руки +1,5 см','Обхват груди +3 см']},
  {id:6,e:'🏆',n:'Рельеф и итоги года',s:'2027-11-01',f:'2027-12-26',adj:-350,pk:2.2,steps:10000,
   goal:'Снять лишнее после набора и показать результат года: большое «до / после».',
   expect:'≈ 75 кг при ~13–14% жира — на ~4 кг мышц больше, чем сейчас',
-  train:['«Про-4», веса держим, в последние 2 недели объём −20%.','Последняя неделя — проверка максимумов и большое фото.'],
+  train:['«Фулбади», веса держим, в последние 2 недели объём −20%.','Последняя неделя — проверка максимумов и большое фото.'],
   food:['Как в фазе «Форма к Грузии»: −350 ккал (без перекуса перед сном и −60 г варёной крупы в обед и ужин).','Новогодние праздники — уже после финиша.'],
   rules:['−0,4…−0,6 кг в неделю.','26.12.2027 — фото, замеры, разбор года и план на 2028.'],
   goals:['Талия −3 см от пика набора','Фото «до / после» года','Все силовые выше, чем 14.12.2026','Серия привычек 30 дней','План на 2028 с ИИ-тренером']},
@@ -1158,7 +1173,7 @@ const totTon=()=>S.workouts.reduce((a,w)=>a+wTon(w),0);
 const doneT=()=>S.todo.filter(t=>t.done).length,doneWG=()=>Object.values(S.wgoals).flat().filter(g=>g.done).length;
 const cookedTag=f=>Object.keys(S.cooked||{}).filter(id=>{const r=RECIPES.find(x=>x.id===id);return r&&f(r)}).length;
 function bestStreakEver(){const ks=Object.keys(S.habits).sort();let best=0,cur=0,prev=null;for(const k of ks){if(habCount(k)>=habNeed()){cur=prev&&addD(prev,1)===k?cur+1:1;prev=k;best=Math.max(best,cur)}}return Math.max(best,habStreak())}
-function weekRun(){const c={};S.workouts.forEach(w=>{const d=wDate(w);d.setDate(d.getDate()-(d.getDay()+6)%7);const k=todayKey(d);c[k]=(c[k]||0)+1});const ks=Object.keys(c).filter(k=>c[k]>=4).sort();let b=0,cur=0,pr=null;for(const k of ks){cur=pr&&addD(pr,7)===k?cur+1:1;pr=k;b=Math.max(b,cur)}return b}
+function weekRun(){const c={};S.workouts.forEach(w=>{const d=wDate(w);d.setDate(d.getDate()-(d.getDay()+6)%7);const k=todayKey(d);c[k]=(c[k]||0)+1});const ks=Object.keys(c).filter(k=>c[k]>=3).sort();let b=0,cur=0,pr=null;for(const k of ks){cur=pr&&addD(pr,7)===k?cur+1:1;pr=k;b=Math.max(b,cur)}return b}
 function gapComeback(){const ds=S.workouts.map(w=>todayKey(wDate(w))).sort();for(let i=1;i<ds.length;i++)if((parseD(ds[i])-parseD(ds[i-1]))/DAY>=10)return true;return false}
 const N=(f,m)=>()=>[Math.min(f(),m),m];
 const AC=(id,ic,n,d,r,f,pr,h)=>({id,ic,n,d,r,f:pr?()=>{const[a,b]=pr();return a>=b}:f,pr,h});
@@ -1173,7 +1188,7 @@ const ACH=[
  AC('q10','🗡','Искатель приключений','10 квестов дня','c',null,N(qDone,10)),
  AC('pr1','📈','Первый рекорд','Побил свой рекорд в упражнении','c',null,N(prCount,1)),
  AC('w10','🔟','Десятка','10 тренировок','r',null,N(()=>S.workouts.length,10)),
- AC('wk4','🌟','Идеальная неделя','4 тренировки за одну неделю','r',null,N(maxWeekW,4)),
+ AC('wk4','🌟','Идеальная неделя','3 тренировки за одну неделю','r',null,N(maxWeekW,3)),
  AC('s7','🔥','Неделя огня','Серия привычек 7 дней','r',null,N(bestStreakEver,7)),
  AC('prot7','🥩','Белковая неделя','7 дней с нормой белка','r',null,N(protDays,7)),
  AC('c10','🍳','Шеф','10 разных рецептов','r',null,N(cookedN,10)),
@@ -1188,7 +1203,7 @@ const ACH=[
  AC('b80','🥈','Жим 80','Жим штанги лёжа 80 кг','e',null,N(()=>maxW('bench'),80)),
  AC('sq100','🦵','Присед 100','Присед со штангой 100 кг','e',null,N(()=>maxW('squat'),100)),
  AC('pu10','🧗','Повелитель турника','10 подтягиваний в подходе','e',null,N(()=>maxR('pullup'),10)),
- AC('iron','⛓','Железный месяц','4 недели подряд по 4 тренировки','e',null,N(weekRun,4)),
+ AC('iron','⛓','Железный месяц','4 недели подряд по 3 тренировки','e',null,N(weekRun,4)),
  AC('c25','⭐','Мастер-шеф','25 разных рецептов','e',null,N(cookedN,25)),
  AC('t100','🗂','Продуктивный','100 выполненных задач','e',null,N(doneT,100)),
  AC('q100','⚔️','Герой квестов','100 квестов дня','e',null,N(qDone,100)),
@@ -1284,7 +1299,7 @@ function renderTodo(){const k=todayKey(pday()),L=todoToday();
  <div class="row gap mt"><input id="todoNew" placeholder="Новая задача…" style="flex:1"><button class="btn primary" data-a="todoAdd">+</button></div>
  <p class="muted small" style="margin-bottom:0">Невыполненное само переносится на следующий день · +10 XP</p></div>`}
 function renderWeek(){const wk=wkStart(),k=todayKey(pday());const days=[...Array(7)].map((_,i)=>addD(wk,i)).filter(d=>d<=k);
- const ap=progById(S.activeProgram);const sp=ap&&ap.schedule?ap:PRO;const tgW=sp.schedule.filter(x=>x!=null).length;
+ const tgW=3;
  const tr=S.workouts.filter(w=>todayKey(new Date(w.date))>=wk).length,bw=S.bodyweight.filter(b=>b.date>=wk).length,hd=days.filter(d=>habCount(d)>=habNeed()).length;
  const pr=days.filter(d=>sumFood(S.food[d]||[]).p>=targets().prot*0.9).length;
  const auto=[['🏋️ Тренировки',tr,tgW],['⚖️ Взвешивания',bw,3],['🔥 Дни в серию',hd,5],['🥩 Дни с нормой белка',pr,5]];
@@ -1301,40 +1316,31 @@ function habEdit(){openSheet(`<h2>✏️ Мои привычки</h2><p class="m
  <button class="btn small wide mt" data-a="habReset">Вернуть стандартные</button>`)}
 /* Особые дни: зал переносится, серия привычек не сгорает */
 const EVENTS={
- '2026-12-15':{ic:'🎉',t:'Корпоратив',tr:null,tip:['Зала нет — «Низ А» переехал на четверг, неделя: Пн, Чт, Пт, Сб.','Днём ешь как обычно и добери белок до вечера — не голодай перед вечеринкой.','Перед выходом — протеин или творог: меньше опьянеешь и меньше съешь лишнего.','Пить: водка/виски/джин с колой zero или содовой — намного меньше калорий, чем пиво и коктейли.','Каждый бокал → стакан воды или колы zero. Закусывай мясом, рыбой, овощами.']},
+ '2026-12-15':{ic:'🎉',t:'Корпоратив',tr:null,tip:['Зала нет.','Днём ешь как обычно и добери белок до вечера — не голодай перед вечеринкой.','Перед выходом — протеин или творог: меньше опьянеешь и меньше съешь лишнего.','Пить: водка/виски/джин с колой zero или содовой — намного меньше калорий, чем пиво и коктейли.','Каждый бокал → стакан воды или колы zero. Закусывай мясом, рыбой, овощами.']},
  '2026-12-16':{ic:'🛌',t:'Восстановление после корпоратива',tr:null,tip:['Зала нет (среда и так отдых).','Вода с щепоткой соли или электролиты, кола zero без кофеина.','Лёгкая еда с белком: яйца, бульон, рис, курица.','Прогулка 30 мин на воздухе — лучше любого лекарства.','Взвешивание сегодня не считается — вода искажает вес. Заготовку на Чт–Пт можно сделать на час позже.']},
- '2026-12-17':{ic:'🔁',t:'Перенос: сегодня «Низ А»',tr:1,tip:['Тренировка со вторника. Если ещё есть слабость — веса −10%.']},
- '2026-12-18':{ic:'🔁',t:'Перенос: сегодня «Верх Б»',tr:2,tip:[]},
- '2026-12-19':{ic:'🔁',t:'Перенос: сегодня «Низ Б + плечи»',tr:3,tip:['Суббота с залом только на этой неделе: после работы обед → зал в 17:00 → закупка.']},
- '2026-12-30':{ic:'🔁',t:'Перенос: сегодня «Верх Б»',tr:2,tip:['Тренировка с четверга — завтра праздник.']},
  '2026-12-31':{ic:'🎆',t:'Новый год',tr:null,tip:['Зала нет. Днём — белок в каждом приёме, перед праздником протеин или творог.','На столе: мясо, рыба, салаты — сначала их, потом остальное.','Алкоголь — как решишь, но между бокалами вода или кола zero.','Без чувства вины: один вечер не ломает год. Главное — 1 января не продолжать.']},
- '2027-01-01':{ic:'😴',t:'1 января — отдых',tr:null,tip:['Вода, прогулка, нормальная еда с белком (остатки мяса со стола — отлично).','Взвешивания 1–4 января не считай — уйдёт вода и соль.','Завтра «Низ Б» — и снова по плану 💪']},
- '2027-01-02':{ic:'🔁',t:'Перенос: сегодня «Низ Б + плечи»',tr:3,tip:['Тренировка с пятницы. Первая в году — отличный старт.']},
+ '2027-01-01':{ic:'😴',t:'1 января — отдых',tr:null,tip:['Вода, прогулка, нормальная еда с белком (остатки мяса со стола — отлично).','Взвешивания 1–4 января не считай — уйдёт вода и соль.','Завтра — зал, и снова через день 💪']},
 };
 const evFor=k=>(S.events||{})[k]||EVENTS[k];
-/* ===== Гибкие тренировки: дни — это план, а порядок тренировок — очередь (Верх А → Низ А → Верх Б → Низ Б) ===== */
-const isPlanned=k=>{const e=evFor(k);if(e&&'tr' in e)return e.tr!=null;return PRO.schedule[(parseD(k).getDay()+6)%7]!=null};
-const doneOn=k=>S.workouts.some(w=>todayKey(new Date(w.date))===k);
-const seqNext=()=>{const ws=S.workouts.filter(w=>w.programId===PRO.id&&w.dayIdx!=null);return ws.length?(ws[ws.length-1].dayIdx+1)%PRO.days.length:0};
+/* ===== Через день: зал → отдых → зал. Считаем от последней тренировки; не пошёл — она сама переезжает на завтра ===== */
+const wKey=w=>{const d=new Date(w.date);d.setHours(d.getHours()-5);return todayKey(d)};/* тренировка после полуночи — ещё вчерашний день */
+const doneOn=k=>S.workouts.some(w=>wKey(w)===k);
+const isPlanned=k=>{const t=todayKey(pday());if(k<t||(k===t&&doneOn(t)))return doneOn(k);
+ let last=S.workouts.map(wKey).filter(x=>x<=t).sort().at(-1)||'',r=false;
+ for(let d=doneOn(t)?addD(t,1):t;d<=k;d=addD(d,1)){const e=evFor(d);r=e&&'tr' in e?e.tr!=null:!last||d>=addD(last,2);if(r)last=d}
+ return r};
+const seqNext=()=>nextDayIdx(PRO);
 const wFor=k=>{const t=todayKey(pday()),L=PRO.days.length;
- if(k<t){const w=S.workouts.find(x=>todayKey(new Date(x.date))===k&&x.dayIdx!=null);return w?w.dayIdx:PRO.schedule[(parseD(k).getDay()+6)%7]??0}
- if(k===t&&doneOn(t)){const w=[...S.workouts].reverse().find(x=>todayKey(new Date(x.date))===t&&x.dayIdx!=null);if(w)return w.dayIdx}
+ if(k<=t&&doneOn(k)){const w=[...S.workouts].reverse().find(x=>wKey(x)===k&&x.dayIdx!=null);return w?w.dayIdx%L:0}
  let n=seqNext(),d=doneOn(t)?addD(t,1):t;while(d<k){if(isPlanned(d))n++;d=addD(d,1)}return n%L};
-const wkCount=()=>{const st=wkStart();return S.workouts.filter(w=>{const k=todayKey(new Date(w.date));return k>=st&&k<=addD(st,6)}).length};
+const wkCount=()=>{const st=wkStart();return S.workouts.filter(w=>{const k=wKey(w);return k>=st&&k<=addD(st,6)}).length};
 const dShort=k=>{const t=todayKey(pday());return k===t?'сегодня':k===addD(t,1)?'завтра':['Вс','Пн','Вт','Ср','Чт','Пт','Сб'][parseD(k).getDay()]+' '+parseD(k).getDate()};
 function moveSheet(k){const t=todayKey(pday());const pl=isPlanned(k);const e=(S.events||{})[k];const nm=PRO.days[wFor(k)].name;
- const days=[1,2,3,4,5,6].map(i=>addD(k,i)).filter(d=>d>=t);
  const btn=(a,txt,sub,extra='')=>`<button class="li" data-a="${a}" data-k="${k}" ${extra} style="width:100%;text-align:left"><div><b>${txt}</b>${sub?`<div class="muted small">${sub}</div>`:''}</div><span class="muted">›</span></button>`;
  const inD=x=>{const q=dShort(x);return/^[сз]/.test(q)?q:'в '+q};let h=`<h2>${pl?'😕 Не получается '+inD(k):'💪 Пойти '+inD(k)}</h2>`;
- if(e&&e.mv)h+=btn('moveUndo','↩️ Вернуть как было','отменить перенос');
- if(pl){h+=`<p class="muted small">Тренировка «${esc(nm)}» никуда не пропадёт: в приложении тренировки идут по очереди, поэтому следующей всё равно будет она — в какой день ни пойдёшь.</p>`;
-  const free=days.filter(d=>!isPlanned(d));
-  h+=free.length?`<div class="title" style="font-size:15px;margin:8px 0 4px">Перенести на:</div>`+free.map(d=>btn('moveTo','🔁 '+DN_FULL[(parseD(d).getDay()+6)%7]+', '+parseD(d).getDate()+(dShort(d)==='завтра'?' (завтра)':''),'',`data-to="${d}"`)).join(''):'';
-  h+=btn('moveSkip','⏭ Пропустить на этой неделе','будет 3 тренировки вместо 4 — это нормально, если редко. Серия привычек не сгорит');}
- else{const next=days.find(d=>isPlanned(d));
-  h+=`<p class="muted small">Пойдёшь ${inD(k)} — сделаешь следующую по очереди: «${esc(nm)}».</p>`;
-  if(next)h+=btn('moveFrom','🔁 Перенести сюда тренировку с '+dShort(next),'тот день станет отдыхом — в неделе так и останется 4',`data-from="${next}"`);
-  h+=btn('moveExtra','➕ Дополнительная тренировка','ничего не переносить — пятая на неделе');}
+ if(e&&e.mv)h+=btn('moveUndo','↩️ Вернуть как было','отменить изменение');
+ if(pl)h+=`<p class="muted small">Тренировка «${esc(nm)}» не пропадёт, а просто сдвинется. Дальше приложение снова пойдёт через день.</p><div class="title" style="font-size:15px;margin:8px 0 4px">Перенести на:</div>`+[1,2,3].map(i=>{const d=addD(k,i);return btn('movePush',DN_FULL[(parseD(d).getDay()+6)%7]+', '+parseD(d).getDate()+(dShort(d)==='завтра'?' (завтра)':''),'',`data-n="${i}"`)}).join('');
+ else h+=`<p class="muted small">Сделаешь следующую по очереди: «${esc(nm)}». После неё — день отдыха, остальное сдвинется само.</p>${doneOn(addD(k,-1))||(k>t&&isPlanned(addD(k,-1)))?'<p class="small">⚠️ Накануне тоже тренировка. Фулбади два дня подряд — тяжело: лучше отдохни, а если идёшь, сделай веса легче.</p>':''}`+btn('moveGo','🏋️ Да, иду','');
  openSheet(h)}
 const setMove=(k,tr,txt,pair)=>{(S.events??={})[k]={mv:1,tr,ic:'🔁',t:txt,tip:[],pair}};
 const START=[
@@ -1403,23 +1409,23 @@ function renderJourney(){
 }
 function renderDay(){
  const now=new Date();const tdow=(pday().getDay()+6)%7;const dow=planDow??tdow;const t=targets();
- const ap=progById(S.activeProgram);const sp=ap&&ap.schedule?ap:PRO;const dKey=dkOf(dow);const ev=evFor(dKey);const di=isPlanned(dKey)?wFor(dKey):null;const wname=di!=null?sp.days[di].name:'';
- let items=PLAN[DAYTYPE[dow]].slice();if(!isPlanned(dKey))items=items.filter(x=>!(x.ty==='gym'&&/Тренировка/.test(x.n))&&x.m!=='p');if(isPlanned(dKey)&&!items.some(x=>/Тренировка/.test(x.n))){if(!items.some(x=>x.m==='p'))items.push({t:dow===5?'18:40':'20:40',ic:'🥤',n:'После зала',m:'p'});items.push({t:dow===5?'17:00':'19:00',ic:'🏋️',n:'Тренировка: {W}',d:'Перенесённая тренировка. Разминка 10 мин → программа.',ty:'gym'});items.sort((a,b)=>{const m=x=>{const[h,mm]=x.t.split(':').map(Number);return(h<5?h+24:h)*60+mm};return m(a)-m(b)})}if(dow===3)items.splice(items.findIndex(x=>x.m==='p')+1,0,{t:'20:50',ic:'🛒',n:'Żabka: готовые блюда (акция Чт)',d:'2 штуки: ужин сейчас + обед в субботу. Смотри на белок ≥ 25 г.',ty:'shop'});const tot=dayTotal(dow);const mins=x=>{const[h,m]=x.split(':').map(Number);return(h<5?h+24:h)*60+m};{const th=thawFor(dow,dKey);if(th){items.push(th);items.sort((a,b)=>mins(a.t)-mins(b.t))}}
+ const sp=PRO;const dKey=dkOf(dow);const ev=evFor(dKey);const di=isPlanned(dKey)?wFor(dKey):null;const wname=di!=null?sp.days[di].name:'';
+ const items=dayItems(dow,isPlanned(dKey),!!mDay(dow).p);const tot=dayTotal(dow);const mins=x=>{const[h,m]=x.split(':').map(Number);return(h<5?h+24:h)*60+m};{const th=thawFor(dow,dKey);if(th){items.push(th);items.sort((a,b)=>mins(a.t)-mins(b.t))}}
  const nm=(now.getHours()<5?now.getHours()+24:now.getHours())*60+now.getMinutes();let cur=-1;if(dow===tdow)items.forEach((it,i)=>{if(mins(it.t)<=nm)cur=i});
  const hb=habDay(todayKey(pday()));const st=habStreak();const hcount=habCount(todayKey(pday()));
  return`${renderStart()}${renderChar()}${S.profile.goal==='plan'?renderYear():renderJourney()}
  ${(()=>{const up=Object.keys(EVENTS).filter(k=>k>=todayKey(pday())&&EVENTS[k].tr===null).sort()[0];return up&&up!==dKey&&up<=addD(todayKey(pday()),7)?`<div class="card"><div class="small">📅 Скоро: <b>${EVENTS[up].ic} ${esc(EVENTS[up].t)}</b> · ${fmtDate(up)} — план уже подстроен</div></div>`:''})()}
  <div class="chips">${[0,1,2,3,4,5,6].map(o=>{const i=(tdow+o)%7;const n=o===0?'Сегодня':o===1?'Завтра':['Пн','Вт','Ср','Чт','Пт','Сб','Вс'][i]+' '+parseD(dkOf(i)).getDate();return`<button class="chip ${i===dow?'on':''}" data-a="planDow" data-d="${i}">${n}</button>`}).join('')}</div>
  <div class="card"><div class="row between gap"><div><div class="title">${DN_FULL[dow]}${dow===tdow?' · сегодня':dow===(tdow+1)%7?' · завтра':' · '+fmtDate(dKey)}</div><div class="muted small">${di!=null?'🏋️ '+esc(wname):DAYTYPE[dow]==='sun'?'Выходной: заготовка и активность':'Восстановление и прогулка'}</div></div><span class="badge">≈ ${tot.kcal} ккал</span></div><div class="muted small" style="margin-top:6px">По меню: белок ~${tot.p} г (минимум ${t.prot} г) · цель ${t.kcal} ккал</div>
- ${dKey>=todayKey(pday())&&!(dKey===todayKey(pday())&&doneOn(dKey))?`<div class="row between gap" style="margin-top:8px"><span class="small muted">🏋️ На этой неделе: <b style="color:var(--txt)">${wkCount()}/4</b></span><button class="btn tiny ghostbtn" data-a="moveOpen" data-k="${dKey}">${di!=null?'😕 Не могу в этот день':'💪 Пойду в этот день'}</button></div>`:''}
- ${ev?`<div class="card" style="background:var(--card2);margin:10px 0"><b>${ev.ic} ${esc(ev.t)}</b>${ev.tip.length?`<ul class="steps small" style="margin:6px 0 0">${ev.tip.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${ev.tr===null&&(!ev.mv||ev.skip)?'<div class="muted small" style="margin-top:6px">❄️ Серия привычек сегодня не сгорит.</div>':''}</div>`:''}<div class="tl">${items.map((it,i)=>{const md={...mDay(dow)};if(isPlanned(dKey)&&!md.p)md.p='SH';const ml=it.m&&md[it.m]?MX(md[it.m],it.m):null;return`<div class="tli ${it.ty||''} ${i===cur?'now':''} ${cur>=0&&i<cur?'past':''}"><div class="tm">${it.t}</div><div class="ic">${it.ic}</div><div><div class="nm">${esc(it.n.replace('{W}',wname))}${i===cur?' <span class="badge" style="font-size:10px;padding:2px 7px">сейчас</span>':''}</div>
+ ${dKey>=todayKey(pday())&&!(dKey===todayKey(pday())&&doneOn(dKey))?`<div class="row between gap" style="margin-top:8px"><span class="small muted">🏋️ На этой неделе: <b style="color:var(--txt)">${wkCount()}</b> · идём через день</span><button class="btn tiny ghostbtn" data-a="moveOpen" data-k="${dKey}">${di!=null?'😕 Не могу в этот день':'💪 Пойду в этот день'}</button></div>`:''}
+ ${ev?`<div class="card" style="background:var(--card2);margin:10px 0"><b>${ev.ic} ${esc(ev.t)}</b>${ev.tip.length?`<ul class="steps small" style="margin:6px 0 0">${ev.tip.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${ev.tr===null&&(!ev.mv||ev.skip)?'<div class="muted small" style="margin-top:6px">❄️ Серия привычек сегодня не сгорит.</div>':''}</div>`:''}<div class="tl">${items.map((it,i)=>{const md=mDay(dow);const ml=it.m&&md[it.m]?MX(md[it.m],it.m):null;return`<div class="tli ${it.ty||''} ${i===cur?'now':''} ${cur>=0&&i<cur?'past':''}"><div class="tm">${it.t}</div><div class="ic">${it.ic}</div><div><div class="nm">${esc(it.n.replace('{W}',wname))}${i===cur?' <span class="badge" style="font-size:10px;padding:2px 7px">сейчас</span>':''}</div>
  ${ml?`<div class="dish">${ml.e} ${esc(ml.n)}</div><div class="ds">${esc(ml.how)}${it.d?' '+esc(it.d):''}</div>${modHtml(ml)}${ingHtml(md[it.m])}<div class="row between"><div class="kc">${ml.kcal} ккал · белок ${ml.p} г</div>${dow===tdow?`<button class="btn tiny ghostbtn" data-a="ateMeal" data-k="${md[it.m]}" data-m="${it.m}">Съел ✓</button>`:''}</div>`:`<div class="ds">${esc(it.d||'')}</div>`}</div></div>`}).join('')}</div>
- ${items.some(x=>x.ty==='shop'&&/Lidl|Żabka/.test(x.n))?`<button class="btn small wide" style="margin-bottom:8px" data-a="shopList">🛒 Открыть список покупок</button>`:''}${dow===tdow?`<button class="btn wide" style="margin-bottom:8px;background:linear-gradient(90deg,#2a0f1a,#1a1030);border-color:#ff2d5566" data-a="beastMode">😈 Режим зверя — фонк и мотивация</button>`:''}${di!=null&&dow===tdow?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
+ ${items.some(x=>x.ty==='shop'&&/Lidl|Żabka/.test(x.n))?`<button class="btn small wide" style="margin-bottom:8px" data-a="shopList">🛒 Открыть список покупок</button>`:''}${dow===tdow?`<button class="btn wide" style="margin-bottom:8px;background:linear-gradient(90deg,#2a0f1a,#1a1030);border-color:#ff2d5566" data-a="beastMode">😈 Режим зверя — фонк и мотивация</button>`:''}${di!=null&&dow===tdow&&!doneOn(dKey)?`<button class="btn primary wide" data-a="startDay" data-p="${sp.id}" data-d="${di}">Начать: ${esc(wname)}</button>`:''}</div>
  ${dow===tdow?`<div class="card"><div class="row between"><div class="title">Чек-лист дня</div><span class="muted small">${hcount}/${habDefs().length}${st?` · 🔥 серия ${st} дн.`:''}</span></div>
  ${habDefs().map(d=>`<button class="hab ${hb[d.id]?'on':''}" data-a="habit" data-id="${d.id}"><span class="hbox">${hb[d.id]?'✓':''}</span>${esc(habText(d.t))}</button>`).join('')}
  <div class="row between" style="margin-top:6px"><span class="muted small">${habNeed()} из ${habDefs().length} — день в серию 🔥</span><button class="btn tiny" data-a="habEdit">✏️ Изменить</button></div></div>${renderTodo()}${renderWeek()}`:''}
  <div class="card"><div class="title">Почему так</div><ul class="steps small muted" style="margin-bottom:0">
- <li>${S.profile.goal==='plan'?`Сейчас фаза «${esc(yPhase().n)}»: ~${t.kcal} ккал и ${t.prot} г белка. ${esc(yPhase().food[0])}`:`Цель — рекомпозиция: лёгкий дефицит (~${t.kcal} ккал) + много белка.`} </li><li>В день отдыха (Ср) и в Вс калорий меньше — нет тренировки и протеина после неё.</li>
+ <li>${S.profile.goal==='plan'?`Сейчас фаза «${esc(yPhase().n)}»: ~${t.kcal} ккал и ${t.prot} г белка. ${esc(yPhase().food[0])}`:`Цель — рекомпозиция: лёгкий дефицит (~${t.kcal} ккал) + много белка.`} </li><li>В дни отдыха калорий обычно чуть меньше — нет протеина после зала. За неделю всё сходится с нормой.</li>
  <li>Перекус за 2–2.5 ч до зала даёт энергию, а протеин и ужин после — материал для роста.</li>
  <li>Закупка в Сб и Ср, заготовки в Вс (60 мин) и Ср (40 мин) — вся неделя закрыта контейнерами, ужины готовятся за 10–15 минут.</li>
  <li>Режим сна 01:00–09:00 — это полные 8 часов. Сон важнее любой добавки.</li>
@@ -1430,36 +1436,35 @@ function renderDay(){
 /* ================= PROGRAMS tab ================= */
 function renderPro(p){
  const ci=cycleInfo(p);const act=p.id===S.activeProgram;const nd=nextDayIdx(p);
- const DN=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];const SHORT=['Верх А','Низ А','Верх Б','Низ Б'];
+ const DN=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'],td=(pday().getDay()+6)%7;
  return`<div class="card hero"><div class="row between gap"><div class="muted small">${esc(p.level)}</div><span class="badge">Твоя программа</span></div>
  <h2 style="margin-top:8px">${esc(p.name)}</h2><p class="muted small" style="margin:0 0 14px">${esc(p.desc)}</p>
- <div class="title" style="font-size:15px">Неделя</div>
- <div class="sched mt">${p.schedule.map((d,i)=>`<div class="sd ${d!=null?'on':''}">${DN[i]}<b>${d!=null?esc(SHORT[d]||p.days[d].name):'отдых'}</b></div>`).join('')}</div>
- <p class="muted small" style="margin-bottom:0">Дни можно сдвигать под себя — главное порядок. Пропустил — просто сделай следующий по порядку.</p></div>
+ <div class="title" style="font-size:15px">Ближайшие 7 дней</div>
+ <div class="sched mt">${[0,1,2,3,4,5,6].map(o=>{const i=(td+o)%7,k=dkOf(i),on=isPlanned(k);return`<div class="sd ${on?'on':''}">${DN[i]}<b>${on?'АБВ'[wFor(k)]:'отдых'}</b></div>`}).join('')}</div>
+ <p class="muted small" style="margin-bottom:0">День зал, день отдых. Не пошёл — тренировка сама переедет на завтра, порядок А → Б → В сохранится.</p></div>
  <div class="card"><div class="row between"><div class="title">Цикл 6 недель</div>${ci?`<span class="muted small">${ci.w.pre?'старт '+fmtDate(ci.start):'цикл №'+ci.cycle}</span>`:''}</div>
  <div class="phases">${p.weeks.map((w,i)=>`<button class="ph ${ci&&ci.i===i?'cur':''} ${w.deload?'dl':''}" data-a="setWeek" data-p="${p.id}" data-k="${i}"><i style="height:${w.int}%"></i><span>${i+1}</span></button>`).join('')}</div>
- ${ci?`<div class="weekpill ${ci.w.deload?'dl':''}" style="margin-top:12px">Сейчас: ${esc(wkLabel(ci))}${ci.w.add?` · +${ci.w.add} подход в изоляции`:''}${ci.w.deload?' · ½ подходов, −15% веса':''}</div><p class="small" style="margin:8px 0 0">${esc(ci.w.desc)}</p><p class="muted small" style="margin:6px 0 0">Сделано на этой неделе: ${ci.done} из ${ci.len}. Неделя меняется сама каждый понедельник; нажми на столбик, чтобы выбрать вручную.</p>`:''}</div>
- ${p.days.map((d,di)=>`<div class="card"><div class="row between gap"><div><div class="muted small">День ${di+1} · ${DN[p.schedule.indexOf(di)]||''}</div><div class="title">${esc(d.name)}</div><div class="muted small">${esc(d.focus||'')}</div></div><button class="btn tiny" data-a="startDay" data-p="${p.id}" data-d="${di}">${di===nd&&act?'Следующая ▶':'Начать'}</button></div>
+ ${ci?`<div class="weekpill ${ci.w.deload?'dl':''}" style="margin-top:12px">Сейчас: ${esc(wkLabel(ci))}${ci.w.add?` · +${ci.w.add} подход с 4-го упражнения`:''}${ci.w.deload?' · ½ подходов, −15% веса':''}</div><p class="small" style="margin:8px 0 0">${esc(ci.w.desc)}</p><p class="muted small" style="margin:6px 0 0">Сделано на этой неделе: ${ci.done} (норма 3–4). Неделя меняется сама каждый понедельник; нажми на столбик, чтобы выбрать вручную.</p>`:''}</div>
+ ${p.days.map((d,di)=>`<div class="card"><div class="row between gap"><div><div class="muted small">Тренировка ${di+1} из ${p.days.length}</div><div class="title">${esc(d.name)}</div><div class="muted small">${esc(d.focus||'')}</div></div><button class="btn tiny" data-a="startDay" data-p="${p.id}" data-d="${di}">${di===nd&&act?'Следующая ▶':'Начать'}</button></div>
   <div class="ptable">${d.ex.map((r,k)=>{const[id,,lo,hi,rest,cue]=r;const sets=planSets(r,k,ci);return`<details class="prow"><summary><span class="pn">${k+1}</span><span class="pname">${esc(exById(id).name)}</span><span class="psr"><b>${sets}×${lo}–${hi}</b><small>⏱ отдых ${fmtRest(rest)}</small></span></summary><div class="small muted pcue">📌 ${esc(cue)} <button class="btn tiny" data-a="exTech" data-id="${id}">📷 Фото и видео</button></div></details>`}).join('')}</div>
   <div class="muted small" style="margin-top:8px">≈ ${Math.round((d.ex.reduce((a,r,k)=>a+planSets(r,k,ci)*(45+r[4]),0)/60+10)/5)*5} мин с разминкой · нажми на упражнение — техника</div></div>`).join('')}
  <div class="card"><div class="title">🔥 Разминка перед каждой тренировкой</div><ol class="steps small" style="margin-bottom:0">${p.warmup.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div>
  <div class="card"><div class="title">📐 Правила программы</div><ul class="steps small" style="margin-bottom:0">${p.rules.map(x=>`<li>${mdText(x).replace(/<\/?p>/g,'')}</li>`).join('')}</ul></div>`;
 }
-function applyProDays(){if(S.proDays?.length===4)PRO.days=S.proDays}
 function progPrompt(){const cur={days:PRO.days.map(d=>({name:d.name,focus:d.focus,ex:d.ex.map(r=>r.slice(0,6))}))};
- return sysPrompt()+`\n\n— — —\nЗАДАЧА: мне нужно изменить программу «Про-4». Причина: [НАПИШИ ЗДЕСЬ ПРИЧИНУ — например, болит плечо / нет тренажёра / застой в жиме / хочу больше на руки].\nТЕКУЩАЯ ПРОГРАММА (JSON): ${JSON.stringify(cur)}\nДОСТУПНЫЕ УПРАЖНЕНИЯ (id: название): ${EX.map(e=>e.id+': '+e.name).join('; ')}\nПРАВИЛА: меняй только то, что нужно по причине, структуру 4 дней (Верх А, Низ А, Верх Б, Низ Б) сохрани. Каждое упражнение: [id, подходы, мин.повторы, макс.повторы, отдых в секундах, короткий совет по технике]. Используй id из списка; если нужного нет — напиши русское название вместо id.\nСначала коротко объясни, что и почему меняешь. В КОНЦЕ дай ровно один JSON-блок той же структуры {"days":[...]} с 4 днями.`}
+ return sysPrompt()+`\n\n— — —\nЗАДАЧА: мне нужно изменить программу «Фулбади». Причина: [НАПИШИ ЗДЕСЬ ПРИЧИНУ — например, болит плечо / нет тренажёра / застой в жиме / хочу больше на руки].\nТЕКУЩАЯ ПРОГРАММА (JSON): ${JSON.stringify(cur)}\nДОСТУПНЫЕ УПРАЖНЕНИЯ (id: название): ${EX.map(e=>e.id+': '+e.name).join('; ')}\nПРАВИЛА: меняй только то, что нужно по причине, структуру из 3 фулбади-тренировок (А, Б, В; хожу через день) сохрани. Каждое упражнение: [id, подходы, мин.повторы, макс.повторы, отдых в секундах, короткий совет по технике]. Используй id из списка; если нужного нет — напиши русское название вместо id.\nСначала коротко объясни, что и почему меняешь. В КОНЦЕ дай ровно один JSON-блок той же структуры {"days":[...]} с 3 днями.`}
 function renderPrograms(){
  return`<div class="card" style="border-color:#3b4d16"><div class="title">🧭 Одна система на весь год</div><ul class="steps small" style="margin-bottom:0">
- <li><b>Выбирать ничего не нужно.</b> «Про-4» — твоя единственная программа до декабря 2027. Она уже заточена под массу и эстетику: плечи, верх груди, ширина спины, руки.</li>
+ <li><b>Выбирать ничего не нужно.</b> «Фулбади» — твоя единственная программа до декабря 2027. Она уже заточена под массу и эстетику: плечи, верх груди, ширина спины, руки.</li>
  <li>Меняется не программа, а <b>неделя цикла</b> (сама, каждый понедельник) и <b>фаза года</b> (калории, специализация). Всё это приложение делает за тебя.</li>
- <li>Пропустил тренировку — <b>не наверстывай</b>: в следующий раз просто делай следующий день по порядку.</li>
- <li>Получается только 3–4 раза в неделю — делай дни по порядку, цикл просто растянется. Это нормально.</li>
+ <li>Ходишь <b>через день</b>, дни недели не важны. Это 3–4 тренировки в неделю.</li>
+ <li>Пропустил — <b>не навёрстывай</b> двумя подряд: просто сделай следующую по очереди, когда сможешь. Даже 2 раза в неделю лучше, чем ничего.</li>
  <li>Занят тренажёр или его нет — нажми «⋯» у упражнения → «Заменить упражнение».</li>
  <li>Главное правило: <b>не прыгай между программами</b>. Результат дают 12+ недель одной системы и рост весов, а не «идеальная» программа.</li></ul></div>
  ${renderPro(PRO)}
  <div class="card"><div class="title">🔄 Если что-то не так</div><p class="muted small">Болит сустав, нет тренажёра, застой больше 3 недель — программу можно поправить через Gemini, без меня. 1) Нажми «Скопировать для Gemini», в Gemini впиши причину и отправь. 2) Скопируй весь ответ и нажми «Вставить ответ». Цикл, неделя и твои рекорды сохранятся.</p>
  <div class="row gap"><button class="btn small" style="flex:1" data-a="progGem">📋 Скопировать для Gemini</button><button class="btn small" style="flex:1" data-a="progPaste">📥 Вставить ответ</button></div>
- ${S.proDays?`<button class="btn tiny" style="margin-top:8px" data-a="progReset">↩ Вернуть исходную программу</button>`:''}</div>
+ ${S.proDays?.length===3?`<button class="btn tiny" style="margin-top:8px" data-a="progReset">↩ Вернуть исходную программу</button>`:''}</div>
  <div class="card"><div class="title">Как работает прогрессия</div><p class="muted small" style="margin-bottom:0">У каждого упражнения есть диапазон, например 3×8–10. Сделал верхнюю границу (10) во всех рабочих подходах — приложение предложит прибавить вес (+2.5 кг штанга, +2 кг гантели). Нет — держишь вес и добираешь повторы. Это «двойная прогрессия» — самый надёжный способ расти без застоев.</p></div>`;
 }
 
@@ -1649,7 +1654,7 @@ function renderAI(){
  <li>Держи в Gemini один чат «Зал» и всегда вставляй туда — он будет помнить весь разговор и твой прогресс.</li>
  <li>Раз в неделю (в воскресенье) спрашивай «Отчёт за неделю» — данные в нём всегда свежие.</li>
  <li>Фото формы или еды прикрепляй прямо в Gemini.</li>
- <li>Программу не меняй — спрашивай Gemini, как прогрессировать в «Про-4» и чем заменить упражнение.</li></ul>
+ <li>Программу не меняй — спрашивай Gemini, как прогрессировать в программе «Фулбади» и чем заменить упражнение.</li></ul>
  <details style="margin-top:10px"><summary class="muted small">У меня есть платный API-ключ Gemini</summary>
  <input id="keyIn" placeholder="AIza…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn wide" data-a="saveKey">Подключить чат прямо в приложении</button></details></div>`;
  progCand=[];
@@ -1753,11 +1758,9 @@ const A={
  settings:openSettings,closeSheet,
  planDow:el=>{planDow=+el.dataset.d;render()},
  moveOpen:el=>moveSheet(el.dataset.k),
- moveTo:el=>{const k=el.dataset.k,to=el.dataset.to;setMove(k,null,'Тренировка перенесена на '+dShort(to),to);setMove(to,0,'Перенесённая тренировка (с '+dShort(k)+')',k);save();closeSheet();render();toast('🔁 Перенёс на '+dShort(to))},
- moveFrom:el=>{const k=el.dataset.k,fr=el.dataset.from;setMove(k,0,'Тренировка перенесена сюда (с '+dShort(fr)+')',fr);setMove(fr,null,'Тренировка перенесена на '+dShort(k),k);save();closeSheet();render();toast('💪 Тренировка — '+dShort(k))},
- moveSkip:el=>{const k=el.dataset.k;setMove(k,null,'Тренировка пропущена',null);S.events[k].skip=1;save();closeSheet();render();toast('Окей, следующая тренировка — та же по очереди')},
- moveExtra:el=>{const k=el.dataset.k;setMove(k,0,'Дополнительная тренировка',null);save();closeSheet();render();toast('➕ Добавил тренировку')},
- moveUndo:el=>{const k=el.dataset.k;const e=S.events[k];if(e&&e.pair&&S.events[e.pair]&&S.events[e.pair].mv)delete S.events[e.pair];delete S.events[k];save();closeSheet();render();toast('↩️ Вернул как было')},
+ movePush:el=>{const k=el.dataset.k,n=+el.dataset.n,to=addD(k,n),g=uid();for(let i=0;i<n;i++){setMove(addD(k,i),null,'Отдых — тренировка перенесена на '+DN_FULL[(parseD(to).getDay()+6)%7].toLowerCase()+', '+parseD(to).getDate(),g)}setMove(to,0,'Перенесённая тренировка',g);save();closeSheet();render();toast('🔁 Перенёс на '+dShort(to))},
+ moveGo:el=>{const k=el.dataset.k;setMove(k,0,'Тренировка по твоему желанию',uid());save();closeSheet();render();toast('💪 Тренировка — '+dShort(k))},
+ moveUndo:el=>{const g=S.events[el.dataset.k]?.pair;delete S.events[el.dataset.k];if(g)for(const k in S.events)if(S.events[k].pair===g)delete S.events[k];save();closeSheet();render();toast('↩️ Вернул как было')},
  habit:el=>{const k=todayKey(pday());const h=S.habits[k]=habDay(k);const id=el.dataset.id;if(h[id])delete h[id];else h[id]=true;save();render()},
  habEdit,habAdd:()=>{const t=$('#habNew').value.trim();if(!t)return;S.habitDefs=[...habDefs(),{id:'c'+uid(),t}];save();render();habEdit()},
  habIdea:el=>{S.habitDefs=[...habDefs(),{id:'c'+uid(),t:el.dataset.t}];save();render();habEdit()},
@@ -1836,12 +1839,12 @@ const A={
  yearSheet,exTech,startShow:()=>{S.startHidden=false;save();closeSheet?.();tab='day';render();scrollTo(0,0)},startStep:el=>{const x=START.find(y=>y[0]===el.dataset.id);if(!x||(x[4]&&x[4]()))return;S.start??={};S.start[x[0]]=!S.start[x[0]];if(S.start[x[0]])toast('+20 XP');save();render()},startHide:()=>{S.startHidden=true;save();render();toast('Гайд можно вернуть в ⚙︎ настройках')},
  progGem:()=>{const t=progPrompt();const done=()=>toast('📋 Скопировано — вставь в свой чат «Зал» в Gemini и впиши причину',3500);if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(done,()=>{fallbackCopy(t);done()});else{fallbackCopy(t);done()}},
  progPaste:()=>{const t=prompt('Вставь сюда весь ответ Gemini (с JSON-блоком в конце):');if(!t)return;const m=t.match(/\{[\s\S]*"days"[\s\S]*\}/);let o=null;try{o=JSON.parse(m?m[0]:t)}catch(e){}
-  if(!o||!Array.isArray(o.days)||o.days.length!==4){toast('Не нашёл программу из 4 дней — попроси Gemini дать JSON-блок');return}
+  if(!o||!Array.isArray(o.days)||o.days.length!==3){toast('Не нашёл программу из 3 тренировок — попроси Gemini дать JSON-блок');return}
   const days=o.days.map((d,i)=>({name:String(d.name||PRO.days[i].name),focus:String(d.focus||''),ex:(d.ex||[]).map(r=>{const[ref,sets,lo,hi,rest,cue]=Array.isArray(r)?r:[r.id||r.name,r.sets,r.lo,r.hi,r.rest,r.cue];return[resolveEx(String(ref)),+sets||3,+lo||8,+hi||+lo||12,+rest||90,String(cue||'')]}).filter(r=>r[0])}));
   if(days.some(d=>!d.ex.length)){toast('В одном из дней нет упражнений');return}
   if(!confirm('Заменить программу на новую от Gemini?\n\n'+days.map(d=>d.name+': '+d.ex.map(r=>exById(r[0]).name).join(', ')).join('\n\n')))return;
   S.proDays=days;PRO.days=days;save();render();toast('Программа обновлена ✅')},
- progReset:()=>{if(!confirm('Вернуть исходную программу «Про-4»?'))return;delete S.proDays;save();location.reload()},
+ progReset:()=>{if(!confirm('Вернуть исходную программу «Фулбади»?'))return;delete S.proDays;save();location.reload()},
  achSheet,quest:el=>{const k=todayKey(pday());S.quests??={};const o=S.quests[k]??={};const i=el.dataset.i;o[i]=!o[i];if(o[i])toast('⚔️ Квест выполнен · +25 XP');save();render()},
  cooked:el=>{const id=el.dataset.id;S.cooked??={};const nw=!S.cooked[id];S.cooked[id]=(S.cooked[id]||0)+1;save();toast(nw?'👨‍🍳 Новый рецепт освоен · +15 XP':'👨‍🍳 Записал');closeSheet();render()},
  beastMode,muteToggle:()=>{S.mute=!S.mute;save();render();toast(S.mute?'Звук ачивок выключен':'Звук ачивок включён')},dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:shopSheet,prepSheet,
