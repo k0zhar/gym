@@ -1,17 +1,17 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-24T05:20+00:00",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T05:22+00:00",
  "mode": "pages",
- "pages_checked": 28,
+ "pages_checked": 29,
  "pages": [
   {
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 4,
-   "img": "https://imgproxy.leaflets.schwarz/ebEzMcjm2Az9FoP1jrBm03OFgjPYbNBkE7xuWYGKzcc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMDRfMzIyNjQ0MjJmMGY5ODA0NjVhODRkNmY4MWVjMzZkNDkucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/LEjHEcCMIirKXZWsfNC4-uVqydkEkuOlnQXOY3dAiNk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMDRfMzIyNjQ0MjJmMGY5ODA0NjVhODRkNmY4MWVjMzZkNDkucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/4",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/s2Y_VxPumRkZRdZ7e81P6ciUKq3yF7_tIjkUeeD3zEw/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMDRfZDNjZWZmMjgxYmM3ZmYxYzUyZmUyODkwZTJmMGYwMzUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/AUuCMLOi68wwuyQpJRHoYpMHmtRcaWh0W5O1197Fv10/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMDRfZDNjZWZmMjgxYmM3ZmYxYzUyZmUyODkwZTJmMGYwMzUucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/4",
+   "valid": "25.12–28.02",
    "hits": [
     "сыр"
    ]
@@ -20,10 +20,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 5,
-   "img": "https://imgproxy.leaflets.schwarz/UtI5K-VJyyMGSVUOO3Uvqe2aXwvmzXn10w-qDNtffPc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMDVfM2Y4YTAzYjcxMDBhMWM1YWRmNmI2ZjBhMGUxYjM2ZTgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/-eTbCrEcxeX5kNlm0gvRz06N0u6edHRbG5ShU1UdXiQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMDVfM2Y4YTAzYjcxMDBhMWM1YWRmNmI2ZjBhMGUxYjM2ZTgucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/5",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/3ukB6S9wqB7ltUjTUn0LXzXbw0eXesjh8kQ0QoEWAVs/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMDVfYzZlYjQzMmNiNWUyMDI3ZDNiZWI5NmNkYjc5MGEzMzUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/K_HnP_jto_b6XS7sWscT4VwTg6FCYAjQjrH_xS9pKxU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMDVfYzZlYjQzMmNiNWUyMDI3ZDNiZWI5NmNkYjc5MGEzMzUucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/5",
+   "valid": "25.12–28.02",
    "hits": [
     "сыр"
    ]
@@ -32,10 +32,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 7,
-   "img": "https://imgproxy.leaflets.schwarz/80sukPRQ7TcjplTNAjtfuoH_xD98oM6xhodeSP_JMxo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMDdfYzQ2MTVmYjkzY2IzMDZjYzMwY2Q4OTZiZjQ4NGMyYzYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/Gylgo4GUuVLZ-pcNO1ywvCHxJ8fpuSu199VofdFopZk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMDdfYzQ2MTVmYjkzY2IzMDZjYzMwY2Q4OTZiZjQ4NGMyYzYucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/7",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/Du4l2ZuTi0KZugkEWisIBhPFeRv6i1I4ucPnrg9Btqk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMDdfZDQ3YTM2YTQ1ODI2MjA5N2FlMDYzOWZiNzViMThiNzQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/2Z5M17wK-PWKTtUIYnhG-2abpAS8iHqydMcvDEmg9G4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMDdfZDQ3YTM2YTQ1ODI2MjA5N2FlMDYzOWZiNzViMThiNzQucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/7",
+   "valid": "25.12–28.02",
    "hits": [
     "рис",
     "творог"
@@ -45,10 +45,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 14,
-   "img": "https://imgproxy.leaflets.schwarz/Gp0vqysANdD9MQw1i-qbGqtsvQEjx0PuVlSFGSdG6Hc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTRfZDJlODk5MmExMDJiYWVkNDBkNDUwMTE0OTdiNzg4NjUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/r_c_uAMWRapl84co-u6JYT4YWDa0yA0raLjd9PV7Azs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTRfZDJlODk5MmExMDJiYWVkNDBkNDUwMTE0OTdiNzg4NjUucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/14",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/v1XB0EO7Nj_gwY9idJIu43_ylGLuojSRe7GyXjG6r-I/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTRfMzE2MGU2ZTY5YzRjOTk3MDI5NDI4MDE1MDg1OTMzZjAucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/aL4td1mPg5S2kBvxbwYRTre7BLwupf_Q-J65yvSiZj8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTRfMzE2MGU2ZTY5YzRjOTk3MDI5NDI4MDE1MDg1OTMzZjAucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/14",
+   "valid": "25.12–28.02",
    "hits": [
     "курица"
    ]
@@ -57,10 +57,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 15,
-   "img": "https://imgproxy.leaflets.schwarz/Nry4rdslB5hiVW5oSPiH_Z-SFiR8MryIKOJmqNTsZLY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTVfNjlmNDE5NDYwMzU0OTYxNTlhNGRhYjAxMGM0ZTA1NjEucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/JKU2wSzlWRkwSZEOjiPRPPuRViqdC-SbfN1F6YZKWJ4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTVfNjlmNDE5NDYwMzU0OTYxNTlhNGRhYjAxMGM0ZTA1NjEucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/15",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/TNK_F1eW4KrNd-_zkqE-rrvLJDBKS4Kfyw6_Jrx-stI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTVfZjQyZmQ3NjlhN2ZhMTAzOTA1ZTE0MWVmMDBhMjEyZDgucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/fAH29aMWdFA76IREIlOeI3_Xsm9GdQowZc0MaSRZawY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTVfZjQyZmQ3NjlhN2ZhMTAzOTA1ZTE0MWVmMDBhMjEyZDgucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/15",
+   "valid": "25.12–28.02",
    "hits": [
     "курица",
     "фарш"
@@ -70,10 +70,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 16,
-   "img": "https://imgproxy.leaflets.schwarz/0THBkIX2gSkBnHNWHruBUasrOwKZDC8IyNvj6v6KJLk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTZfY2Y4NTI3YmZkZDBkNmQ0OTRmZGE3YjNkMTg3M2I3MWQucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/SGyshtN70Vt8tov_Z1eD7ZlFmZ_NjoRd0MLZD9iZ8dQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTZfY2Y4NTI3YmZkZDBkNmQ0OTRmZGE3YjNkMTg3M2I3MWQucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/16",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/wnucw9fN-BuQA56So5lAruD_Vy5O-wIM6VoG0lR3aNs/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTZfOTEyMjQyZTFiODI3ODUwYzllYzc3MTQ2OTYyYTg0ZDIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/ncku0F8B2tZJzJ_i8npk5aANB2P5ZXT6c6mrjPFAf24/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTZfOTEyMjQyZTFiODI3ODUwYzllYzc3MTQ2OTYyYTg0ZDIucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/16",
+   "valid": "25.12–28.02",
    "hits": [
     "яблоки"
    ]
@@ -82,22 +82,35 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 17,
-   "img": "https://imgproxy.leaflets.schwarz/TQjNCxatmWE9X0oMlD6uMbmaEs8qT8fO6efRgjGjr4M/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTdfYjZiZWNkNTYwOWEzZTBmMGRmOGM0MjFlYTQxMmI4NjYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/DAsQobKrqGiM8YTH5_uwP1bz0bTmoakjtwE6FDRSfsI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTdfYjZiZWNkNTYwOWEzZTBmMGRmOGM0MjFlYTQxMmI4NjYucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/17",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/kUGinD8Y3lNgYgDnnOyHdllqRRCLFdEl5sXqCskgIuw/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTdfYjdhMjk1NDljNDNiMDM2YzM2NTUxZjZlNjllMmMzMjUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/4oyrB51I2LkluWImql3iHLQSE_cUtHMuR0rim56XTIM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTdfYjdhMjk1NDljNDNiMDM2YzM2NTUxZjZlNjllMmMzMjUucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/17",
+   "valid": "25.12–28.02",
    "hits": [
+    "заморозка",
     "яблоки"
    ]
   },
   {
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
+   "page": 18,
+   "img": "https://imgproxy.leaflets.schwarz/yXWLsfF97ryA-WbUv5KKsu8NKGG_stjFqGJHI9p033A/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMThfZTI4OGExNDNlMGQ1Y2RiNTlmZDI1ZmQxNjU4Zjk0NzEucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/ONEWoYSz8TX4YdTvp8Qi-XFpxomGrTqMYS3mhiVKruI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMThfZTI4OGExNDNlMGQ1Y2RiNTlmZDI1ZmQxNjU4Zjk0NzEucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/18",
+   "valid": "25.12–28.02",
+   "hits": [
+    "заморозка"
+   ]
+  },
+  {
+   "store": "Lidl",
+   "flyer": "Lidl Każdego dnia tanio!",
    "page": 19,
-   "img": "https://imgproxy.leaflets.schwarz/IvoJcdVdMuWR_N4aw9wbXuOpJLOXDWsC56QIf2Ld4no/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTlfM2I3MmM1MGY2ODE5Y2ZiNWVjM2MxY2ZjNTk1ODkxNzUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/8GJ3V5I_1FoVR6bqrZEnQToq8s9Fr1lvf1TsCtF6wJo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMTlfM2I3MmM1MGY2ODE5Y2ZiNWVjM2MxY2ZjNTk1ODkxNzUucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/19",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/DJj_eyAnV8YzbVldu8Gkyazsoc7uIoXKYQEdRI9zX_c/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTlfNDg0ZThiOWY5OWRiNTgzMDBkNzJjMjJhYThiZmFlNmQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/gQcVoEChlxCsxfMyrST8HY0BOGVUd8sZzEvzoog30vo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMTlfNDg0ZThiOWY5OWRiNTgzMDBkNzJjMjJhYThiZmFlNmQucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/19",
+   "valid": "25.12–28.02",
    "hits": [
     "яблоки"
    ]
@@ -106,10 +119,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 21,
-   "img": "https://imgproxy.leaflets.schwarz/h0SyRGcpICbBq_YC0S7C_AxIQiou99au7D90n9_E8n4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMjFfZWE2ZjU4NDc4YTg5YTUyZTBiNjZmMDMwNWIxYjQ4NDYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/y9wWmSng4tAmLemQvL44iq6RVcH84huMBZFyFPVMtI8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMjFfZWE2ZjU4NDc4YTg5YTUyZTBiNjZmMDMwNWIxYjQ4NDYucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/21",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/V8PqtBP6cZfl8Ua4UsO24y2BZqZcrc4ET0loqqGxQug/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMjFfZWZlYWNlNjkzYjFlMmRiM2VkODc0ZWE0NWUwNzk3MTIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/6vN6cjGI_GPu3QtCxBmrrcNFyutOQ8HX9sJ1JhKiE8E/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMjFfZWZlYWNlNjkzYjFlMmRiM2VkODc0ZWE0NWUwNzk3MTIucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/21",
+   "valid": "25.12–28.02",
    "hits": [
     "яйца"
    ]
@@ -118,10 +131,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 28,
-   "img": "https://imgproxy.leaflets.schwarz/5gZrmdIYYYCLyHbwFWN2XHskSAzNeqhWrzHLuqdDyV0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMjhfYmFiYTdhODI2MTRhN2UyM2RhMzIxYjJjZTU1NzFmZDIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/PnXpt-ZgwQ-BhmbIyvChDWRaTdeL9tw1gtqCpYHvShU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMjhfYmFiYTdhODI2MTRhN2UyM2RhMzIxYjJjZTU1NzFmZDIucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/28",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/7N3ExzPbzL7BEkv0zF6IVanub7Hn5sMVQn4xfs3sE0o/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMjhfZTA2NWE5YjFkNTI4YzJjOWJhZjQ5YmZjYzFlNDE0ZGMucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/uVYJduzk4sEgKKamFNe9_85zhJ47WxT0RLM5ePZlLv8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMjhfZTA2NWE5YjFkNTI4YzJjOWJhZjQ5YmZjYzFlNDE0ZGMucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/28",
+   "valid": "25.12–28.02",
    "hits": [
     "паста"
    ]
@@ -130,10 +143,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 29,
-   "img": "https://imgproxy.leaflets.schwarz/IAE0vSrHpEjT2IgxepFN2lLiQPaNt-T4jtJx4A0jWqI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMjlfYzZlYTBkMDQ5MTc2NzIxMzhjYmM4N2QwMWMwNTc3ZjgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/Dn2rvPgrbDFG1QTi_QnJgQ91yktHh46AR_QavgVY_zI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMjlfYzZlYTBkMDQ5MTc2NzIxMzhjYmM4N2QwMWMwNTc3ZjgucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/29",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/mWHKmkQwXiLihA66OyRFBdlU4wkPw0W3BCrZTpnKCSE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMjlfNTg2NjYyNjQ5N2U0YjgxMmI0ZGQyNDU2OWFmY2ZhYTcucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/4v4E_pmu-rx_LFOQJRHNT2Th7mhk8pqcGOALE_PcEQ0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMjlfNTg2NjYyNjQ5N2U0YjgxMmI0ZGQyNDU2OWFmY2ZhYTcucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/29",
+   "valid": "25.12–28.02",
    "hits": [
     "паста"
    ]
@@ -142,10 +155,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 30,
-   "img": "https://imgproxy.leaflets.schwarz/bUOFFuL2Q1jjw_KfIspAl4Z3B83JIBcDE3GcdKDZ3d4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMzBfZDE0NTVkODk5NGM1YmM5ZDg1ZWQwNmQ4ZjEzNzk4OWUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/rfCr5_TIVF6Xc5t3GWtCdk_JxCFd5Kx1pAqDMTaiToI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMzBfZDE0NTVkODk5NGM1YmM5ZDg1ZWQwNmQ4ZjEzNzk4OWUucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/30",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/VMgCp-C37EYnRT2fqQXAX298BqoJy4SSylDqfmP2rkk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMzBfZDE5NWM1NDIwNzFhYzE5NmExNDBkNjBmYjMwYjE5ZmMucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/YIoW3-lC6V5Kk31pkUAzqtyFjTlD_y7iMDpn1rZOClg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMzBfZDE5NWM1NDIwNzFhYzE5NmExNDBkNjBmYjMwYjE5ZmMucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/30",
+   "valid": "25.12–28.02",
    "hits": [
     "паста"
    ]
@@ -154,10 +167,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 31,
-   "img": "https://imgproxy.leaflets.schwarz/UDZ2_pwSqlnA2G_bBdWl-1aemAQi5jZWues16Y56wqA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMzFfYWM4NjgwZmE2MzhkNWFlOGM5YzlhNmE0ZGVmNGQzMWIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/N8xuhm-iX7lxhdT50z2e6oQvIzPFJHvKU9NTkMzcNGI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMzFfYWM4NjgwZmE2MzhkNWFlOGM5YzlhNmE0ZGVmNGQzMWIucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/31",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/UQZ4VFv4pERNBFWfjoS2jyPhAWo8nZQFhxnGLFX3J0A/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMzFfMDkzOGVmNmNkYjA0MjU3NjU0NzNlYjQyZDEyMTMzZjYucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/SqSoja06-pwF6f6VWdfeinz6DFComROqA7xsg0U0HUo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMzFfMDkzOGVmNmNkYjA0MjU3NjU0NzNlYjQyZDEyMTMzZjYucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/31",
+   "valid": "25.12–28.02",
    "hits": [
     "паста",
     "рис"
@@ -167,10 +180,10 @@
    "store": "Lidl",
    "flyer": "Lidl Każdego dnia tanio!",
    "page": 35,
-   "img": "https://imgproxy.leaflets.schwarz/IcKzMStrDNbc4WCu03zLkJogojyESpwz80GxETm0SE0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMzVfN2YxNzI2YjA0Yjg2YjdiODc3NmE4MTQwODJlZDRhODcucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/yHrE6A019Yr-ZMnPASObzriYD7vBA1FdS5R-cuu4T40/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1NzktMmZlNC03ZjIyLWEzMzUtYmI4NDkyMzQxNzU4L3BhZ2UtMzVfN2YxNzI2YjA0Yjg2YjdiODc3NmE4MTQwODJlZDRhODcucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-13122026/ar/35",
-   "valid": "13.12–24.12",
+   "img": "https://imgproxy.leaflets.schwarz/dGpicvuuPk6dPgI3kNZU3smjLNIWEmgIXcPyAa4DYck/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMzVfNjY2MjJkMTE3Y2VhYmU3ZDczODM3Y2EwMzFjYWRlYTAucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/C_xHwG8tvSzs3hhz6av5e2w4FI3x8M9RodXiPh4jPDo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzMWEtM2FlMS03ZDQ1LTk0MzItYWU0MTUyZmFjMTkwL3BhZ2UtMzVfNjY2MjJkMTE3Y2VhYmU3ZDczODM3Y2EwMzFjYWRlYTAucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/rewolucja-cenowa-oszczedzaj-kazdego-dnia-25122026/ar/35",
+   "valid": "25.12–28.02",
    "hits": [
     "бананы",
     "рис",
