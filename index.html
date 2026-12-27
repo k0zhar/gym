@@ -190,6 +190,9 @@ a{color:var(--acc)}
 .hab{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 0;font-size:15px}
 .hab:last-of-type{border-bottom:0}
 .hbox{width:26px;height:26px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;font-weight:800;flex-shrink:0;color:#111}
+.plist{margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:14px}.plist summary{cursor:pointer}
+.plh{font-size:13px;font-weight:700;color:var(--acc);margin:14px 0 2px}
+.pli{padding:7px 0;gap:10px}.pli .hbox{width:22px;height:22px;border-radius:7px;font-size:13px}.plq{font-size:14px;text-align:right;max-width:45%}
 .hab.on .hbox{background:var(--acc);border-color:var(--acc)}.hab.on{color:var(--mut)}
 .store{display:inline-block;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;letter-spacing:.02em}
 .dish{font-size:14px;font-weight:600;margin-top:2px}
@@ -797,6 +800,21 @@ const PREP_A={
   ['0:15','Овощи, 1 пачка: сковорода, сильный огонь, масло 5 г, пачка прямо из морозилки. 3 мин под крышкой, потом 5–6 мин без крышки, помешивая, до золотистых краёв. Соль 1 г. Выключи.'],
   ['0:30','Картофель готов (мягкий внутри, золотистый) — высыпь в миску. Курицу в корзину: 200°C 12 мин, встряхнуть на 6-й мин. Разрежь самый крупный кусок — внутри белый, сок прозрачный. Не передерживай: филе сохнет быстрее бёдер.'],
   ['0:48','Раскладка в 2 контейнера (Чт и Пт): курица пополам (≈125 г готовой), половина картофеля (≈200 г), половина сковороды овощей. Остуди 20 мин с открытой крышкой, закрой — в холодильник.']]}};
+/* продукты на каждую заготовку: сумма по шагам. Строка: название|количество */
+const PL_SYR=['🥞 Сырники (пропусти, если в морозилке есть 8 готовых)','Творог|400 г','Яйцо|1 шт','Мука|40 г','Мёд|15 г'];
+const PL_TIRA=['🍮 Тирамису','Скир|300 г','Протеиновый пудинг|1 стаканчик 200 г','Савоярди|8 шт ≈ 40 г','Кофе крепкий|100 мл','Эритритол|20 г','Ваниль|несколько капель'];
+const FROZ='750–800 г, если взвешиваешь замороженным';
+const PREP_LIST={
+ A:{sun:[['🥩 Мясо — разморозить заранее','Куриное филе|700 г|'+FROZ,'Фарш индейки|400 г'],['🥦 Овощи','Овощи мороженые|2 × 450 г|Не размораживать','Лук|1 шт ≈ 80 г'],['🍚 Крупа и банки','Рис или гречка|4 пакетика','Пассата|500 г'],PL_SYR,['🧂 Масло и специи','Масло|25 г','Паприка|3 г','Сушёный чеснок|3 г','Базилик|2 г','Перец|1 г','Соль|по шагам']],
+  wed:[['🥩 Мясо — разморозить заранее','Куриное филе|340 г|≈370 г замороженного'],['🥔 Овощи','Картофель|600 г','Овощи мороженые|1 × 450 г|Не размораживать'],['🧂 Масло и специи','Масло|15 г','Соевый соус|10 мл','Копчёная паприка|3 г','Сушёный чеснок|2 г','Розмарин|1 г','Соль|по шагам']]},
+ B:{sun:[['🥩 Мясо — разморозить заранее','Куриное филе|1100 г|700 г терияки + 400 г чили. Замороженного бери ≈1,2 кг'],['🥦 Овощи','Брокколи мороженая|2 × 450 г|Не размораживать','Лук|1 шт ≈ 80 г'],['🍚 Крупа и банки','Рис|4 пакетика','Пассата|400 г|Ещё 100 г оставь на ужин','Красная фасоль|1 банка','Кукуруза|60 г'],PL_SYR,['🧂 Масло и специи','Масло|25 г','Соевый соус|40 мл','Мёд|20 г','Сушёный чеснок|3 г','Паприка|3 г','Кумин|2 г','Перец|1 г','Соль|по шагам']],
+  wed:[['🥩 Мясо — разморозить заранее','Куриное филе|340 г|≈370 г замороженного'],['🥔 Овощи','Картофель|600 г','Огурец|60 г','Чеснок свежий|1 зубчик'],['🥣 Соус','Скир|100 г + 1 ч.л.'],['🧂 Масло и специи','Масло|10 г','Приправа для гироса|8 г','Соль|по шагам']]},
+ C:{sun:[['🥩 Мясо — разморозить заранее','Куриное филе|700 г|'+FROZ,'Фарш индейки|400 г'],['🥦 Овощи','Цветная капуста или брокколи мороженая|2 × 450 г|Не размораживать','Лук|1 шт ≈ 80 г'],['🍚 Крупа и банки','Рис|4 пакетика','Пассата|500 г','Кокосовое молоко light|120 мл'],PL_SYR,['🧂 Масло и специи','Масло|25 г','Карри|8 г','Сушёный чеснок|2 г','Базилик|2 г','Орегано|1 г','Соль|по шагам']],
+  wed:[['🥩 Мясо — разморозить заранее','Куриное филе|340 г|≈370 г замороженного'],['🥦 Овощи и крупа','Овощи мороженые|1 × 450 г|Не размораживать','Гречка|2 пакетика'],['🧂 Масло и специи','Масло|9 г','Паприка|2 г','Сушёный чеснок|1 г','Орегано|1 г','Соль|по шагам']]},
+ D:{sun:[['🥩 Мясо — разморозить заранее','Куриное филе|700 г|'+FROZ,'Фарш индейки|400 г'],['🥬 Овощи','Шампиньоны|500 г','Капуста белокочанная|400 г','Лук|2 шт ≈ 160 г'],['🍚 Крупа, банки, молочка','Гречка|4 пакетика','Рис|1 пакетик','Пассата|500 г','Сметана 12%|100 г'],PL_SYR,['🧂 Масло и специи','Масло|20 г','Паприка|4 г','Сушёный чеснок|3 г','Перец|2 г','Соль|по шагам']],
+  wed:[['🥩 Мясо — разморозить заранее','Куриное филе|340 г|≈370 г замороженного'],['🥔 Овощи','Картофель|600 г','Овощи мороженые|1 × 450 г|Не размораживать'],['🧂 Масло и специи','Масло|15 г','Розмарин|1 г','Сушёный чеснок|1 г','Перец|1 г','Соль|по шагам']]}};
+const prepList=k=>{const sk=satOf(offOf('prep')),G=[...PREP_LIST[WEEKS[fwIdx(sk)].id][k],PL_TIRA],ck=S.prepCk||{};
+ return`<details class="plist" open><summary><b>🧺 Что достать из продуктов</b></summary>${G.map(([h,...L],g)=>`<div class="plh">${esc(h)}</div>${L.map((r,i)=>{const[n,q,note]=r.split('|'),id=sk+k+g+'_'+i;return`<button class="hab pli ${ck[id]?'on':''}" data-a="prepCheck" data-id="${id}"><span class="hbox">${ck[id]?'✓':''}</span><span style="flex:1">${esc(n)}${note?`<span class="muted small" style="display:block">${esc(note)}</span>`:''}</span><b class="plq">${esc(q)}</b></button>`}).join('')}`).join('')}</details><div class="title" style="font-size:16px;margin-top:14px">👨‍🍳 Шаги</div>`};
 const PREP={get sun(){return prepFor('sun')},get wed(){return prepFor('wed')}};
 /* Распорядок: {t,ic,n,d,ty,m} — m = ключ приёма пищи из MENU */
 const PLAN={
@@ -1564,7 +1582,7 @@ function shopSheet(){
  <button class="btn wide" data-a="shopReset">Снять все отметки</button>`);
 }
 function prepSheet(){
- const b=k=>{const p=PREP[k];return`<div class="card" style="background:var(--card2)"><div class="title">${esc(p.t)}</div><div class="muted small">${esc(p.time)}</div><div class="tl">${p.steps.map(([t,x])=>`<div class="tli"><div class="tm">${t}</div><div class="ic">🔪</div><div><div class="ds" style="color:var(--txt)">${esc(x)}</div></div></div>`).join('')}</div></div>`};
+ const b=k=>{const p=PREP[k];return`<div class="card" style="background:var(--card2)"><div class="title">${esc(p.t)}</div><div class="muted small">${esc(p.time)}</div>${prepList(k)}<div class="tl">${p.steps.map(([t,x])=>`<div class="tli"><div class="tm">${t}</div><div class="ic">🔪</div><div><div class="ds" style="color:var(--txt)">${esc(x)}</div></div></div>`).join('')}</div></div>`};
  openSheet(`<h2>🔪 Заготовки</h2>${wkNav('prep')}<p class="muted small">Стрелками ◀ ▶ можно листать недели. Каждую неделю блюда другие — 4 недели по кругу. 2 раза в неделю — и обеды на работу готовы. Остальное готовится за 10–15 минут в день еды. Контейнеры хранятся в холодильнике до 3 дней.</p>${b('sun')}${b('wed')}
  <div class="card" style="background:var(--card2)"><div class="title">Что купить один раз</div><ul class="steps small muted" style="margin-bottom:0"><li>Стеклянные контейнеры 1 л × 6 (Lidl/Pepco/IKEA, ~40–60 zł за набор)</li><li>Шейкер для протеина (~15 zł)</li><li>Пергамент или силиконовый коврик для аэрогриля</li><li>Кухонные весы (~30 zł) — первые 2 недели взвешивай порции, потом будешь знать на глаз</li></ul></div>`);
 }
@@ -1855,6 +1873,7 @@ const A={
  cooked:el=>{const id=el.dataset.id;S.cooked??={};const nw=!S.cooked[id];S.cooked[id]=(S.cooked[id]||0)+1;save();toast(nw?'👨‍🍳 Новый рецепт освоен · +15 XP':'👨‍🍳 Записал');closeSheet();render()},
  beastMode,muteToggle:()=>{S.mute=!S.mute;save();render();toast(S.mute?'Звук ачивок выключен':'Звук ачивок включён')},dealsRefresh:()=>fetchDeals(false),dealsAll:dealsSheet,dealPage,flyerPage,pgStore:el=>{pgStore=el.dataset.s;render()},shopList:()=>{wkOff.shop=null;shopSheet()},prepSheet:()=>{wkOff.prep=null;prepSheet()},wkNav:el=>{const s=el.dataset.s;wkOff[s]=+el.dataset.o;s==='shop'?shopSheet():prepSheet()},
  shopCheck:el=>{S.shop??={};S.shop[el.dataset.id]=!S.shop[el.dataset.id];save();const y=$('#sw .sh').scrollTop;shopSheet();$('#sw .sh').scrollTop=y},
+ prepCheck:el=>{const id=el.dataset.id;S.prepCk??={};S.prepCk[id]=!S.prepCk[id];const c=addD(todayKey(),-14);for(const x in S.prepCk)if(x.slice(0,10)<c&&x!==id)delete S.prepCk[x];save();el.classList.toggle('on',S.prepCk[id]);el.querySelector('.hbox').textContent=S.prepCk[id]?'✓':''},
  shopReset:()=>{S.shop={};save();shopSheet()},
  ateMeal:el=>{const id=el.dataset.k;const mk=el.dataset.m||Object.entries(mDay((pday().getDay()+6)%7)).find(([k,v])=>v===id)?.[0]||'';const m=MX(id,mk);pushFood({name:m.n,kcal:m.kcal,p:m.p,f:m.f,c:m.c,mk:id+mk});render();toast('Записано в дневник: '+m.n)},
  quickFood:el=>{const q=QUICKFOOD[+el.dataset.i];pushFood({name:q[0],kcal:q[1],p:q[2],f:q[3],c:q[4]});closeSheet();render();toast('Добавлено: '+q[0])},
