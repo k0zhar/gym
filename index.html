@@ -1911,7 +1911,13 @@ $('#impIn').addEventListener('change',e=>{const f=e.target.files[0];e.target.val
 
 render();
 if(!S.deals||S.deals.date!==todayKey())setTimeout(()=>fetchDeals(true),800);
-if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
+ /* автообновление: при каждом возврате в приложение проверяем новую версию и перезагружаемся, если ничего не открыто */
+ const SW=navigator.serviceWorker;const had=!!SW.controller;let fresh=false;
+ const apply=()=>{if(!fresh||S.active||$('#sw').classList.contains('on')||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName||''))return;fresh=false;location.reload()};
+ SW.addEventListener('controllerchange',()=>{if(had){fresh=true;apply()}});setInterval(apply,3000);
+ SW.register('sw.js',{updateViaCache:'none'}).then(r=>{const chk=()=>{if(!document.hidden)r.update().catch(()=>{})};chk();document.addEventListener('visibilitychange',chk);addEventListener('pageshow',chk);addEventListener('focus',chk)}).catch(()=>{});
+}
 </script>
 </body>
 </html>
