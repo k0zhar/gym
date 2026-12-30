@@ -1,340 +1,15 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-29T06:05+00:00",
+ "date": "2026-12-30",
+ "generated": "2026-12-30T05:24+00:00",
  "mode": "pages",
- "pages_checked": 100,
+ "pages_checked": 79,
  "pages": [
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 1,
-   "img": "https://imgproxy.leaflets.schwarz/Ly2Adxqhy2iCZrYkYfbj_IL3844AwX_KkXALQcFU5PA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDFfNDVjOGU4ZGIxOWNkNmU3YWYyMzNiYjM3ZWY4MGFiOWQucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/xmkboCquqflodEOr0IZEAGr4WeT-qmPd-ePCwiCgLAM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDFfNDVjOGU4ZGIxOWNkNmU3YWYyMzNiYjM3ZWY4MGFiOWQucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/1",
-   "valid": "28.12–29.12",
-   "hits": [
-    "курица",
-    "яйца"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 2,
-   "img": "https://imgproxy.leaflets.schwarz/fph31MDnvqy4fI6Al8boVhRbAYKVbHaqgwWCxFrvJ1k/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDJfNTQ3Y2Q3NTBkN2Y1NjdlOGFjYzA5ODgyMTY0ZjM4NzAucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/R-Hphb5FHoiXB1mgzFjZ2bvmD6tSH2s2WyvDDCx60c4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDJfNTQ3Y2Q3NTBkN2Y1NjdlOGFjYzA5ODgyMTY0ZjM4NzAucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/2",
-   "valid": "28.12–29.12",
-   "hits": [
-    "курица"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 3,
-   "img": "https://imgproxy.leaflets.schwarz/F_pTSKY0vRdU78Jeo9mBvGl1rA-R_RigjGXMFD5iiec/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDNfMzYwZDM5MTY4YzNjNzJjOWE1ZjEwMDZlMzQwZjVmNjYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/_qI7E0Gvoo2-BGIXSDmfIRkNQuRLQ_D8XchHDFDRg_s/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDNfMzYwZDM5MTY4YzNjNzJjOWE1ZjEwMDZlMzQwZjVmNjYucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/3",
-   "valid": "28.12–29.12",
-   "hits": [
-    "лосось",
-    "фарш"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 5,
-   "img": "https://imgproxy.leaflets.schwarz/M1UULYyugmeskth0Th5kDziSQ1_hdFyCeB-ZOvWKJgI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDVfNGRkOWQ3ZmQwOWE1ZjBkZTA3NTFkY2Q2ZjNiY2VlZDcucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/OE4ivRPQ6ZTSk_kNlKvq2wDAWhU2wIfVVmH1XWxUtUk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMDVfNGRkOWQ3ZmQwOWE1ZjBkZTA3NTFkY2Q2ZjNiY2VlZDcucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/5",
-   "valid": "28.12–29.12",
-   "hits": [
-    "яйца"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 18,
-   "img": "https://imgproxy.leaflets.schwarz/8DwI1VcaahtwBPP-hz2U_O13Kvg9U6xdemTvSRyjHbA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMThfOGM4YWYyMTNjNGQyZDU1MTFhYzZhMjA3ZjllMDQwNzkucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/iiDVI6DeGEgz-4HU3XALLMXkndOv1GpTrp-jGvVh380/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMThfOGM4YWYyMTNjNGQyZDU1MTFhYzZhMjA3ZjllMDQwNzkucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/18",
-   "valid": "28.12–29.12",
-   "hits": [
-    "яблоки"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 23,
-   "img": "https://imgproxy.leaflets.schwarz/K5Mz0ARr4IWiKDrLHb_jf1f7HtJv6EonoVi21hzYeEk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMjNfNWU5NGI5MGI4ZDBlZGY0OTAyMTFhYzdlZGFjMTc0Y2IucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/uu3ZJStQk1RUjR4JrVwFxKDdIAO5md7h3sYbUwn5rf8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMjNfNWU5NGI5MGI4ZDBlZGY0OTAyMTFhYzdlZGFjMTc0Y2IucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/23",
-   "valid": "28.12–29.12",
-   "hits": [
-    "заморозка"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 25,
-   "img": "https://imgproxy.leaflets.schwarz/30GU8r0wSQhtWwWvCsoL2WmJHeZrVnpOkv4Pl1UVemA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMjVfZDEyNjMwNzU3MmY4NTIwMTI3OWU3MGVkYmNiMDM4OWEucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/Vra_7OkTF_wM8XBunBgpmSkY32Ywv6qJ9APEv_qjQfs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMjVfZDEyNjMwNzU3MmY4NTIwMTI3OWU3MGVkYmNiMDM4OWEucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/25",
-   "valid": "28.12–29.12",
-   "hits": [
-    "паста"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 26,
-   "img": "https://imgproxy.leaflets.schwarz/kwP1y_0PVK2hUHc7vAXf079X2Zg7ZIh1pIQy7HzCzJc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMjZfODQxZTJmMjQ0NjhmMzY0MTEzZTVkYzhmYzRmMjk3ZGEucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/s9TmqvhVK2ROSubhzofYPG0jhcsDYnoHSyKvkCSIGIs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMjZfODQxZTJmMjQ0NjhmMzY0MTEzZTVkYzhmYzRmMjk3ZGEucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/26",
-   "valid": "28.12–29.12",
-   "hits": [
-    "яблоки"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 34,
-   "img": "https://imgproxy.leaflets.schwarz/71zevYHn6KgZBdm-NhWQxQd8huJ0hHjrFsjfKEYZlaU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMzRfMWYxMTVkNTNhZjFmMmE5NThlNDhmZDJkM2Y0M2ExNWIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/Asi7Exrp_0Aq9KAQOFDHMVx-r5IMt9b4aDpGNszbc90/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtMzRfMWYxMTVkNTNhZjFmMmE5NThlNDhmZDJkM2Y0M2ExNWIucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/34",
-   "valid": "28.12–29.12",
-   "hits": [
-    "бананы"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 40,
-   "img": "https://imgproxy.leaflets.schwarz/Qf5d8B64OooT6dfUma1tlmZX48s6Fy3-f-bbzhuBEXs/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDBfZTYxYzI0Zjc4MTAzNmZiNjY2ZmNjYjA0NTAyZjk3YTAucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/8ptU_10CjfRX8BmrTYAhzlhe2e-139ucyFpYtgPbMwI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDBfZTYxYzI0Zjc4MTAzNmZiNjY2ZmNjYjA0NTAyZjk3YTAucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/40",
-   "valid": "28.12–29.12",
-   "hits": [
-    "скир"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 43,
-   "img": "https://imgproxy.leaflets.schwarz/Cc2WYt_LwWTY1hiFOFwCQ5ldkmGNpOqePxK2mzO8HUI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDNfMTQ2ZTIzZWMyMTc0NTE0MmQ3YmJkNWQ3Y2M1ZDQyYzkucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/UPcwD71J_f-CbqCeOo2b3rJ273ni7fUlzr-D41cLjC4/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDNfMTQ2ZTIzZWMyMTc0NTE0MmQ3YmJkNWQ3Y2M1ZDQyYzkucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/43",
-   "valid": "28.12–29.12",
-   "hits": [
-    "говядина",
-    "индейка",
-    "курица",
-    "фарш"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 44,
-   "img": "https://imgproxy.leaflets.schwarz/8S--YPJuTS0xL3l4qZJ687ZaiJc-SEk0gAhUycOwvVo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDRfZmI5ZTEzYmI5ZjI4NDEwMTMyMDNiY2Y2NWYyZjc5MzcucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/UuT31RA8_qC6KBCPkPutaM1ccXb4wFvwewcSZUQT-1M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDRfZmI5ZTEzYmI5ZjI4NDEwMTMyMDNiY2Y2NWYyZjc5MzcucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/44",
-   "valid": "28.12–29.12",
-   "hits": [
-    "говядина",
-    "фарш",
-    "филе"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 49,
-   "img": "https://imgproxy.leaflets.schwarz/2iHptop6JRwjrtjEon94kKy6sGAGS1k8-7u11qxdJdc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDlfODgwZTZkODIyMjBmMTZkYmIyMjFhNzNkNmQ0YjBkMmUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/AQyfVZDI69LIXe30Tl22AnFG0noSarAw3GDKy6KsbJU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNDlfODgwZTZkODIyMjBmMTZkYmIyMjFhNzNkNmQ0YjBkMmUucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/49",
-   "valid": "28.12–29.12",
-   "hits": [
-    "говядина"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 50,
-   "img": "https://imgproxy.leaflets.schwarz/I8n0vtIx8Ry_kyyiaRojeEFzbLDLPxRXnMr_KYTYjpE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTBfZGYzZThjYTE5MWFjYjEwYTQ2NWMyOTc1NDhhODYyOWMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/pqED6dvCLvWZUZE0bZ01AftAD7PfD2WSHYEI3SGG5v8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTBfZGYzZThjYTE5MWFjYjEwYTQ2NWMyOTc1NDhhODYyOWMucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/50",
-   "valid": "28.12–29.12",
-   "hits": [
-    "лосось",
-    "тунец",
-    "филе"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 51,
-   "img": "https://imgproxy.leaflets.schwarz/fdZPVhElsfcGZcsKK-iPQYHM0ojhX7419QzVEuhdcjE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTFfNzIzOTk2OWJjNTI2ZjIxYmNlZmVkY2VlM2M1ZjNkNWIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/tjeTCUN-zeWO4bCX3WdZ2PMmB9Qr5dIZSYwx0YD3vxg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTFfNzIzOTk2OWJjNTI2ZjIxYmNlZmVkY2VlM2M1ZjNkNWIucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/51",
-   "valid": "28.12–29.12",
-   "hits": [
-    "лосось",
-    "тунец"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 55,
-   "img": "https://imgproxy.leaflets.schwarz/Eintbf3XTb5PzrqUmM6gkkfYfnxxAxouIwVF3GdwBT0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTVfYjI4NDMyYTYyMGZmMWZlMTRlOTZmMWMzYmYwNzc3MjgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/nYmd45P92EPiGB2RS9KWvt8vL72_-MTVAwB49yUv8ks/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTVfYjI4NDMyYTYyMGZmMWZlMTRlOTZmMWMzYmYwNzc3MjgucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/55",
-   "valid": "28.12–29.12",
-   "hits": [
-    "заморозка"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 58,
-   "img": "https://imgproxy.leaflets.schwarz/LlkvDGxpY4s_7iurnRckTgyPw53t14m1Y1b7VSS7yp0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNThfOWIxOGY3MjJmMGUzY2ZmNmJjNGJhMTNjZWNiMzA3ZjMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/iOnA5AUTtY7tfWvfK0WB2Sds2JXRKikyvAuf0mvGx_0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNThfOWIxOGY3MjJmMGUzY2ZmNmJjNGJhMTNjZWNiMzA3ZjMucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/58",
-   "valid": "28.12–29.12",
-   "hits": [
-    "яблоки"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 59,
-   "img": "https://imgproxy.leaflets.schwarz/A-q98raYGgwBaZNqbSpguxAwtcS-0XlPq3nfwRiBTAU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTlfMDM2OWYzZmVmN2QxN2I5NzYzODNhOWRlNmI0YTY5NzgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/9TV04ZXKGeseChk0x5EhiMkRMokcNQSpQvEPnrC2LIg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNTlfMDM2OWYzZmVmN2QxN2I5NzYzODNhOWRlNmI0YTY5NzgucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/59",
-   "valid": "28.12–29.12",
-   "hits": [
-    "яблоки"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 62,
-   "img": "https://imgproxy.leaflets.schwarz/wRMbDXXSMETTmn0dsUAbJqoV9tlCuNd6hpC2qONBJD4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjJfNzI1ZjRiMzVmZmQ1ODQxNzY2YTU4YjZjMDQ1OGI3NzEucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/-t00XvF7aPHAN5mrx9rWTYpy-6mCbb1RC-frApgf9qA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjJfNzI1ZjRiMzVmZmQ1ODQxNzY2YTU4YjZjMDQ1OGI3NzEucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/62",
-   "valid": "28.12–29.12",
-   "hits": [
-    "тортильи"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 64,
-   "img": "https://imgproxy.leaflets.schwarz/YWyypEW-vjr0URG8FewHURenJcYEXC_pUprkHx3uycY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjRfOTAyNjk5NjBiNmM0MzI5ZDQ2ZWFjMmY2ZDU0MjBlOTcucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/GUrZgELAHZYntPfcx0tHCNGTis0A2UavTxUiXVHj0Xw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjRfOTAyNjk5NjBiNmM0MzI5ZDQ2ZWFjMmY2ZDU0MjBlOTcucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/64",
-   "valid": "28.12–29.12",
-   "hits": [
-    "бананы"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 65,
-   "img": "https://imgproxy.leaflets.schwarz/JX-63Vb8UEepKhyAiQQdHlgopa6ZpAxYdyEAwSWZuU0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjVfNTJhNzVlNDBlYWRiMThhYmFjNTU3NWMxOWNhMmE4ZDEucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/x_-Ct4SCSqGvdC3We2poA-vtmRbpNrVITT18I1XCXmk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjVfNTJhNzVlNDBlYWRiMThhYmFjNTU3NWMxOWNhMmE4ZDEucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/65",
-   "valid": "28.12–29.12",
-   "hits": [
-    "заморозка"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 66,
-   "img": "https://imgproxy.leaflets.schwarz/An79yY9DwmrfSzhesiJgFpblDv1-6ghQ5FVBKZ_b3Y4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjZfMDEyZTMzM2U1YTI4ZWQ3ODYwN2JkOGY0NDFmZWJmY2EucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/OUMzYDujTsZnpSMp_tstmrfGdKXluLhk-_2Y0tZ9N1Y/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjZfMDEyZTMzM2U1YTI4ZWQ3ODYwN2JkOGY0NDFmZWJmY2EucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/66",
-   "valid": "28.12–29.12",
-   "hits": [
-    "заморозка",
-    "курица",
-    "яблоки"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 67,
-   "img": "https://imgproxy.leaflets.schwarz/Q2M4_mqhgn0cdW5C1vwL17UU_BZtDr1zaMUobK_Xxh4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjdfMjUxNjJmMzg0ZDNkYWVjYmEzYjgxYzg4ZGY4MWY3YTkucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/x-6gh4irp41J2geI1k8QvouLtnOl1aSdMrqcXX243GY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjdfMjUxNjJmMzg0ZDNkYWVjYmEzYjgxYzg4ZGY4MWY3YTkucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/67",
-   "valid": "28.12–29.12",
-   "hits": [
-    "курица"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 69,
-   "img": "https://imgproxy.leaflets.schwarz/THWAUbyiRs82rzzI2NPVGwJ7G8v8wpjdzH4QqAZ8i7E/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjlfZTk1ODBlNDAyMWZkYTY3ZWFiZDU0MDUwNGE1ZDQzMjUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/1JgODTw5kfv9mdrHpF8qFcJDtyDdP94GytLBPbZ7__c/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNjlfZTk1ODBlNDAyMWZkYTY3ZWFiZDU0MDUwNGE1ZDQzMjUucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/69",
-   "valid": "28.12–29.12",
-   "hits": [
-    "курица",
-    "филе"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 70,
-   "img": "https://imgproxy.leaflets.schwarz/s05f035XOpju5Ssxj8HqrkUaTB6so8mDEBO-IzRnLZg/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNzBfMmQwMWU5Njc3MTllYWU3MzljOGFjMWMwMWQ0MTMzNDQucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/bUugcyfpE5fIYfj2UQg09eKSibHTVfGx-of2G-RT7kA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNzBfMmQwMWU5Njc3MTllYWU3MzljOGFjMWMwMWQ0MTMzNDQucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/70",
-   "valid": "28.12–29.12",
-   "hits": [
-    "паста"
-   ]
-  },
-  {
-   "store": "Lidl",
-   "flyer": "Lidl 28.12",
-   "page": 73,
-   "img": "https://imgproxy.leaflets.schwarz/DG8fPbUT-pOcAzuOofhFgE0VeCZeT3aFyPch05KfTtM/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNzNfYjk4MWU0ZDQxYWUyZmRlODY5ZDhhNjNhNGQ1ZTFkNTIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/MZJ381ZNmmSEOcVTdPebqRQjJFBLxS0eAzAdKVWiubg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmEzNWEtOWUwZC03ZmNkLTg1MTItOWYxNjU0ZDhkMjZkL3BhZ2UtNzNfYjk4MWU0ZDQxYWUyZmRlODY5ZDhhNjNhNGQ1ZTFkNTIucG5n.jpg",
-   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-28-12-pon-kw53/ar/73",
-   "valid": "28.12–29.12",
-   "hits": [
-    "фарш"
-   ]
-  },
   {
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 1,
-   "img": "https://imgproxy.leaflets.schwarz/p7Ve80VnoYZng7qBtbRQmMZvWdLMMOd3sQq9FdYqo20/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDFfOWYyMzc1ZTNjODM1Njk1MWRkN2M5ZWVmMGQ0MDA5YzMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/e7bvk_XYM8grgME5THJQemUvDEklKBc78NnU1LVsbnw/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDFfOWYyMzc1ZTNjODM1Njk1MWRkN2M5ZWVmMGQ0MDA5YzMucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/OB64wZaJDwa4Tlrf1Iizaamfm11dFi8-5IwsQPhEkKA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDFfYTU4MTBiM2RkZDYyNzFlMmMzODQwYTljZjFkZTRmZmUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/CSudA7t2h4aaH7XaLyyfytDyJ0zbk0xSxJtCjXHZwsc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDFfYTU4MTBiM2RkZDYyNzFlMmMzODQwYTljZjFkZTRmZmUucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/1",
    "valid": "30.12–02.01",
    "hits": [
@@ -346,8 +21,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 2,
-   "img": "https://imgproxy.leaflets.schwarz/0yc_ijG2gR7qm_u6_uacbxLi0zFxM5Glb5FddtffZJw/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDJfMzhlZWY5ZWVkZDgyN2RmZGJhMjFjMjk3NWI2Y2U0NjUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/4WJePN9-te3jAlinTtJ7Bzdo0dE4KEe1J8jzpVSJD0M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDJfMzhlZWY5ZWVkZDgyN2RmZGJhMjFjMjk3NWI2Y2U0NjUucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/uzrwM8cahpDtmb5HWvbERtaEbBcZWyDsdM_6paWcsx4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDJfNDgzYzY2YmY0ZTkyOGJjMWVhYjY4NzUzODdiYjM0NjEucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/fWzrmTBgL3k2K5ELWDGBPfrjJPFyfILhVwp_ZSOEnxQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDJfNDgzYzY2YmY0ZTkyOGJjMWVhYjY4NzUzODdiYjM0NjEucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/2",
    "valid": "30.12–02.01",
    "hits": [
@@ -359,8 +34,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 3,
-   "img": "https://imgproxy.leaflets.schwarz/QtAJ7Mta11QcKgIJjSZATN6TEUGH2LEfZG49vVP16fE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDNfZDY3YmI2ZmUwYzc0NzNkMTk0OGE0ZjQ0ZmQ2MDAyOTMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/5FepzSB-2hZgLSC2IeuMF3WqXVqyTubeHSBUogxsFmI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDNfZDY3YmI2ZmUwYzc0NzNkMTk0OGE0ZjQ0ZmQ2MDAyOTMucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/tv3Ag4TKSqqMLvvwR0WfKg8p7m0ja84JEV4a3CGXot8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDNfZjczMjk3NWIyNTBhZGExM2MwMDYyOWNhMzUyZmI0NGEucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/pAF9dvYZU5AHVRNnXpBAi9PHWmdC2V8Hdzi314KVSX0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDNfZjczMjk3NWIyNTBhZGExM2MwMDYyOWNhMzUyZmI0NGEucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/3",
    "valid": "30.12–02.01",
    "hits": [
@@ -373,8 +48,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 7,
-   "img": "https://imgproxy.leaflets.schwarz/2CO97XVKRT_v4sKwxtl8clc2ehQk3HRpPLdxufLp1YI/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDdfNjQyNjRjYWFkYzZhODcyYjNjODIwNjJhNzJjOTdiNTUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/n6khkzXqIJ6r-Gc27aRB47aNxixEbyYGL6ethl492ng/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDdfNjQyNjRjYWFkYzZhODcyYjNjODIwNjJhNzJjOTdiNTUucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/-UlaU_-71GM7gRpXtzIg4F5MJux-VlM2bFZV3Ruq8bc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDdfMzQ3MDRiNmE0NTgyOWIzNWQ4ZTQ3NmRlZDQwNzBmY2QucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/KhotV1QfszW3ClXFLNThKKtK_XO7IzcwQRCmjjxcaL0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDdfMzQ3MDRiNmE0NTgyOWIzNWQ4ZTQ3NmRlZDQwNzBmY2QucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/7",
    "valid": "30.12–02.01",
    "hits": [
@@ -385,8 +60,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 8,
-   "img": "https://imgproxy.leaflets.schwarz/LHL8eF3LLmNeyqYiOOXunKD7FFUwB4XxQ8f3nOCsEUs/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDhfODUyOTlkYzc2NTA3YTIxOGE2YzY4ZGQwYzEyOTVmZTgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/sv6KNfiUDCIOsoN9iaTbZ0deAYqpbu6n4VNZH_h82q0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDhfODUyOTlkYzc2NTA3YTIxOGE2YzY4ZGQwYzEyOTVmZTgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/zCjGJSsj2arDD-zHxtRQG5mZxiQdgbrfUhUwNAYC2TQ/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDhfOWMwY2NkYzJmOGNiOTFiMGI2NDUwOWJlN2U4YmFiMGYucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/NoYUQNWwEMi7_JlopnbRB--nsONqaRp-gja46rHyfAU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDhfOWMwY2NkYzJmOGNiOTFiMGI2NDUwOWJlN2U4YmFiMGYucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/8",
    "valid": "30.12–02.01",
    "hits": [
@@ -398,8 +73,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 9,
-   "img": "https://imgproxy.leaflets.schwarz/CcCSk-UsBDMtiUWvRFNmTl7qCRjosplU0MWhxQQdJQE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDlfMjRmODI4OWY2ZWYxYmRkOTBmNTA5YjE0NDI3MTEyODUucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/MLTGi2mgfASs1OSeYOPSqISUzD7YkzkQgAiamdoUe8Y/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDlfMjRmODI4OWY2ZWYxYmRkOTBmNTA5YjE0NDI3MTEyODUucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/XzTFbsC1B_GVESOQQRPgPn_qYVpTln56l516gTGdt_c/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDlfZTgxOWFlN2FiMTFlY2ZjNjA3MWNkN2JlODRjYTAwMGEucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/AdlaCGb23IkiVw-u8RpVUmvSrgtfAy25Po4KnkIu12k/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMDlfZTgxOWFlN2FiMTFlY2ZjNjA3MWNkN2JlODRjYTAwMGEucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/9",
    "valid": "30.12–02.01",
    "hits": [
@@ -409,9 +84,21 @@
   {
    "store": "Lidl",
    "flyer": "Lidl 30.12",
+   "page": 22,
+   "img": "https://imgproxy.leaflets.schwarz/ialTlMzgfE89NxEYAUI1ZlXKrQesczxJavXP3MDGPLo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjJfNDlhMDYyOGUyZWZmYWE0YmYyMjc2Y2ZmOThhN2RmNjUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/4QdEm_t51Ig-h0sdZLJto0F1n6oO1JY6pRthC1Vdb0A/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjJfNDlhMDYyOGUyZWZmYWE0YmYyMjc2Y2ZmOThhN2RmNjUucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/22",
+   "valid": "30.12–02.01",
+   "hits": [
+    "заморозка"
+   ]
+  },
+  {
+   "store": "Lidl",
+   "flyer": "Lidl 30.12",
    "page": 24,
-   "img": "https://imgproxy.leaflets.schwarz/iegMew7AarMyHY0J2VnrinK7QQneYLZswW0l34MoTfQ/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjRfMTllN2Y3NmZkMTZjZDY5NGEzYWNmMTU4M2VhNWJiYTgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/bTBOKsRISuPOu6XFIbUK8lcXh2EYe8WqR1hsnR2CAG8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjRfMTllN2Y3NmZkMTZjZDY5NGEzYWNmMTU4M2VhNWJiYTgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/EWesc3fWOcJLG_S6M3BXYXzjbB3ZPXLKPEghXD26waU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjRfYjkxNTNkZjRmM2YyNmE3NDkyNWRkOTZlMjQ2YzRhOWUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/zYxn117Ka1d21n2hTCH9q1KPBCsm0nnJjUABPoVYNp0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjRfYjkxNTNkZjRmM2YyNmE3NDkyNWRkOTZlMjQ2YzRhOWUucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/24",
    "valid": "30.12–02.01",
    "hits": [
@@ -422,8 +109,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 25,
-   "img": "https://imgproxy.leaflets.schwarz/_pKynt_tpeEUhJnZZOnn5PdJL28dgUvqBRBNHGEnW2Q/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjVfZWZjNzQ1Nzk0MGZhMTE3NTdiZjRiNjdjM2YxNGM1ZjAucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/pCNdwdj16nEYIu1EfVAa1R-xsfZ9QkVX6g0vpYX5bfI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjVfZWZjNzQ1Nzk0MGZhMTE3NTdiZjRiNjdjM2YxNGM1ZjAucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/TlRZeJha7QwywKyq1xi7_1eSYACMyIKXp7OIo7RBuds/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjVfOWY3ZjljN2I5Nzk1MzU0NzkwY2M5MGUxZjA2ZjY5ODUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/xNjwGDvjQZCsUJgDof6p6Ska-rWFLrV6Jf69-U1asKY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtMjVfOWY3ZjljN2I5Nzk1MzU0NzkwY2M5MGUxZjA2ZjY5ODUucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/25",
    "valid": "30.12–02.01",
    "hits": [
@@ -434,8 +121,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 40,
-   "img": "https://imgproxy.leaflets.schwarz/6o7ApioltSU00FfbU0T0PBLRWFKUikAZoHBodoecMpQ/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDBfZjEyODQxOTJhMWYwZWFkMzYwZGMyN2Y4NmE1ZmNhMTgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/XtM0kIclbAYMM1f-k8QEuU2rbqHiscn4O47gkl7c69w/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDBfZjEyODQxOTJhMWYwZWFkMzYwZGMyN2Y4NmE1ZmNhMTgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/AG4-2-0pTZ0BwhRp51RJ3nqRc2GfVku8gRvleMh4y20/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDBfOWYwZjY2NGVhN2FjYzMzYzFhYjMyMTI0ZjBjM2Q2NWYucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/mnAHb16L26Nyv7CNNW_oZEf-9o-m17dQhvs6QzmpjzA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDBfOWYwZjY2NGVhN2FjYzMzYzFhYjMyMTI0ZjBjM2Q2NWYucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/40",
    "valid": "30.12–02.01",
    "hits": [
@@ -446,8 +133,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 41,
-   "img": "https://imgproxy.leaflets.schwarz/JlD828Pbda4DS239Bcl_xPVtO_31NDdoXexyfBBcvJg/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDFfN2E1MzBmYWRmYTBmZTc3OTlhNTY0ZGQ1NjY1YTRhNTIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/3rNBhz-S2kULnZA4QkN0bWrD0FLz71WvAuCkXiwK3yU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDFfN2E1MzBmYWRmYTBmZTc3OTlhNTY0ZGQ1NjY1YTRhNTIucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/ZGqtUza266OU_mV2B0vxs4-GETiswXmDGW21vgUJHI4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDFfZjdhYzc5ZDhmOTlhZTc2MDQ0NDU2ZGY5Y2NmZGYwOTUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/lgC3tPM8zg1HWhqEuyU8nsmah3BF62kLU8dnUxzjvFk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDFfZjdhYzc5ZDhmOTlhZTc2MDQ0NDU2ZGY5Y2NmZGYwOTUucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/41",
    "valid": "30.12–02.01",
    "hits": [
@@ -458,8 +145,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 43,
-   "img": "https://imgproxy.leaflets.schwarz/sMsmtH9Xg4aZA5gWOyv-WW6UzTYzPJftzEOhRhbKlls/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDNfM2Y0YTg3OGY3OTlhYmI5NDE1YmJhMzczZjIzOTkxOGMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/5s-IHi-Nf486We4IraSNt_DjqW7jxCNoL9e_NIg9jJI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDNfM2Y0YTg3OGY3OTlhYmI5NDE1YmJhMzczZjIzOTkxOGMucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/E2ar4isDeSAZ0kVP6UI8mAFcM1-nvxFleD5aU_4IHJs/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDNfMWUxMDNiN2E4MWQ5NDY4MzYxNGU0YzgyNThkNjdlODQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/q7ipq6njfUE5dTONDpnQNpvpjRzNWj-WJEVM-24S15M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDNfMWUxMDNiN2E4MWQ5NDY4MzYxNGU0YzgyNThkNjdlODQucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/43",
    "valid": "30.12–02.01",
    "hits": [
@@ -472,8 +159,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 44,
-   "img": "https://imgproxy.leaflets.schwarz/n2aIGvyR8NhUsHPhAeJbO-L2-VO2W7ed4B4gzxwmWlo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDRfZGM3Y2U4MTIxYjY5ZWFlM2YwMzgyMzRlNTMyMzFhZDYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/g0TvlsksWrClKyGtqgp3CKs_CfXMKRPCaAlfjymgcJI/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDRfZGM3Y2U4MTIxYjY5ZWFlM2YwMzgyMzRlNTMyMzFhZDYucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/u6-2PFKlcF9Fh0nm9_CdAwdfX_DAnX0LCg6-aZv_WwU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDRfMTRiNjY5MGJkOTg5Y2MzNTFlMDg2OWMzMTM5YWI4ODMucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/49Ev6NaCOHjmqgTfWI2NTWrROsOySRZ1zRzJjUJr7Yc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDRfMTRiNjY5MGJkOTg5Y2MzNTFlMDg2OWMzMTM5YWI4ODMucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/44",
    "valid": "30.12–02.01",
    "hits": [
@@ -485,8 +172,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 45,
-   "img": "https://imgproxy.leaflets.schwarz/w5fyZe_PcaND692EB-_XrGIKXwOEMH9yxSmJbk-tY-0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDVfM2VkN2MwZDQ2ZDQyNzg5NGQ0NWI5ZTM5MTAyOTVlZDIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/Z_MF94oY4dH7anygC3XIr4lnIEnh9oSRO30kHqhqW2w/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDVfM2VkN2MwZDQ2ZDQyNzg5NGQ0NWI5ZTM5MTAyOTVlZDIucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/0xdPMh1C6VrQQq0_803vrPEGvQ63KsSQYzeulV0EgVw/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDVfNjdlYWFiNjUxMTI5OWJkODFkZTJhYzA5ZGVhM2UzODQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/ci_0zXcSNSgSP4kt0RO6-zbKV5j1HFOfEidJAIC31sc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDVfNjdlYWFiNjUxMTI5OWJkODFkZTJhYzA5ZGVhM2UzODQucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/45",
    "valid": "30.12–02.01",
    "hits": [
@@ -497,8 +184,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 46,
-   "img": "https://imgproxy.leaflets.schwarz/N607vlyug6IfIQGIcGcvawt8nh2rfovMHE7nP0eq034/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDZfOTIxYjc3ZWE2YzU0YjFhYmYwMDY0YzM2MTAyMGY1M2IucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/7uDZfk4KcErl2-B7O-N52oBqtH5wNK88mV2NqKREIIc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDZfOTIxYjc3ZWE2YzU0YjFhYmYwMDY0YzM2MTAyMGY1M2IucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/e8JROFD7ar122pdBQzT6XbcBLgT87hcZ4ZAEiWJA-R8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDZfZjQ3ZDg3N2RlZGNkOTgyNTU1ZjI2ZGUwNzE4Yzk4MmQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/bN9fahvvFyWLzP32cy-X_3UkRO7M4CfUfVJRP9RPNmE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDZfZjQ3ZDg3N2RlZGNkOTgyNTU1ZjI2ZGUwNzE4Yzk4MmQucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/46",
    "valid": "30.12–02.01",
    "hits": [
@@ -509,8 +196,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 48,
-   "img": "https://imgproxy.leaflets.schwarz/07Ee5KCGWPN_bQvri-9v4dHF833m-7mXcRd0VyltSn8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDhfZmQ2YTk0YzkyOTkxODU3MWYzYmM1MzkyZWI5NjkyNTcucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/ArqC_E8ne8cw-hrl2jiFKgBR6jtHyqJ9zWoAL_MGPLc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDhfZmQ2YTk0YzkyOTkxODU3MWYzYmM1MzkyZWI5NjkyNTcucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/s0VfYIP58WUolkhExivZWdRpbzBEfuXp9fkapN911ig/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDhfODhlNmFmYzFkMTgzMTkwN2Q1YTk5Yzk2ZTExNGQxZTIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/sRomfxiMn04zTFcYS0zLxXV2H8LM6lgK_VcS5_9C7SM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNDhfODhlNmFmYzFkMTgzMTkwN2Q1YTk5Yzk2ZTExNGQxZTIucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/48",
    "valid": "30.12–02.01",
    "hits": [
@@ -522,8 +209,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 50,
-   "img": "https://imgproxy.leaflets.schwarz/-FPgpKunTog_hD1KP0RXawxlTVJGiwBXsNJ21uVmEJo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTBfNjdkYzY5YjNiNjQ0ZmMzNGRlYjRlYTJhMjZiYTBmMWEucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/BVWnwAeGTIM74Ip4sP5Kxd50M2K32lBi-H8cOKq3OXU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTBfNjdkYzY5YjNiNjQ0ZmMzNGRlYjRlYTJhMjZiYTBmMWEucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/NH6wGLAWI5Xs2QLrloDaef-fsqvwhb49GmvyZsxFnnk/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTBfOTJlMDlhYWI4YmQzOTVjMjhkY2Y0MmQxZDhjYmE4ODQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/D8zDG0teBiw-pgoUaY6uxVs2TL1pc8fNz80-5jZDRP0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTBfOTJlMDlhYWI4YmQzOTVjMjhkY2Y0MmQxZDhjYmE4ODQucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/50",
    "valid": "30.12–02.01",
    "hits": [
@@ -534,8 +221,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 51,
-   "img": "https://imgproxy.leaflets.schwarz/0oRZTrviTxmKGFK1JHYfEQcm5H4RYQC03ODZhSjdvcc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTFfMmI5MjgxZTFlNzc1ZWU3NTVjYTk3YTQ0MzA3MzkxOTkucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/2FLQMRuSZh8T0Uqt19oAMKBUWUzgtisKCJGQ6hEt3kc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTFfMmI5MjgxZTFlNzc1ZWU3NTVjYTk3YTQ0MzA3MzkxOTkucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/aCughGv8g_EmKuI43DrP__XF4TG9xlYX_R3YIqiOeAo/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTFfOTVlYzZlNDkyOWM0YmFjZTA1NDJmOWRjN2JmMTU0ZTYucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/AVJuKAptf85hzU0VnNHcL86nq82LBzSa3gFB5ORWULA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTFfOTVlYzZlNDkyOWM0YmFjZTA1NDJmOWRjN2JmMTU0ZTYucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/51",
    "valid": "30.12–02.01",
    "hits": [
@@ -546,8 +233,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 53,
-   "img": "https://imgproxy.leaflets.schwarz/XVedMHHUmgsLj057_G1O1gggigQPUERuEpRxrb9z03U/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTNfZGZhNDZhODMyMTM3ZDIzMDUyODFmOGI0YzM0YzY1MWYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/b4EvwY8AIgDwgVMJieYEdoLc3iHkmeoqENmdyRwyEqo/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTNfZGZhNDZhODMyMTM3ZDIzMDUyODFmOGI0YzM0YzY1MWYucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/JoEItntxmtCt1zsYlSOt1aoH2a-vfs13mg7zkXqI7E0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTNfN2UyZWM3MzNlNmFkN2NjZDFhMjJjYmQ3OTJjZGEyMGQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/Fw0OOK33ch3_zIQsgwjMCLug9_0-gq67ovv4mR_YyPE/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTNfN2UyZWM3MzNlNmFkN2NjZDFhMjJjYmQ3OTJjZGEyMGQucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/53",
    "valid": "30.12–02.01",
    "hits": [
@@ -558,8 +245,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 56,
-   "img": "https://imgproxy.leaflets.schwarz/cZSYA_yAcjqhx12XmttchsCe_mNia7seiCz_LAI1v6E/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTZfYTQ5YjAyMjFhNDA1ZTA1ZjliMTU2YzBkNzJjZjBjMDgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/1IHNII87xTsAP9-NJxs91_bWHf4VM0UrccUz1_D-Cs0/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTZfYTQ5YjAyMjFhNDA1ZTA1ZjliMTU2YzBkNzJjZjBjMDgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/7lmVuyBhw205we14oGOuXATgQpNI15AwzGk9YGF0X7U/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTZfZjJlY2YwYjg5YjBmNDU5NzA5ZTZmZDQyZGY3YzczMjgucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/czzuq2--rKGgAs1adF6vSp1JV5zMQ8UNV2237-HhjRA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTZfZjJlY2YwYjg5YjBmNDU5NzA5ZTZmZDQyZGY3YzczMjgucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/56",
    "valid": "30.12–02.01",
    "hits": [
@@ -571,8 +258,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 57,
-   "img": "https://imgproxy.leaflets.schwarz/iW6ySObq-ZEzuZ_9GhkHOdUJ4g6nj1pfuQBgD_9_PnY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTdfYmJkMTdmNzI3NzI0ZTQyYzg2YTlmMTZjZDk3ZDliNzMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/k11qJKKyYkeqwPUrcyD2aLqsPyGngpimmoKM7gihgVs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTdfYmJkMTdmNzI3NzI0ZTQyYzg2YTlmMTZjZDk3ZDliNzMucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/Tk5ttNulbdDCq9KjbV16A6EjlPZvADYYt4L-OYjA0wU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTdfZmRlMjM5OGQ1NzgzOWYxMWI5YjQ4YmI4MjIyZjFmNjUucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/EHOoc-kO2sAhWp_JawJGaYLjYmQB4076G-THexY5vDk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNTdfZmRlMjM5OGQ1NzgzOWYxMWI5YjQ4YmI4MjIyZjFmNjUucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/57",
    "valid": "30.12–02.01",
    "hits": [
@@ -585,8 +272,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 58,
-   "img": "https://imgproxy.leaflets.schwarz/vMzoT1JQ8V97lj5VhmtJ8UHucBJHdNodtZMnOipt3mU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNThfZThlNGU2NTBmNDk4ZjRhNzI0ZmQ1MDVkNWNmODQ2YjgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/qvsudg1e823nHB4X5CclJN7jaWcE2ELUnkpMVyRuFdU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNThfZThlNGU2NTBmNDk4ZjRhNzI0ZmQ1MDVkNWNmODQ2YjgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/9VyyY-Rihkv965abcZIPyxq5nrAhd8MJEyxAuBnxQHE/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNThfNWM5MzNlODUwYmMwOTA5OGE1YjY2MmNjNjkxZDVlMGEucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/D6HosFIULXQZqFZLUXkzBbk_3ynph3_ZtmZJNcdndFs/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNThfNWM5MzNlODUwYmMwOTA5OGE1YjY2MmNjNjkxZDVlMGEucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/58",
    "valid": "30.12–02.01",
    "hits": [
@@ -597,12 +284,25 @@
   {
    "store": "Lidl",
    "flyer": "Lidl 30.12",
+   "page": 61,
+   "img": "https://imgproxy.leaflets.schwarz/46XcriTRA1K0bbs7hjJ-tTzC_toVnit7IzNPODzbif4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjFfNjJiMWYyZjRmNDllMWRjYzMxNTkzZjJiYzFiYTUxYjIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/eF7eFmib3UwHGrM0g4d7P2GnZ_i2lpLR4mxRFgfgE4Q/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjFfNjJiMWYyZjRmNDllMWRjYzMxNTkzZjJiYzFiYTUxYjIucG5n.jpg",
+   "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/61",
+   "valid": "30.12–02.01",
+   "hits": [
+    "заморозка"
+   ]
+  },
+  {
+   "store": "Lidl",
+   "flyer": "Lidl 30.12",
    "page": 62,
-   "img": "https://imgproxy.leaflets.schwarz/sxYcwjEY2fKoyEHZQ0kamAum_lAdCmD6LzTwxMNeH_A/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjJfMjZlY2EzY2NkNDFkZjVjOGJjYWUzNjQ4ZGRiZjU2OWQucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/uXhqwZIJq7Kbheit1xhrK44mKEOGQNe2ZqwySKSf99w/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjJfMjZlY2EzY2NkNDFkZjVjOGJjYWUzNjQ4ZGRiZjU2OWQucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/ZEFLky3m9m4pUIrgnf_wCUxl8zz0vyUWG2zeDNlMUto/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjJfOThlYmYxYmVjYzg0NjNkOGJjOTVmMDVhYzA1YzI3MzIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/Gtcp1ZCuNysbSZTXydhl1tFSF_0nu_Yln9LZlZkNw_M/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjJfOThlYmYxYmVjYzg0NjNkOGJjOTVmMDVhYzA1YzI3MzIucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/62",
    "valid": "30.12–02.01",
    "hits": [
+    "заморозка",
     "яблоки"
    ]
   },
@@ -610,8 +310,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 64,
-   "img": "https://imgproxy.leaflets.schwarz/sliV-p4welzyaSbV6kT3uPq5_qP0PX7x4BxR7LV-ow4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjRfOTZkYWQzYTFkZDJkZWZmMmZhY2FhM2UyZjJhYzVlY2MucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/8dC0ASV3oEx0qSd0CXzX49KRmalFgrRpY0lxzB7eF_o/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjRfOTZkYWQzYTFkZDJkZWZmMmZhY2FhM2UyZjJhYzVlY2MucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/p7YsMIUZGcEXXtisJwX0gUfuona8rpR3reetev5IaGA/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjRfNjM3ZWY3NWQyMzA1NmFmMmZlODFjMjY3OTQzYTZjYTMucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/nHl2jkYBp5yh5KyxZiIBWFHzSl7EJ3LuFplupo5HJrc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjRfNjM3ZWY3NWQyMzA1NmFmMmZlODFjMjY3OTQzYTZjYTMucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/64",
    "valid": "30.12–02.01",
    "hits": [
@@ -622,8 +322,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 66,
-   "img": "https://imgproxy.leaflets.schwarz/EVLem4D6sFo_o-QQ26071PtM56OadQJyGz8qLapGuB4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjZfZGEyOGVkMTVkMzk3ZTJiNmU4Zjk1ZmEwMTZlYzhmYmMucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/vJ5OEVGROGkuLfF7fVLEgb3ejDVhFDuJ64YHfZ6vIII/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjZfZGEyOGVkMTVkMzk3ZTJiNmU4Zjk1ZmEwMTZlYzhmYmMucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/UJ9UCXVXM7dSvC5bpTosXkc4G_hyNfdSg6P0jesVWRY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjZfODM4MmU4NTllYWE5OWJlMzRhYzM4MDc5N2VmM2YyNzEucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/h_WRAlho9mkX45W8KjF7hJmTyIR-svKdQlD5oH63mHA/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjZfODM4MmU4NTllYWE5OWJlMzRhYzM4MDc5N2VmM2YyNzEucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/66",
    "valid": "30.12–02.01",
    "hits": [
@@ -634,8 +334,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 69,
-   "img": "https://imgproxy.leaflets.schwarz/z_xzTBfa5lJlRpvpBuJw6KWkvnhYzDVlssLsrZNyRZ0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjlfOTAwYjIwMzIwYjUyZjI2MDY3YTdkNjc0ODE1ZmU0NjAucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/SkVxssw6YyQA2_MsKpKxbohn8XNcZaWALnMQVZNO9kg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjlfOTAwYjIwMzIwYjUyZjI2MDY3YTdkNjc0ODE1ZmU0NjAucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/2BWZNXVnNlHnQN0hmlapUv8ZsSvXdijCLq5oaVDcfb4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjlfNTRkOWMzMzI3YTQ3NTY3OGFkMDcyODJlZTdlZjYyNzcucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/7CDHNK-vBVZKbFJG_-ZktuqvH3Ai_DyBFtizGE6wNxk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNjlfNTRkOWMzMzI3YTQ3NTY3OGFkMDcyODJlZTdlZjYyNzcucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/69",
    "valid": "30.12–02.01",
    "hits": [
@@ -646,8 +346,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 71,
-   "img": "https://imgproxy.leaflets.schwarz/5Lp9Sp1qW-0hvRvW3LTAHfWaHXubFnpBflhQioBPOb8/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzFfYmQ0N2RmY2YxZDljZjYxMGJmNmE0MGM5NTMyZDZjNjgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/xtXJ-wr8VyJWUvcuwjRZ1Rq-KgFHgmq-SB96U5n044s/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzFfYmQ0N2RmY2YxZDljZjYxMGJmNmE0MGM5NTMyZDZjNjgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/S1mF2rdUxIemeJ5UDRFiMA1gwAIrXWUtjm1_dDsHPI0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzFfNTgyODg2MzM2OWMzNjczNzQyZGZjYmM2OTYxMGM3NGYucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/qLp7kzDemRoOroB1hrXV9Bv9yrcgp3KTGN-TwgGtyls/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzFfNTgyODg2MzM2OWMzNjczNzQyZGZjYmM2OTYxMGM3NGYucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/71",
    "valid": "30.12–02.01",
    "hits": [
@@ -658,8 +358,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 72,
-   "img": "https://imgproxy.leaflets.schwarz/ujFWcSzxCHA6CSywe4eDiF0cr9BIk3voeuqX-KWtsYU/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzJfYjI3Yzg5ZWM0Y2Q1MTkzOGY0YjdjMTkyNDIyMDZjZjQucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/BvgYE5uR-9vpeAaNij1UW1vLxiifcKLl8Kx_I8RkMSM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzJfYjI3Yzg5ZWM0Y2Q1MTkzOGY0YjdjMTkyNDIyMDZjZjQucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/Tup7UzAWvb3VNPBEy4sKyT6mWjyu3etGBI2Xmv1moxg/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzJfYWNhZTlkNGVhNjRhNTE1OTgwMGUxY2Y3OWMxMThiYmMucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/BMqlUasp0PfCVZxXVKq9k9IZ-V17Ro0I1JzRuUfG490/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzJfYWNhZTlkNGVhNjRhNTE1OTgwMGUxY2Y3OWMxMThiYmMucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/72",
    "valid": "30.12–02.01",
    "hits": [
@@ -671,8 +371,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 73,
-   "img": "https://imgproxy.leaflets.schwarz/jKxd8dqiAZYxb2M714Q0pdtghHq_eO2oe_PraIq4l5w/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzNfNDBhNjZlODMzYjIwNWU0YjgyYzlhZjUwZDYzNzM1YTgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/L0gXMBZQx0vNHjpHExbjNnGjLgDAmuxV4w9lg4eS_WM/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzNfNDBhNjZlODMzYjIwNWU0YjgyYzlhZjUwZDYzNzM1YTgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/eh3SuXXiM737qm4YOXyXncurrUEgu_71pM5OhJSLxFM/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzNfZTc3ZjRmN2VjMTE3YmY4YjU3ZTNlNmE1MDUyZDYzYzIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/91hZMrc61z3xyiLfkph5mq-bDffHXc0oozJALhF1M5A/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzNfZTc3ZjRmN2VjMTE3YmY4YjU3ZTNlNmE1MDUyZDYzYzIucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/73",
    "valid": "30.12–02.01",
    "hits": [
@@ -684,8 +384,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 74,
-   "img": "https://imgproxy.leaflets.schwarz/TZWZwwMwegIZnKxr5B3dGIgu2wTgRG3J3deo3aL81d0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzRfZTBmMWUzMGI5ZDdlMjczZTZlNmExNGE0YzNiODk0OGIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/W41wbGTljfQ1CJQ0kdrCCBMdzvBvP4PtavgzoIeZRgQ/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzRfZTBmMWUzMGI5ZDdlMjczZTZlNmExNGE0YzNiODk0OGIucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/t6ERt4R6xf6HLkY2aMJ77NnsBwrpgW3jgjIvAKub8CY/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzRfMGUyNTRmMmUyYjc5NTdjNzk5YmYwNmM2ZTM4OTBhNTMucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/cJSFxKs90KWpjFOFISoX6q87m0SdpeEVZ10V36oRcW8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzRfMGUyNTRmMmUyYjc5NTdjNzk5YmYwNmM2ZTM4OTBhNTMucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/74",
    "valid": "30.12–02.01",
    "hits": [
@@ -697,8 +397,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 75,
-   "img": "https://imgproxy.leaflets.schwarz/YlGXhDgRhBgI8P168q5qrw-xG7qiQkyPdNTZY4m83_0/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzVfZTU2ZDE0NTAwNTI3NTk2ZDE1NzQxZGJiYzk5MGNmOGYucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/vKBhK4LeQPM7FX4Tx97wmtfzNbcnE8eylyyGqIa5KzU/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzVfZTU2ZDE0NTAwNTI3NTk2ZDE1NzQxZGJiYzk5MGNmOGYucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/u_UBJlvpiVJZ2a8OB0k2x0ic3ViWQvoRZB0ZQFnU5Js/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzVfZGZjMDdiZDNmMmM3MmFmYWJjYTA0ZjE4NDI0MWFmZTIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/tBUASyNbnexkS6Xb3Cgra0xC7Z8wgh76hvmyZaQZlfg/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzVfZGZjMDdiZDNmMmM3MmFmYWJjYTA0ZjE4NDI0MWFmZTIucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/75",
    "valid": "30.12–02.01",
    "hits": [
@@ -709,8 +409,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 77,
-   "img": "https://imgproxy.leaflets.schwarz/Ct9tpfHnPqBW5oWFLp0b7ELfKyHUJnWoYTgNiS4FXOQ/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzdfMmMyODFlNjAxMTg1YmZhMWM3ZDg3ZWQ0NDIzNmExYWIucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/PfytzxwtpkSHSnRBZqWyXfSTISMk73aCdkoF6OYNWNc/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzdfMmMyODFlNjAxMTg1YmZhMWM3ZDg3ZWQ0NDIzNmExYWIucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/CA51n5Cw9S2RtuO0nxbr0LLKzWDbuqK5njjYD1Rhzv4/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzdfZjA5NzQzNzUyYTNlMGMyNjU3MzkzYTQ0YTBlYmRiYTIucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/YDdOzbTCjbkLzHQiq2vivOozTXO6M46Qx4vP5OxMgRY/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzdfZjA5NzQzNzUyYTNlMGMyNjU3MzkzYTQ0YTBlYmRiYTIucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/77",
    "valid": "30.12–02.01",
    "hits": [
@@ -721,8 +421,8 @@
    "store": "Lidl",
    "flyer": "Lidl 30.12",
    "page": 79,
-   "img": "https://imgproxy.leaflets.schwarz/uwPO9hrd83cICPnKwvRAqA_02Mb_efgL6zxknpWVjWM/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzlfOWU0NTFlNDEzMjM3MmYzMmM3NDBkM2FkYWU2Yzg2MDgucG5n.jpg",
-   "zoom": "https://imgproxy.leaflets.schwarz/qZnDdppiXCN5ons0IFoZ6IUa_zOhqNpq88-AVAE_1Qk/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzlfOWU0NTFlNDEzMjM3MmYzMmM3NDBkM2FkYWU2Yzg2MDgucG5n.jpg",
+   "img": "https://imgproxy.leaflets.schwarz/dc9LXiJxXSAxWsbQEOc2PozjHEK1BrJr6pPsHcO1zzc/rs:fit:1200:1200:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzlfMzcxYjQ4Y2IyMDkwOWYyMjY1NzAzZjlkZDIyYjJjYWQucG5n.jpg",
+   "zoom": "https://imgproxy.leaflets.schwarz/GLEu35ay-dG7lDNI3p_d6rNUUJ98p-X3Qkg2SmOYqr8/rs:fit:2400:2400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMmJkMWQtNWJkZS03NjM5LWJhOTAtNmFhZjgwNmZkMWFkL3BhZ2UtNzlfMzcxYjQ4Y2IyMDkwOWYyMjY1NzAzZjlkZDIyYjJjYWQucG5n.jpg",
    "link": "https://www.lidl.pl/l/pl/gazetki/gazetka-30-12-czw-kw53/ar/79",
    "valid": "30.12–02.01",
    "hits": [
@@ -917,236 +617,6 @@
   },
   {
    "store": "Biedronka",
-   "flyer": "Kraina świeżości mięso P",
-   "page": 1,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=1",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=1",
-   "link": "https://www.biedronka.pl/pl/press,id,1wur5e41p,title,kraina-wieoci-miso-p-oferta-od-28-12#page=1",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości mięso P",
-   "page": 2,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=2",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=2",
-   "link": "https://www.biedronka.pl/pl/press,id,1wur5e41p,title,kraina-wieoci-miso-p-oferta-od-28-12#page=2",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości mięso P",
-   "page": 3,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=3",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=3",
-   "link": "https://www.biedronka.pl/pl/press,id,1wur5e41p,title,kraina-wieoci-miso-p-oferta-od-28-12#page=3",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości mięso P",
-   "page": 4,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=4",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FJQza0p9PqHNBmXrAf1kNCtQbt%2F&doc=JQza0p9PqHNBmXrAf1kNCtQbt.pdf&page=4",
-   "link": "https://www.biedronka.pl/pl/press,id,1wur5e41p,title,kraina-wieoci-miso-p-oferta-od-28-12#page=4",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 1,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_PODSTAWA/2026_FOOD_T53_A_PODSTAWA_P01_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_PODSTAWA/2026_FOOD_T53_A_PODSTAWA_P01_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=1",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 2,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P02_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P02_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=2",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 3,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P03_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P03_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=3",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 4,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P04_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P04_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=4",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 5,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P05_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P05_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=5",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 6,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P06_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P06_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=6",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 7,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P07_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P07_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=7",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 8,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P08_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P08_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=8",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 9,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P09_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P09_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=9",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 10,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P10_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P10_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=10",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 11,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P11_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P11_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=11",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 12,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P12_icooxpdogg.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/2026_FOOD_T53_A_LADA_P12_icooxpdogg.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=12",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 13,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/T53A_Folder_INS_169x275_str13.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/2026_FOOD_T53A_LADA/T53A_Folder_INS_169x275_str13.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=13",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Codziennie niskie ceny P",
-   "page": 14,
-   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/T53A_Folder_INS_169x275_ONLINE_PEPSI.png",
-   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53A/T53A_Folder_INS_169x275_ONLINE_PEPSI.png",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jirysi1,title,codziennie-niskie-ceny-p-oferta-od-28-12#page=14",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości owoce i warzywa",
-   "page": 1,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=1",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=1",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jjj6gak,title,kraina-wieoci-owoce-i-warzywa-oferta-od-28-12#page=1",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości owoce i warzywa",
-   "page": 2,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=2",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=2",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jjj6gak,title,kraina-wieoci-owoce-i-warzywa-oferta-od-28-12#page=2",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości owoce i warzywa",
-   "page": 3,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=3",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=3",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jjj6gak,title,kraina-wieoci-owoce-i-warzywa-oferta-od-28-12#page=3",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości owoce i warzywa",
-   "page": 4,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=4",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=4",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jjj6gak,title,kraina-wieoci-owoce-i-warzywa-oferta-od-28-12#page=4",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
-   "flyer": "Kraina świeżości owoce i warzywa",
-   "page": 5,
-   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=5",
-   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FRYqSnAHOiuqErSfHUAvw4lIxP%2F&doc=RYqSnAHOiuqErSfHUAvw4lIxP.pdf&page=5",
-   "link": "https://www.biedronka.pl/pl/press,id,j4jjj6gak,title,kraina-wieoci-owoce-i-warzywa-oferta-od-28-12#page=5",
-   "valid": "",
-   "hits": []
-  },
-  {
-   "store": "Biedronka",
    "flyer": "Festiwal nabiału",
    "page": 1,
    "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53_FESTIWAL_NABIALU/T53_Folder_INS_169x275_ONLINE_FESTIWAL_NABIALU_1.png",
@@ -1192,6 +662,266 @@
    "hits": [
     "молочка"
    ]
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 1,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P02_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P02_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=1",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 2,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P03_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P03_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=2",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 3,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P04_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P04_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=3",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 4,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P05_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P05_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=4",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 5,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P06_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P06_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=5",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 6,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P07_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P07_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=6",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 7,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P08_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P08_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=7",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 8,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P09_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P09_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=8",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 9,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P10_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P10_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=9",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 10,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/T53B_Folder_INS_169x275_ONLINE_YEEMY.jpg",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/T53B_Folder_INS_169x275_ONLINE_YEEMY.jpg",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=10",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 11,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/T53B_Folder_INS_169x275_ONLINE_SZAMPONY.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/T53B_Folder_INS_169x275_ONLINE_SZAMPONY.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=11",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 12,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P11_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P11_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=12",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 13,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P12_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P12_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=13",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Codziennie niskie ceny P",
+   "page": 14,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P13_kdocufudjc.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_PODSTAWA/2026_FOOD_T53_B_PODSTAWA_P13_kdocufudjc.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l6pqng3,title,codziennie-niskie-ceny-p-oferta-od-30-12#page=14",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 1,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=1",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=1",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=1",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 2,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=2",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=2",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=2",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 3,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=3",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=3",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=3",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 4,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=4",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=4",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=4",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 5,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=5",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=5",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=5",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 6,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=6",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=6",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=6",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci mieso P od 30.12",
+   "page": 7,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=7",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2FApzYTr94suwkWC268C7ojuQdg%2F&doc=ApzYTr94suwkWC268C7ojuQdg.pdf&page=7",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l73ap57,title,kraina-wieosci-mieso-p-od-30-12#page=7",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci owoce od 30.12",
+   "page": 1,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=1",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=1",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l74127t,title,kraina-wieosci-owoce-od-30-12#page=1",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci owoce od 30.12",
+   "page": 2,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=2",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=2",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l74127t,title,kraina-wieosci-owoce-od-30-12#page=2",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci owoce od 30.12",
+   "page": 3,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=3",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=3",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l74127t,title,kraina-wieosci-owoce-od-30-12#page=3",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci owoce od 30.12",
+   "page": 4,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=4",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=4",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l74127t,title,kraina-wieosci-owoce-od-30-12#page=4",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Kraina świeżosci owoce od 30.12",
+   "page": 5,
+   "img": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=5",
+   "zoom": "https://www.biedronka.pl/flexpaper/view?format=jpg&subfolder=_cache%2Ffxh9QLpKbTUC41I0zjwW05nRo%2F&doc=fxh9QLpKbTUC41I0zjwW05nRo.pdf&page=5",
+   "link": "https://www.biedronka.pl/pl/press,id,j4l74127t,title,kraina-wieosci-owoce-od-30-12#page=5",
+   "valid": "",
+   "hits": []
   }
  ],
  "deals": []
