@@ -1,8 +1,8 @@
 {
- "date": "2027-01-01",
- "generated": "2027-01-01T05:24+00:00",
+ "date": "2027-01-02",
+ "generated": "2027-01-02T05:12+00:00",
  "mode": "pages",
- "pages_checked": 92,
+ "pages_checked": 98,
  "pages": [
   {
    "store": "Lidl",
@@ -1054,6 +1054,66 @@
    "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEK/BIEKT53/uber_mapa.png",
    "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_BIEK/BIEKT53/uber_mapa.png",
    "link": "https://www.biedronka.pl/pl/press,id,j4n1dnd6k,title,biek-od-31-12#page=11",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Najtańsza sobota",
+   "page": 1,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/T53C_sobota_ulotka_275x410_str-1_v01.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/T53C_sobota_ulotka_275x410_str-1_v01.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4n7b30cc,title,najtasza-sobota-oferta-2-01#page=1",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Najtańsza sobota",
+   "page": 2,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_NAJTANSZA_SOBOTA/T53C_sobota_ulotka_275x410_str-2_v01.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/2026_FOOD_T53B_NAJTANSZA_SOBOTA/T53C_sobota_ulotka_275x410_str-2_v01.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4n7b30cc,title,najtasza-sobota-oferta-2-01#page=2",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Najtańsza sobota",
+   "page": 3,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/KV_VOUCHER_2_01.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/KV_VOUCHER_2_01.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4n7b30cc,title,najtasza-sobota-oferta-2-01#page=3",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Najtańsza sobota",
+   "page": 4,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2027_ROK/2026_NONFOOD/2027_NONFOOD_T01/T53C_NF_Plakat_1146x1800_PROMO_ZABAWKI_11_v2.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2027_ROK/2026_NONFOOD/2027_NONFOOD_T01/T53C_NF_Plakat_1146x1800_PROMO_ZABAWKI_11_v2.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4n7b30cc,title,najtasza-sobota-oferta-2-01#page=4",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Najtańsza sobota",
+   "page": 5,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2027_ROK/2026_NONFOOD/2027_NONFOOD_T01/T53C_NF_1146x1800_PROMO_50.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2027_ROK/2026_NONFOOD/2027_NONFOOD_T01/T53C_NF_1146x1800_PROMO_50.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4n7b30cc,title,najtasza-sobota-oferta-2-01#page=5",
+   "valid": "",
+   "hits": []
+  },
+  {
+   "store": "Biedronka",
+   "flyer": "Najtańsza sobota",
+   "page": 6,
+   "img": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/GODZINY_OTWARCIA_2_01_27_169x275_ONLINE.png",
+   "zoom": "https://images.biedronka.cloud/api/v1/cdn-cgi/r2/leaflet-prod/images/2026_ROK/2026_FOOD/2026_FOOD_T53/2026_FOOD_T53B/GODZINY_OTWARCIA_2_01_27_169x275_ONLINE.png",
+   "link": "https://www.biedronka.pl/pl/press,id,j4n7b30cc,title,najtasza-sobota-oferta-2-01#page=6",
    "valid": "",
    "hits": []
   }
